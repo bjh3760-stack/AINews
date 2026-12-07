@@ -1,0 +1,40 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 3963,
+      "published": "2026-09-29T04:50:30+00:00",
+      "text": "중국 메모리 반도체 업체 창신메모리(CXMT)가 상장 두 달도 안 돼 180억위안, 약 3조5천억원을 연구개발과 DRAM 후공정 확대에 추가 투입하기로 했습니다 https://www.yonhapnewstv.co.kr/news/AKR20260929123438K8N",
+      "external_links": [
+        "https://www.yonhapnewstv.co.kr/news/AKR20260929123438K8N"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 3944,
+    "published": "2026-09-16T22:48:00+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 3963,
+  "last_processed_timestamp": "2026-09-29T04:50:30+00:00",
+  "latest_in_window_id": 3963,
+  "latest_in_window_timestamp": "2026-09-29T04:50:30+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 3963,
+    "published": "2026-09-29T04:50:30+00:00"
+  },
+  "latest_confirmed_id": 3963,
+  "latest_confirmed_timestamp": "2026-09-29T04:50:30+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

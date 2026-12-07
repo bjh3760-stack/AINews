@@ -1,0 +1,40 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 3975,
+      "published": "2026-10-12T01:02:28+00:00",
+      "text": "https://naver.me/5Ne8kNSk",
+      "external_links": [
+        "https://naver.me/5Ne8kNSk"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 3956,
+    "published": "2026-09-23T08:07:39+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 3975,
+  "last_processed_timestamp": "2026-10-12T01:02:28+00:00",
+  "latest_in_window_id": 3975,
+  "latest_in_window_timestamp": "2026-10-12T01:02:28+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 3975,
+    "published": "2026-10-12T01:02:28+00:00"
+  },
+  "latest_confirmed_id": 3975,
+  "latest_confirmed_timestamp": "2026-10-12T01:02:28+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

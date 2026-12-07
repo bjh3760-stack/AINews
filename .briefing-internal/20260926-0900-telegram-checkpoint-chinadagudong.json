@@ -1,0 +1,41 @@
+{
+  "handle": "chinadagudong",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/chinadagudong",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4266,
+      "published": "2026-09-25T05:06:13+00:00",
+      "text": "[Market Issue] 미중 정상회담: Before & After · 미중, 5월 ‘건설적 전략 안정’ 재확인. 무역휴전을 2027년 1월 10일까지 연장 · AI는 정상급 협의 영역으로 확대. 양국이 대화 지속 필요성을 확인 · 주요 세부 통상 합의와 AI 제도화 여부는 추가 확인 필요 https://securities.miraeasset.com/bbs/maildownload/20260925130519660_156",
+      "external_links": [
+        "https://securities.miraeasset.com/bbs/maildownload/20260925130519660_156"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4247,
+    "published": "2026-09-17T08:15:51+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4266,
+  "last_processed_timestamp": "2026-09-25T05:06:13+00:00",
+  "latest_in_window_id": 4266,
+  "latest_in_window_timestamp": "2026-09-25T05:06:13+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4266,
+    "published": "2026-09-25T05:06:13+00:00"
+  },
+  "latest_confirmed_id": 4266,
+  "latest_confirmed_timestamp": "2026-09-25T05:06:13+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

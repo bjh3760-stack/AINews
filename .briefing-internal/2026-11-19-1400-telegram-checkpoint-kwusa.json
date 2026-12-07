@@ -1,0 +1,51 @@
+{
+  "handle": "kwusa",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/kwusa",
+      "attempts": [
+        "1:2026-11-19T14:06:59+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 61784,
+      "published": "2026-11-19T01:55:57+00:00",
+      "text": "[키움 글로벌 ETF 김진영]  미국 ETF 분석 - Schwab US Dividend Equity ETF ( SCHD.US ) 연금 투자의 정석 ▶  ETF 개요 -Dow Jones U.S. Dividend 100 Index를 추종하며, 배당·재무지표를 기준으로 미국 우량 배당주 100종목에 투자하는 패시브 ETF임 -11월 기준 운용자산은 약 1,239억 달러, 총보수는 연 0.06%, 최근 12개월 분배수익률은 약 2.94%이며 분기 배당을 지급 -필수소비재·헬스케어·IT 비중이 높고, Texas Instruments·P&G·코카콜라 등을 편입해 배당 인컴과 장기 자본차익을 추구 ▶ 배당 성장성과 재무건전성에 기반한 장기 인컴 투자 -기초지수의 연평균 배당증가율은 6.7%로 같은 기간 미국 물가상승률(약 2.6%)을 웃돌았으며, 배당수익률도 3.40%로 미국 전체 주식시장 지수(1.08%)의 3배 이상 -필수소비재·헬스케어 등 방어 업종 비중이 높아 성장주 중심 포트폴리오의 분산 수단으로 활용 가능 -고금리 지속과 경기민감 업종의 실적 변동은 부담 요인으로, 단기 배당보다 배당의 지속성과 장기 총수익률을 고려한 접근 필요 ▶  국내 연금 투자의 정석인 한국판 ‘SCHD’ -ACE·SOL·TIGER 미국배당다우존스 등 Dow Jones U.S. Dividend 100 Index를 추종하는 상품이 상장돼 있음 -KODEX 미국배당다우존스액티브를 비롯해 커버드콜형·생애주기형·미국 국채 혼합형 등 전략별 상품으로 선택지가 확대되는 중 -투자자는 상품별 전략과 은퇴 시점, 현금흐름 필요에 따라 적합한 유형을 선택할 수 있음 ▶  보고서:  https://bbn.kiwoom.com/rfTP807 더 많은 해외주식 리서치 자료를 보고싶으신 분은 키움증권 앱 영웅문S#에 접속하셔서 해외주식/리서치 메뉴에서 확인하세요! (참고: 영웅문S#이 설치된 단말기에서만 확인이 가능 합니다.  https://invest.kiwoom.com/inv/no/3176 )",
+      "external_links": [
+        "http://SCHD.US/",
+        "https://bbn.kiwoom.com/rfTP807",
+        "https://invest.kiwoom.com/inv/no/3176"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 61763,
+    "published": "2026-11-13T15:08:09+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      61768,
+      61768
+    ],
+    [
+      61773,
+      61773
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 61784,
+  "last_processed_timestamp": "2026-11-19T01:55:57+00:00",
+  "latest_in_window_id": 61784,
+  "latest_in_window_timestamp": "2026-11-19T01:55:57+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 61784,
+    "published": "2026-11-19T01:55:57+00:00"
+  },
+  "latest_confirmed_id": 61784,
+  "latest_confirmed_timestamp": "2026-11-19T01:55:57+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

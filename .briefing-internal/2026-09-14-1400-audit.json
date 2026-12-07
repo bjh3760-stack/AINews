@@ -1,0 +1,621 @@
+{
+  "run": "2026-09-14-1400-recovery",
+  "window": {
+    "start": "2026-09-14T08:40:00+09:00",
+    "end": "2026-09-14T14:00:00+09:00",
+    "baseline": "2026-09-14-0900"
+  },
+  "telegram": {
+    "rows": [
+      {
+        "batch": 1,
+        "handle": "kwusa",
+        "preferred_path": "t.me/s/kwusa",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /60754",
+        "newest_confirmed": "ID 60754; clock 22:29; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; concrete; alternate",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 1,
+        "handle": "chinadagudong",
+        "preferred_path": "t.me/s/chinadagudong",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /4238",
+        "newest_confirmed": "ID 4238; clock 01:36; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; concrete; alternate",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 1,
+        "handle": "jkc123",
+        "preferred_path": "future-before cursor engine",
+        "direct_root": "SAFE_OPEN",
+        "preview": "SAFE_OPEN",
+        "saved_cursor": "6244 / time unavailable",
+        "tip_discovery": "before 6276 and 6308",
+        "newest_confirmed": null,
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "tip",
+          "all timestamps"
+        ],
+        "attempts": "landing; before6276; before6308; alternate; concrete6244",
+        "external_calls": 3,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 1,
+        "handle": "merITz_tech",
+        "preferred_path": "t.me/s/merITz_tech",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /18661",
+        "newest_confirmed": "ID 18661; clock 23:52; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; concrete; alternate",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 1,
+        "handle": "china_kis",
+        "preferred_path": "t.me/s/china_kis",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /3934; later root post visible",
+        "newest_confirmed": "ID 3934; root clock 23:51; latest ID unresolved",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "latest ID",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; concrete; alternate",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 2,
+        "handle": "GlobalTechMoon",
+        "preferred_path": "t.me/s/GlobalTechMoon",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /1525",
+        "newest_confirmed": "ID 1525; clock 22:44; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; concrete; alternate",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 2,
+        "handle": "auto_revolution",
+        "preferred_path": "daolresearch landing → Preview",
+        "direct_root": "SAFE_OPEN",
+        "preview": "official mirror BODY_CLOCK_ONLY; matching 유지웅 feed",
+        "saved_cursor": null,
+        "tip_discovery": "same-firm official mirror",
+        "newest_confirmed": "mirror clock 21:57; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "mirror tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "original root; landing; mirror root; mirror preview",
+        "external_calls": 2,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0",
+        "preferred_path_change": "original failed; official mirror recovered matching author"
+      },
+      {
+        "batch": 2,
+        "handle": "KISemicon",
+        "preferred_path": "t.me/s/KISemicon",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + latest time-link",
+        "newest_confirmed": "clock 22:11; ID/calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "ID",
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; alternate; concrete",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 2,
+        "handle": "chinaitev",
+        "preferred_path": "landing → Preview",
+        "direct_root": "SAFE_OPEN",
+        "preview": "BODY_CLOCK_ONLY",
+        "saved_cursor": null,
+        "tip_discovery": "Preview + concrete /5236",
+        "newest_confirmed": "ID 5236; clock 22:24; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; preview; concrete",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0",
+        "preferred_path_change": "root failed; Preview recovered bodies"
+      },
+      {
+        "batch": 3,
+        "handle": "joonsungkim",
+        "preferred_path": "t.me/s/joonsungkim",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /5950",
+        "newest_confirmed": "ID 5950; clock 22:45; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; alternate; concrete",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 3,
+        "handle": "auto_call",
+        "preferred_path": "landing → Preview",
+        "direct_root": "SAFE_OPEN",
+        "preview": "BODY_CLOCK_ONLY",
+        "saved_cursor": null,
+        "tip_discovery": "Preview + concrete /5616",
+        "newest_confirmed": "ID 5616; clock 04:03; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; preview; concrete",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0",
+        "preferred_path_change": "root failed; Preview recovered bodies"
+      },
+      {
+        "batch": 3,
+        "handle": "HANAchina",
+        "preferred_path": "t.me/s/HANAchina",
+        "direct_root": "BODY_CLOCK_ONLY",
+        "preview": "landing and alternate available",
+        "saved_cursor": null,
+        "tip_discovery": "root + concrete /68862",
+        "newest_confirmed": "ID 68862; clock 04:49; calendar date unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "calendar timestamp",
+          "tip completeness",
+          "pre-window boundary"
+        ],
+        "attempts": "root; landing; alternate; concrete",
+        "external_calls": 1,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      },
+      {
+        "batch": 3,
+        "handle": "G2strategy",
+        "preferred_path": "concrete latest-ID engine",
+        "direct_root": "SAFE_OPEN",
+        "preview": "SAFE_OPEN",
+        "saved_cursor": null,
+        "tip_discovery": "exact-domain old anchor /32486 + before32518/33000",
+        "newest_confirmed": "old ID 32486; current date/tip unavailable",
+        "newest_in_window": null,
+        "pre_window_boundary": null,
+        "unresolved_gaps": [
+          "saved cursor missing",
+          "current tip",
+          "timestamps",
+          "pre-window boundary"
+        ],
+        "attempts": "landing; root; concrete32486; before32518; before33000; /s recovery",
+        "external_calls": 3,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published": "0/0"
+      }
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 0,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 13,
+      "BLOCKED": 0,
+      "TOTAL": 13
+    },
+    "external_discovery_calls": 18,
+    "valid_news": 0,
+    "candidates": 0,
+    "selected": 0,
+    "published": 0,
+    "note": "No channel had both full calendar timestamp and tip/boundary proof. Zero-news was not asserted."
+  },
+  "global": [
+    {
+      "source": "TrendForce",
+      "official_urls": [
+        "https://www.trendforce.com/presscenter/news",
+        "https://www.trendforce.com/presscenter",
+        "https://www.trendforce.com/news/"
+      ],
+      "access": "OK",
+      "newest": "Sandisk HBM·LPDDR hiring / 2026-09-14 12:46:27 KST",
+      "pre_window_boundary": "TrendForce News 2026-09-11",
+      "raw": 5,
+      "in_window": 3,
+      "body_verified": 3,
+      "relevant": 3,
+      "selected": 3,
+      "status": "SELECTED + ARCHIVE_LAG_DETECTED",
+      "exclusions": [
+        "China high-purity quartz 2026-09-14 08:30:31 KST: pre-window"
+      ]
+    },
+    {
+      "source": "Omdia",
+      "official_urls": [
+        "https://omdia.tech.informa.com/pr",
+        "https://omdia.tech.informa.com/blogs"
+      ],
+      "access": "OK",
+      "newest": "Data quality doesn't mean what it used to mean / 2026-09-11",
+      "pre_window_boundary": "both listings crossed 2026-09-11",
+      "raw": 4,
+      "in_window": 0,
+      "body_verified": 0,
+      "relevant": 0,
+      "selected": 0,
+      "status": "COVERAGE_OK_0",
+      "exclusions": [
+        "all pre-window"
+      ]
+    },
+    {
+      "source": "SemiAnalysis",
+      "official_urls": [
+        "https://newsletter.semianalysis.com/archive"
+      ],
+      "access": "OK",
+      "newest": "Long Live the Short King / archive 11 hrs ago",
+      "pre_window_boundary": "Nvidia's Backstop Universe / 2026-09-11",
+      "raw": 2,
+      "in_window": 0,
+      "body_verified": 0,
+      "relevant": 0,
+      "selected": 0,
+      "status": "COVERAGE_OK_0",
+      "exclusions": [
+        "top item pre-window and already in 09:00 snapshot"
+      ]
+    },
+    {
+      "source": "TechInsights",
+      "official_urls": [
+        "https://www.techinsights.com/about-techinsights/overview/newsroom",
+        "https://www.techinsights.com/resources/blogs",
+        "https://www.techinsights.com/"
+      ],
+      "access": "OK",
+      "newest": "future event 2026-09-17 excluded",
+      "pre_window_boundary": "latest published content 2026-09-10",
+      "raw": 3,
+      "in_window": 0,
+      "body_verified": 0,
+      "relevant": 0,
+      "selected": 0,
+      "status": "COVERAGE_OK_0",
+      "exclusions": [
+        "future event guard",
+        "published content pre-window"
+      ]
+    },
+    {
+      "source": "Tom's Hardware",
+      "official_urls": [
+        "https://www.tomshardware.com/news/archive",
+        "https://www.tomshardware.com/",
+        "https://www.tomshardware.com/news",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence",
+        "https://www.tomshardware.com/pc-components/storage"
+      ],
+      "access": "OK",
+      "newest": "Ryzen 7 9850X3D deal / 2026-09-13 23:28:06 KST",
+      "pre_window_boundary": "2026-09-13 publisher timestamp",
+      "raw": 12,
+      "in_window": 0,
+      "body_verified": 0,
+      "relevant": 0,
+      "selected": 0,
+      "status": "COVERAGE_OK_0",
+      "exclusions": [
+        "all pre-window"
+      ]
+    }
+  ],
+  "tech_blog": {
+    "rows": [
+      {
+        "source": "AWS",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "TIMELINE_PARTIAL",
+        "reason": "What's New chronology not fully exposed"
+      },
+      {
+        "source": "Google",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "latest publisher-dated item 2026-09-11"
+      },
+      {
+        "source": "Meta",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "latest Engineering and AI items pre-window"
+      },
+      {
+        "source": "Microsoft",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Azure and Research boundaries pre-window"
+      },
+      {
+        "source": "Oracle",
+        "raw": 6,
+        "first_party_verified": 6,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "OCI, Database and AI category tops dated 2026-09-11 or earlier"
+      },
+      {
+        "source": "Alibaba",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "latest official-author item 2026-09-11"
+      },
+      {
+        "source": "AMD",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "TIMELINE_PARTIAL",
+        "reason": "dynamic technical listing incomplete; ROCm recovery latest 2026-09-09"
+      },
+      {
+        "source": "NVIDIA",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Developer Blog latest 2026-09-10"
+      },
+      {
+        "source": "Huawei",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "TIMELINE_PARTIAL",
+        "reason": "English listing unavailable; official-author chronology incomplete"
+      },
+      {
+        "source": "Anthropic",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Engineering, Research and News latest boundary 2026-09-10"
+      },
+      {
+        "source": "OpenAI",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Developers, News and Research latest boundary 2026-09-11"
+      },
+      {
+        "source": "Gemini",
+        "raw": 3,
+        "first_party_verified": 3,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "DeepMind, Gemini and changelog latest boundary 2026-09-10"
+      },
+      {
+        "source": "ZhipuAI",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "TIMELINE_PARTIAL",
+        "reason": "release notes pre-window; blog chronology unavailable"
+      },
+      {
+        "source": "Samsung Semiconductor",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "normal first-party fallback; canonical latest 2026-09-10 14:31:55 KST"
+      },
+      {
+        "source": "SK hynix",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Tech & AI latest 2026-09-09"
+      },
+      {
+        "source": "Micron",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "normal first-party fallback; canonical latest 2026-09-04 21:00 KST"
+      },
+      {
+        "source": "CXMT",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "Newsroom latest 2026-09-07"
+      },
+      {
+        "source": "Kioxia",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "COVERAGE_OK_0",
+        "reason": "News listing latest 2026-08-27"
+      },
+      {
+        "source": "Sandisk",
+        "raw": 2,
+        "first_party_verified": 2,
+        "body_time_verified": 0,
+        "published": 0,
+        "status": "TIMELINE_PARTIAL",
+        "reason": "newsroom root weak; canonical press-release chronology unavailable"
+      }
+    ],
+    "raw": 49,
+    "first_party_verified": 49,
+    "body_time_verified": 0,
+    "published": 0,
+    "executive_summary_count": 0
+  },
+  "main": {
+    "raw_verified": 11,
+    "selected": 6,
+    "groups": {
+      "general": 0,
+      "China": 4,
+      "physical_ai_automotive": 2
+    }
+  },
+  "public_sanitization": {
+    "checked": [
+      "all 13 handles",
+      "Telegram",
+      "텔레그램",
+      "t.me",
+      "telegram.me",
+      "Telemetr",
+      "TGStat",
+      "TG.ME"
+    ],
+    "hits": 0
+  }
+}

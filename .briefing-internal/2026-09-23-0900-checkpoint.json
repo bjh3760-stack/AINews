@@ -1,0 +1,51 @@
+{
+  "run_id": "2026-09-23-0900",
+  "window": "2026-09-22 14:00 to 2026-09-23 08:40 KST",
+  "source_order": ["GLOBAL_MARKET_RESEARCH", "TECH_BLOG", "TELEGRAM"],
+  "global": {
+    "sources": ["TrendForce", "Omdia", "SemiAnalysis", "TechInsights", "Tom's Hardware"],
+    "raw": 0,
+    "in_window": 0,
+    "body_time_verified": 0,
+    "relevant": 0,
+    "selected": 0,
+    "status": "COVERAGE_OK_0"
+  },
+  "tech_blog": {
+    "first_party_sources_checked": 19,
+    "raw": 0,
+    "body_time_verified": 0,
+    "published": 0,
+    "status": "COVERAGE_OK_0"
+  },
+  "telegram": {
+    "active_channels": 10,
+    "excluded_channels_not_accessed": ["jkc123", "chinaitev", "G2strategy"],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 0,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 10,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "external_discovery_calls": 0,
+    "selected": 0,
+    "published": 0,
+    "rows": [
+      {"handle":"kwusa","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"chinadagudong","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"merITz_tech","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"china_kis","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"GlobalTechMoon","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"auto_revolution","terminal_state":"STALE_WARNING","reason":"original and official mirror chronology not independently re-established"},
+      {"handle":"KISemicon","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"joonsungkim","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"auto_call","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"},
+      {"handle":"HANAchina","terminal_state":"STALE_WARNING","reason":"prior checkpoint exists; current tip and pre-window boundary not independently re-established"}
+    ]
+  },
+  "content_ready": true,
+  "public_sanitization": "pending_site_write"
+}

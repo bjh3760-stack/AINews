@@ -1,0 +1,447 @@
+{
+  "content_ready": true,
+  "collection_cutoff_kst": "2026-11-23T08:40:00+09:00",
+  "main_news_window_kst": {
+    "start": "2026-11-22T14:00:00+09:00",
+    "end": "2026-11-23T08:40:00+09:00"
+  },
+  "eligible_publisher_dates_kst": [
+    "2026-11-22",
+    "2026-11-23"
+  ],
+  "site_preflight": {
+    "project_id": "appgprj_6a8f8ff56e48819182de0a5996952938",
+    "live_version": "261",
+    "live_source_commit": "285c7ff4be160c9a951076c302af2634002e58b1",
+    "checked_out_commit": "285c7ff4be160c9a951076c302af2634002e58b1",
+    "archive_snapshot_count": 152,
+    "archive_readable": true,
+    "rolling_ledger_readable": false,
+    "rolling_ledger_status": "72H_COMPARE_SKIPPED_NO_LEDGER",
+    "published_archive_exact_url_title_index_readable": true,
+    "telegram_checkpoint_stores_readable": 9,
+    "status": "OK"
+  },
+  "source_audit": {
+    "main_news": [
+      {
+        "source": "EET China",
+        "official_surfaces": ["https://www.eet-china.com/mp"],
+        "latest_observed_title": "OpenAI가 2027년 pretraining 진전과 강력한 model의 monitoring 필요성을 제기했음",
+        "publisher_datetime": "2026-11-23T07:14:00+08:00",
+        "reported_kst": "2026-11-23T08:14:00+09:00",
+        "canonical_url": "https://www.eet-china.com/mp/a541120.html",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": true,
+        "in_window_verified": 4,
+        "status": "COVERAGE_OK"
+      },
+      {
+        "source": "Ijiwei",
+        "official_surfaces": [
+          "https://www.ijiwei.com/jwnews",
+          "https://www.ijiwei.com/jwnictation",
+          "https://www.laoyaoba.com/api/rss/hbb"
+        ],
+        "latest_observed_title": "〖头条〗突发!三安光电总经理辞职；迈特芯MEGA188芯片成功点亮；英伟达,遭刑事调查！",
+        "publisher_datetime": "6分钟前",
+        "fetch_kst": "2026-11-23T08:43:00+09:00",
+        "estimated_kst": "2026-11-23T08:37:00+09:00",
+        "uncertainty_range_kst": "2026-11-23T08:36:00+09:00–2026-11-23T08:38:00+09:00",
+        "ambiguity": "RELATIVE_TIME_BODY_UNVERIFIED_HELD_OUT",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "PARTIAL",
+        "gap": "The fresh official listing exposed only a relative-time card and image links; a canonical body/date could not be established. The official RSS returned a publisher internal error."
+      },
+      {
+        "source": "Tom's Hardware",
+        "official_surfaces": ["https://www.tomshardware.com/news/archive"],
+        "latest_observed_title": "17-year-old Windows 7 gets unofficial DirectX 12 and Vulkan 1.4 support — enthusiasts bring Nvidia RTX 50, AMD RX 9000, and Intel Arc GPUs to the aging OS",
+        "publisher_datetime": "2026-11-22 (date only)",
+        "canonical_url": "https://www.tomshardware.com/software/windows/17-year-old-windows-7-gets-unofficial-directx-12-and-vulkan-1-4-support-enthusiasts-bring-nvidia-rtx-50-amd-rx-9000-and-intel-arc-gpus-to-the-aging-os",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": true,
+        "in_window_verified": 0,
+        "status": "PARTIAL",
+        "gap": "The official archive and bodies exposed date-only Nov. 22 publication evidence, whose unresolved interval overlaps the 14:00 KST window boundary; candidates were held out as TIME_WINDOW_AMBIGUOUS."
+      },
+      {
+        "source": "DigiTimes",
+        "official_surfaces": ["https://www.digitimes.com/calendar.php?d=7d"],
+        "latest_observed_title": "확인 불가",
+        "publisher_datetime": "확인 불가",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "BLOCKED",
+        "gap": "The required calendar surface returned the publisher's unusual-traffic HTTP 403 response; no access-control bypass was attempted."
+      },
+      {
+        "source": "EETimes Taiwan",
+        "official_surfaces": ["https://www.eettaiwan.com/news/"],
+        "latest_observed_title": "확인 불가",
+        "publisher_datetime": "2026-11-20 (date only)",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "PARTIAL",
+        "gap": "The official listing exposed a date-only latest card outside the window, but its canonical body and complete publisher-owned older boundary could not be established."
+      },
+      {
+        "source": "TechNews Taiwan",
+        "official_surfaces": ["https://cdn.technews.tw/"],
+        "latest_observed_title": "Google 2028 年 TPU 產量恐超車輝達，英特爾有望成擴產關鍵",
+        "publisher_datetime": "2026-07-31T11:00:00+08:00 (stale official response)",
+        "reported_kst": "2026-07-31T12:00:00+09:00",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "PARTIAL",
+        "gap": "The required CDN surface returned a stale cached listing and the current canonical bodies were not accessible on the approved first-party path."
+      }
+    ],
+    "tech_blog": [
+      {
+        "source": "Samsung Semiconductor",
+        "official_surfaces": ["https://semiconductor.samsung.com/news-events/tech-blog/"],
+        "latest_observed_title": "Defect Agent: AI로 진화하는 반도체 결함 제어",
+        "publisher_datetime": "2026-11-16 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0",
+        "boundary": "The publisher-owned fallback established a Nov. 16 item, older than both eligible dates."
+      },
+      {
+        "source": "SK hynix",
+        "official_surfaces": ["https://news.skhynix.com/en/category/tech-and-ai/"],
+        "latest_observed_title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Supercomputing 2026",
+        "publisher_datetime": "2026-11-20 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      },
+      {
+        "source": "Micron",
+        "official_surfaces": ["https://www.micron.com/about/blog"],
+        "latest_observed_title": "One question, tens of thousands of tokens",
+        "publisher_datetime": "2026-11-16 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0",
+        "boundary": "The publisher-owned search fallback and canonical body metadata established the older boundary after the primary listing returned a client shell."
+      },
+      {
+        "source": "CXMT",
+        "official_surfaces": ["https://www.cxmt.com/en/news.html"],
+        "latest_observed_title": "CXMT Announces Mass Production of 5th-Generation DRAM Technology Platform",
+        "publisher_datetime": "2026-09-20 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      },
+      {
+        "source": "Kioxia",
+        "official_surfaces": ["https://www.kioxia.com/en-jp/news.html"],
+        "latest_observed_title": "Updated overall Sustainability pages.",
+        "publisher_datetime": "2026-11-19 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      },
+      {
+        "source": "Sandisk",
+        "official_surfaces": ["https://www.sandisk.com/company/newsroom"],
+        "latest_observed_title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+        "publisher_datetime": "2026-10-29 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      }
+    ],
+    "global_research": [
+      {
+        "source": "TrendForce",
+        "official_surfaces": ["https://www.trendforce.com/news/"],
+        "latest_observed_title": "[News] Beyond Megaspeed: Southeast Asia’s China-Linked AI Compute Network in Spotlight—Key Players at a Glance",
+        "publisher_datetime": "2026-11-23 (date only)",
+        "canonical_url": "https://www.trendforce.com/news/2026/11/23/news-beyond-megaspeed-u-s-chip-curbs-spotlight-southeast-asias-china-linked-ai-compute-network-key-players-at-a-glance/",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": true,
+        "verified_in_scope": 1,
+        "published_after_dedup": 1,
+        "status": "COVERAGE_OK"
+      },
+      {
+        "source": "Omdia",
+        "official_surfaces": ["https://omdia.tech.informa.com/pr", "https://omdia.tech.informa.com/blogs"],
+        "latest_observed_title": "Baidu World 2026 highlights the shift toward organization-level AI",
+        "publisher_datetime": "2026-11-20 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      },
+      {
+        "source": "SemiAnalysis",
+        "official_surfaces": ["https://newsletter.semianalysis.com/archive"],
+        "latest_observed_title": "Nvidia and the World Without Jensen",
+        "publisher_datetime": "2026-11-12 (date only)",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "COVERAGE_OK_0"
+      },
+      {
+        "source": "TechInsights",
+        "official_surfaces": [
+          "https://www.techinsights.com/about-techinsights/overview/newsroom",
+          "https://www.techinsights.com/resources/blogs"
+        ],
+        "latest_observed_title": "확인 불가",
+        "publisher_datetime": "확인 불가",
+        "verified_in_scope": 0,
+        "published_after_dedup": 0,
+        "status": "PARTIAL",
+        "gap": "The official surfaces exposed event dates and stale cards, but no current publisher-owned article publication date and complete Nov. 22–23 boundary could be verified."
+      }
+    ]
+  },
+  "ranking": {
+    "일반": [
+      {
+        "rank": 1,
+        "headline": "AI server 공급업체가 기존 주문에도 최대 45%의 추가가격을 요구하고 있음",
+        "source": "EET China",
+        "publisher_time": "2026-11-23 00:30 KST",
+        "score": 93,
+        "reason": "AI server deployment 비용과 DRAM·GPU 공급압력을 함께 보여주며 memory relevance가 높음",
+        "published_top5": true
+      },
+      {
+        "rank": 2,
+        "headline": "Taiwan이 Tainan 첨단공정 단지의 전력망에 TWD109.6B를 투자함",
+        "source": "Economic Daily News",
+        "publisher_time": "2026-11-23 08:27 KST (Telegram-owned post evidence)",
+        "score": 88,
+        "reason": "AI·advanced-node 공급에 필요한 대규모 grid capacity가 구체화됨",
+        "published_top5": true
+      },
+      {
+        "rank": 3,
+        "headline": "AI infrastructure의 전력·냉각·운전자금 부족 가능성이 제기됐음",
+        "source": "업계동향",
+        "publisher_time": "2026-11-23 07:07 KST (Telegram-owned post evidence)",
+        "score": 84,
+        "reason": "전력·냉각·HBM 공급과 자금조달을 하나의 deployment bottleneck으로 다룸",
+        "published_top5": true
+      },
+      {
+        "rank": 4,
+        "headline": "OpenAI가 2027년 pretraining 진전과 강력한 model의 monitoring 필요성을 제기했음",
+        "source": "EET China",
+        "publisher_time": "2026-11-23 08:14 KST",
+        "score": 81,
+        "reason": "frontier model capability와 monitoring governance를 직접 다룸",
+        "published_top5": true
+      },
+      {
+        "rank": 5,
+        "headline": "Trump가 해외 data center를 건설하는 미국 기업에 제재를 예고했음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-23 08:02 KST (Telegram-owned post evidence)",
+        "score": 77,
+        "reason": "global AI compute 배치에 영향을 줄 수 있는 정책 신호임",
+        "published_top5": true
+      },
+      {
+        "rank": 6,
+        "headline": "SpaceX의 GPU 구매자금 조달 구조가 공개됐음",
+        "source": "업계동향",
+        "publisher_time": "2026-11-22 21:39 KST (Telegram-owned post evidence)",
+        "score": 66,
+        "reason": "AI financing reach는 크지만 financial milestone 중심이라 기술·deployment 항목보다 낮게 평가함",
+        "published_top5": false
+      }
+    ],
+    "China": [
+      {
+        "rank": 1,
+        "headline": "MiniMax가 AI model 기반 자동화 암호분석 성과를 공개했음",
+        "source": "EET China",
+        "publisher_time": "2026-11-22 22:15 KST",
+        "score": 86,
+        "reason": "AI4S capability와 novelty가 높고 실용 cryptanalysis 주장까지 포함함",
+        "published_top5": true
+      },
+      {
+        "rank": 2,
+        "headline": "미국이 NVIDIA의 중국 chip 판매와 compliance 책임을 조사하고 있음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-23 02:48 KST",
+        "score": 81,
+        "reason": "AI accelerator supply와 export-control deployment reach가 직접적임",
+        "published_top5": true
+      },
+      {
+        "rank": 3,
+        "headline": "중국 open-weight AI model이 미국 software·robotics 시장으로 확산되고 있음",
+        "source": "Global Economic",
+        "publisher_time": "2026-11-23 08:01 KST (Telegram-owned post evidence)",
+        "score": 75,
+        "reason": "on-device·robotics deployment와 commercial reach가 확인됨",
+        "published_top5": true
+      }
+    ],
+    "Physical AI/Automotive": [
+      {
+        "rank": 1,
+        "headline": "Tesla가 FSD V15와 camera 기반 Reality View를 배포했음",
+        "source": "WallstreetCN",
+        "publisher_time": "2026-11-22 21:18 KST (Telegram-owned post evidence)",
+        "score": 86,
+        "reason": "실제 ADAS software 배포와 perception·planning 표시기능 변화가 구체적임",
+        "published_top5": true
+      },
+      {
+        "rank": 2,
+        "headline": "Waymo가 통제된 고속도로 차선과 수신호 인지오류로 자율주행차를 recall했음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-23 07:38 KST (Telegram-owned post evidence)",
+        "score": 83,
+        "reason": "robotaxi safety correction과 NHTSA regulatory reach가 직접적임",
+        "published_top5": true
+      },
+      {
+        "rank": 3,
+        "headline": "XPeng AeroHT의 A868이 full-scale tilt-transition 비행에 성공했음",
+        "source": "EET China",
+        "publisher_time": "2026-11-22 22:43 KST",
+        "score": 76,
+        "reason": "full-scale flight-control transition을 검증한 material deployment milestone임",
+        "published_top5": true
+      }
+    ]
+  },
+  "deduplication": {
+    "status": "72H_COMPARE_SKIPPED_NO_LEDGER",
+    "semantic_72h_comparison_passed": false,
+    "within_run_exact_url_title_checked": true,
+    "published_archive_exact_url_title_checked": true
+  },
+  "dedup_exclusions": [
+    {
+      "event": "Micron Singapore HBM equipment and capacity investment",
+      "reason": "Semantically identical event already published in the 2026-11-20 archive."
+    },
+    {
+      "event": "NVIDIA Azure Vera Rubin deployment",
+      "reason": "Semantically identical event already published in the 2026-11-20 archive."
+    },
+    {
+      "event": "Samsung memory capacity commitments through 2029–2031",
+      "reason": "Previously published Samsung capacity commitment event; no body-verified material update established."
+    },
+    {
+      "event": "Tom's Hardware Nov. 22 date-only candidates",
+      "reason": "Publisher date-only uncertainty crossed the Main News start boundary; held out as TIME_WINDOW_AMBIGUOUS."
+    }
+  ],
+  "public_payload": {
+    "slot": "2026-11-23-0900",
+    "executive_summary_bullets": 3,
+    "sections": ["Main News", "Tech Blog", "Global Market Research"],
+    "main_news": {
+      "일반": 5,
+      "China": 3,
+      "Physical AI/Automotive": 3
+    },
+    "tech_blog": {
+      "total": 0,
+      "source_rows": 6,
+      "sources": ["Samsung Semiconductor", "SK hynix", "Micron", "CXMT", "Kioxia", "Sandisk"]
+    },
+    "global_research": {
+      "total": 1,
+      "source_rows": 4,
+      "nonzero": {"TrendForce": 1}
+    },
+    "public_telegram_identifier_hits": [],
+    "status": "CONTENT_READY"
+  },
+  "attempt_log": [
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:17+09:00",
+      "endpoint": "https://telegram.me/s/kwusa",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:21+09:00",
+      "endpoint": "https://telegram.me/s/chinadagudong",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:26+09:00",
+      "endpoint": "https://telegram.me/s/merITz_tech",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:31+09:00",
+      "endpoint": "https://telegram.me/s/china_kis",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:35+09:00",
+      "endpoint": "https://telegram.me/s/GlobalTechMoon",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:40+09:00",
+      "endpoint": "https://telegram.me/s/KISemicon",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:45+09:00",
+      "endpoint": "https://telegram.me/s/joonsungkim",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:50+09:00",
+      "endpoint": "https://telegram.me/s/HANAchina",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:55+09:00",
+      "endpoint": "https://telegram.me/s/HANAchina?before=72554",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "timestamp_kst": "2026-11-23T08:40:59+09:00",
+      "endpoint": "https://telegram.me/s/autoteamkorea",
+      "result": "OK"
+    },
+    {
+      "attempt": 1,
+      "endpoint": "https://www.digitimes.com/calendar.php?d=7d",
+      "result": "HTTP 403 unusual-traffic response; non-retryable BLOCKED"
+    },
+    {
+      "attempt": 1,
+      "endpoint": "https://www.laoyaoba.com/api/rss/hbb",
+      "result": "Publisher internal error; PARTIAL"
+    }
+  ]
+}

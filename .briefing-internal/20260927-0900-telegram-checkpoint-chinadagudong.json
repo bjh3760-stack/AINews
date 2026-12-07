@@ -1,0 +1,39 @@
+{
+  "handle": "chinadagudong",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/chinadagudong",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4268,
+      "published": "2026-09-26T10:54:12+00:00",
+      "text": "중국측에서 공식 발표한  [미중 정상회담 8대 성과 합의] 1.  ‘건설적 전략 안정 관계’ 구축 상호 존중·공정·대등을 기반으로 미중 관계 안정적 관리에 합의 2.  APEC·G20 상호 지원 상대국이 주최하는 APEC·G20 정상회의의 성공적 개최 지원 및 정상 참석 의사 확인 3.  이란·국제수로 문제 공동 인식 이란의 핵무기 비개발 원칙 재확인 국제수로에 대한 일방적 통행료 부과 반대 4.  2차 세계대전 공동 역사 재확인 중·미가 2차 세계대전 당시 동맹국으로 공동 전투했다는 역사적 인식 공유 5.  경제·무역 협상 성과 이행 무역이사회 등 협의 메커니즘 추진 ‘300억달러’ 규모의 상호 관세 인하 조치 합의 쿠알라룸푸르 무역협상 성과 연장 및 이행 6.  마약·법집행 협력 강화 신종 향정신성물질·전구체 화학물질 관련 사건 공동 수사 양국에서 관련 용의자 수십 명 검거 7.  미중 AI 대화 공식 신설 AI의 위험과 편익에 대한 정례 대화 구축 11월 차기 AI 대화 개최 AI 관련 사건 발생 시 소통 채널 구축 8.  판다 교류 지속 중국이 애틀랜타 동물원에 임대하는 자이언트판다 한 쌍의 미국 도착을 미측이 환영 ——————— 의미있는 내용이 딱히 없어보입니다...",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 4249,
+    "published": "2026-09-17T10:35:34+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4268,
+  "last_processed_timestamp": "2026-09-26T10:54:12+00:00",
+  "latest_in_window_id": 4268,
+  "latest_in_window_timestamp": "2026-09-26T10:54:12+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4268,
+    "published": "2026-09-26T10:54:12+00:00"
+  },
+  "latest_confirmed_id": 4268,
+  "latest_confirmed_timestamp": "2026-09-26T10:54:12+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

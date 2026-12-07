@@ -1,0 +1,23 @@
+{
+  "run_id": "2026-09-21-0900",
+  "policy": "Telegram Checkpoint Bootstrap Recovery V4.4",
+  "window": "2026-09-17T14:00:00+09:00/2026-09-21T08:40:00+09:00",
+  "state_load": "STALE_BASELINE_ONLY",
+  "channels": [
+    {"batch":1,"handle":"kwusa","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":1,"handle":"chinadagudong","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":1,"handle":"jkc123","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":1,"handle":"merITz_tech","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":1,"handle":"china_kis","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":2,"handle":"GlobalTechMoon","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":2,"handle":"auto_revolution","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":2,"handle":"KISemicon","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":2,"handle":"chinaitev","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":3,"handle":"joonsungkim","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":3,"handle":"auto_call","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":3,"handle":"HANAchina","terminal_state":"STALE_WARNING","selected":0},
+    {"batch":3,"handle":"G2strategy","terminal_state":"STALE_WARNING","selected":0}
+  ],
+  "terminal_totals": {"DIRECT_LIVE":0,"POST_LIVE":0,"FALLBACK_LIVE":0,"CORROBORATED_LIVE":0,"STALE_WARNING":13,"BLOCKED":0,"TOTAL":13},
+  "public_sanitization": "PASS"
+}

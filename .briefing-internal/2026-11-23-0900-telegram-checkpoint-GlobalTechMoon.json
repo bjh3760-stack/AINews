@@ -1,0 +1,38 @@
+{
+  "handle": "GlobalTechMoon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/GlobalTechMoon",
+      "attempts": [
+        "1:2026-11-23T08:40:35+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 1626,
+      "published": "2026-11-22T22:45:34+00:00",
+      "text": "[삼성 문준호의 반.전] 2026년 11월 23일 주요 테크 뉴스 ■ 엔비디아에 대한 SEC 조사의 초점이 잠재적 회계 문제라는 보도. 싱가포르 매출 표시 방식 변경과 AI 금융 구조 관련 가능성 ■ Megaspeed 관련 인물과 Novagate Cloud 등 동남아 법인망을 통한 엔비디아 칩 우회 공급망 의혹 보도 ■ Apollo와 Goldman Sachs, SpaceX의 Vera Rubin GPU 구매를 위한 약 440억 달러 채권 금융의 가격을 확정. 투자 수요로 규모를 확대, 지상용 연산 인프라에 투입 예정 ■ SK하이닉스, Kioxia 간접 지분 14.1% 확보 위한 SPC2 전환사채 전환 결정 ■ 트럼프 대통령, 중국에는 구형 칩만 판매해야 하며 중국과 포괄적 합의를 논의 중이라고 발언. 베센트 재무장관은 H200이 허가를 받아 중국이 구매할 수 있는 가장 첨단 칩이라고 설명 ■ Oracle, OpenAI 인프라 계약 이행에 필요한 자금을 모두 확보했다고 발표 ■ Micron, 싱가포르 HBM 패키징 공장 첫 장비 반입, 2027년 초 초기 생산 목표 ■ Dell·HPE·Lenovo·Supermicro 등 공급업체들이 계약을 체결한 지 수개월 뒤 AI 서버 장비 대금을 최대 45% 더 요구 감사합니다.",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 1607,
+    "published": "2026-11-12T22:41:57+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 1626,
+  "last_processed_timestamp": "2026-11-22T22:45:34+00:00",
+  "latest_in_window_id": 1626,
+  "latest_in_window_timestamp": "2026-11-22T22:45:34+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 1626,
+    "published": "2026-11-22T22:45:34+00:00"
+  },
+  "latest_confirmed_id": 1626,
+  "latest_confirmed_timestamp": "2026-11-22T22:45:34+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

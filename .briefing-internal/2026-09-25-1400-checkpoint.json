@@ -1,0 +1,657 @@
+{
+  "run_id": "2026-09-25-1400",
+  "window": {
+    "start_kst": "2026-09-25T09:00:00+09:00",
+    "end_kst": "2026-09-25T14:00:00+09:00",
+    "baseline": "2026-09-25-0900"
+  },
+  "source_order": [
+    "global_research",
+    "tech_blog",
+    "telegram"
+  ],
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "attempted": 10,
+    "checkpoint_persisted": 10,
+    "channels": [
+      {
+        "handle": "kwusa",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/kwusa",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 60830,
+          "published": "2026-09-22T08:03:11+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 60849,
+        "last_processed_timestamp": "2026-09-24T20:44:57+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 60849,
+          "published": "2026-09-24T20:44:57+00:00"
+        },
+        "latest_confirmed_id": 60849,
+        "latest_confirmed_timestamp": "2026-09-24T20:44:57+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "chinadagudong",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/chinadagudong",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 4265,
+            "published": "2026-09-25T03:10:41+00:00",
+            "text": "https://www.yna.co.kr/view/AKR20260925021200083",
+            "external_links": [
+              "https://www.yna.co.kr/view/AKR20260925021200083"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 4246,
+          "published": "2026-09-17T07:56:14+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4265,
+        "last_processed_timestamp": "2026-09-25T03:10:41+00:00",
+        "latest_in_window_id": 4265,
+        "latest_in_window_timestamp": "2026-09-25T03:10:41+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4265,
+          "published": "2026-09-25T03:10:41+00:00"
+        },
+        "latest_confirmed_id": 4265,
+        "latest_confirmed_timestamp": "2026-09-25T03:10:41+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "merITz_tech",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/merITz_tech",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 18750,
+          "published": "2026-09-21T22:23:50+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 18769,
+        "last_processed_timestamp": "2026-09-24T06:57:42+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 18769,
+          "published": "2026-09-24T06:57:42+00:00"
+        },
+        "latest_confirmed_id": 18769,
+        "latest_confirmed_timestamp": "2026-09-24T06:57:42+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "china_kis",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/china_kis",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 3937,
+          "published": "2026-09-13T00:22:13+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 3956,
+        "last_processed_timestamp": "2026-09-23T08:07:39+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 3956,
+          "published": "2026-09-23T08:07:39+00:00"
+        },
+        "latest_confirmed_id": 3956,
+        "latest_confirmed_timestamp": "2026-09-23T08:07:39+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "GlobalTechMoon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/GlobalTechMoon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 1516,
+          "published": "2026-09-07T07:59:55+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 1535,
+        "last_processed_timestamp": "2026-09-22T03:22:55+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 1535,
+          "published": "2026-09-22T03:22:55+00:00"
+        },
+        "latest_confirmed_id": 1535,
+        "latest_confirmed_timestamp": "2026-09-22T03:22:55+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_revolution",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_revolution",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4649,
+          "published": "2026-09-13T23:15:44+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4663,
+            4663
+          ],
+          [
+            4666,
+            4666
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4669,
+        "last_processed_timestamp": "2026-09-22T22:50:55+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4669,
+          "published": "2026-09-22T22:50:55+00:00"
+        },
+        "latest_confirmed_id": 4669,
+        "latest_confirmed_timestamp": "2026-09-22T22:50:55+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "KISemicon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/KISemicon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4679,
+          "published": "2026-09-07T21:57:39+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4687,
+            4687
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4699,
+        "last_processed_timestamp": "2026-09-22T21:56:21+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4699,
+          "published": "2026-09-22T21:56:21+00:00"
+        },
+        "latest_confirmed_id": 4699,
+        "latest_confirmed_timestamp": "2026-09-22T21:56:21+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "joonsungkim",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/joonsungkim",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5939,
+          "published": "2026-09-01T07:14:08+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5941,
+            5941
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5958,
+        "last_processed_timestamp": "2026-09-22T22:39:50+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5958,
+          "published": "2026-09-22T22:39:50+00:00"
+        },
+        "latest_confirmed_id": 5958,
+        "latest_confirmed_timestamp": "2026-09-22T22:39:50+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_call",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_call",
+            "attempts": [
+              "1:URLError",
+              "2:URLError",
+              "3:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5616,
+          "published": "2026-09-14T04:03:48+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5632,
+            5632
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5636,
+        "last_processed_timestamp": "2026-09-22T22:58:51+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5636,
+          "published": "2026-09-22T22:58:51+00:00"
+        },
+        "latest_confirmed_id": 5636,
+        "latest_confirmed_timestamp": "2026-09-22T22:58:51+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "HANAchina",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/HANAchina",
+            "attempts": [
+              "1:URLError",
+              "2:URLError",
+              "3:OK"
+            ]
+          },
+          {
+            "url": "https://telegram.me/s/HANAchina?before=69391",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 69388,
+            "published": "2026-09-25T00:11:10+00:00",
+            "text": ">>Anthropic, Akamai와 116억 달러 규모 AI 연산 계약 체결 •Anthropic과 Akamai Technologies가 7년간 116억 달러 규모의 연산 계약을 체결했음. 데이터센터 구축을 더욱 확대하는 내용임. 계약에 따라 Akamai는 Anthropic에 CPU 연산 능력을 제공 •최근 CPU가 AI 서비스 지원에 활용되면서 데이터센터의 범용 칩에 대한 수요가 증가하고 있음. Akamai는 Anthropic에 신주인수권도 발행했으며, Anthropic은 주당 111.33달러에 B시리즈 주식을 매입할 수 있는 권리를 보유하게 됨. 이는 Akamai 보통주 770만 주로 전환 가능 •이번 계약은 양사가 올해 초 체결한 18억 달러 규모의 연산 계약에 이은 추가 협력임. 최근 몇 달간 Claude 모델에 대한 고객 수요가 급증하면서 Anthropic은 연산 자원을 대규모로 조달하고 있으며, 협력 대상으로는 Alphabet 산하 Google과 머스크가 이끄는 SpaceX 등이 포함 (중국언론)",
+            "external_links": []
+          },
+          {
+            "post_id": 69389,
+            "published": "2026-09-25T00:12:33+00:00",
+            "text": ">>블루오리진, 1,400억 달러 기업가치로 100억 달러 자금 조달 •블루오리진이 첫 외부 자금조달을 통해 100억 달러를 확보했으며, 기업가치는 1,400억 달러에 달함. 창업자 베이조스는 추가로 20억 달러를 투입해 누적 투자액이 약 300억 달러에 달함. •회사는 2026년 매출을 14억 달러로 예상, 2030년에는 300억 달러를 넘어설 것으로 전망 •이번 자금조달은 블루오리진이 창업자의 단독 자금 투입에서 시장 기반 자금조달로 전환했음을 의미, SpaceX와의 경쟁도 전면적으로 가속화할 전망 >报道：蓝色起源按1400亿美元估值融资100亿美元  https://wallstreetcn.com/articles/3782506#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782506#from=ios"
+            ]
+          },
+          {
+            "post_id": 69390,
+            "published": "2026-09-25T00:23:39+00:00",
+            "text": "~시진핑 \"트럼프와 솔직하고 심도 있는 교류 했다\" ~[속보] 시진핑 \"트럼프와 여러 사안에서 공통된 인식 도달\" https://v.daum.net/v/20260925091349045",
+            "external_links": [
+              "https://v.daum.net/v/20260925091349045"
+            ]
+          },
+          {
+            "post_id": 69391,
+            "published": "2026-09-25T00:33:40+00:00",
+            "text": ">>이란 의회 의장, 베센트 ‘조롱’: 10년물 미 국채 금리 5.1%, 축하한다! •이란 의회 의장 갈리바프는 게시글을 통해 “미국, 축하한다. 10년물 금리가 5.1%로 마감. 이는 2년 전 저점 수준”이라고 밝힘 •이어 “여러분은 이란을 1970년대로 되돌리고 싶은가? 이란이 오만한 아마추어들에게 적합하지 않다는 말을 아무도 해주지 않았나?”라며 “우리가 여러분을 1970년대 물가 수준으로 되돌려 놓겠다. 높은 유가, 디젤 부족, 나팔바지까지 더해서 말이다. 이 향수를 마음껏 즐겨라” •게시글에는 베센트가 시장을 ‘위협’하고 미 국채 금리가 급등했다는 내용의 뉴스도 함께 첨부, 베센트를 ‘아마추어’라고 조롱",
+            "external_links": []
+          },
+          {
+            "post_id": 69392,
+            "published": "2026-09-25T00:43:26+00:00",
+            "text": ">>Muse의 일간활성사용자(DAU) 추이 •SimilarWeb 데이터에 따르면, 출시 이후 Meta의 Muse Agent 일간활성사용자(DAU)가 지속적으로 증가하고 있음. 다만 현재 아직 100만 명에는 도달하지 못했음 >当红炸子鸡！Muse的日活曲线 据SimilarWeb数据，自发布以来，Meta的Muse Agent日活持续走高，但目前尚未达到100万。",
+            "external_links": []
+          },
+          {
+            "post_id": 69393,
+            "published": "2026-09-25T00:45:59+00:00",
+            "text": "» 사이가 좋아 보이는 미중 정상. 두번째는 바이든 전 대통령을 희화화하는 Auto-Pen 사진을 보면서 웃는 모습 » 중간선거를 앞두고 불확실성 변수를 줄이고 싶어하는 트럼프 대통령\n» 사이가 좋아 보이는 미중 정상. 두번째는 바이든 전 대통령을 희화화하는 Auto-Pen 사진을 보면서 웃는 모습 » 중간선거를 앞두고 불확실성 변수를 줄이고 싶어하는 트럼프 대통령",
+            "external_links": []
+          },
+          {
+            "post_id": 69395,
+            "published": "2026-09-25T00:51:40+00:00",
+            "text": "•일본 40년 국채 금리 4.255% 돌파  •日本40年期国债收益率上升5.5个基点至4.255%。 （来自华尔街见闻）",
+            "external_links": []
+          },
+          {
+            "post_id": 69396,
+            "published": "2026-09-25T01:03:20+00:00",
+            "text": "**중국 투자자 기대감도 높지 않은 상태  https://v.daum.net/v/20260925100235932",
+            "external_links": [
+              "https://v.daum.net/v/20260925100235932"
+            ]
+          },
+          {
+            "post_id": 69397,
+            "published": "2026-09-25T01:10:56+00:00",
+            "text": "**중국 기업인 불참  https://v.daum.net/v/20260925094336565",
+            "external_links": [
+              "https://v.daum.net/v/20260925094336565"
+            ]
+          },
+          {
+            "post_id": 69398,
+            "published": "2026-09-25T01:22:21+00:00",
+            "text": ">>시진핑, 트럼프 환영 만찬 축사 •시진핑은 트럼프 대통령과 멜라니아 여사의 환대에 감사를 표하고, 중국의 중추절을 언급하며 양국 국민의 행복과 우의를 기원. 지난 5월 트럼프의 중국 방문에 이어 이번 시진핑의 미국 방문으로 6개월 이내 양국 정상의 상호 방문이 이뤄졌으며, 이날 정상회담에서도 새로운 공감대를 형성해 미중 ‘건설적 전략적 안정 관계’에 새로운 방향을 제시 •미중 관계의 역사를 돌아보며 200여 년간 이어진 양국의 무역·인적 교류와 2차 세계대전 당시 공동 항전, 1970년대 핑퐁외교 등을 언급. 특히 양국 국민 간 교류가 미중 우호 협력의 중요한 민간 기반 •현재 미중 양국은 새로운 역사적 출발점에 서 있다며, 트럼프의 ‘미국을 다시 위대하게’라는 목표와 중국의 ‘중화민족의 위대한 부흥·중국식 현대화’가 모두 원대한 목표. 양국이 서로의 성취를 도울 수 있으며, 대국으로서 책임을 다하고 올바른 공존 방식을 모색해야 한다고 강조 •마지막으로 미중 우호의 새로운 장을 함께 써나가자고 제안하며, 트럼프와 멜라니아의 건강, 중미 양국의 번영과 발전, 양국 국민의 우의를 위해 건배를 제안. 트럼프 대통령과 멜라니아 여사의 건강을 위하여, 미중 양국의 번영과 발전을 위하여, 양국 국민의 우의를 위하여 >习近平在美国总统特朗普举行的欢迎宴会上的祝酒辞（全文）  https://wallstreetcn.com/articles/3782517#from=ios **특별한 내용은 없네요",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782517#from=ios"
+            ]
+          },
+          {
+            "post_id": 69399,
+            "published": "2026-09-25T01:51:44+00:00",
+            "text": "•일본 40년 국채 금리 4.255% 돌파   •日本40年期国债收益率上升5.5个基点至4.255%。 （来自华尔街见闻）\n•선진국 금리 상승에 취약한 홍콩 증시 개장 급락  •항셍테크지수 낙폭 2.5%로 확대…샤오미·알리바바 3% 이상 하락 >摘要：更多消息，持续更新中: 9月25日，恒指低开0.96%，报24523.50点；恒生科技指数跌0.99%。个股方面，阿里巴巴、网易跌超2%，京东健康、比亚迪股份跌近2%。随后恒生科技指数跌幅进一步扩大至2.5%，小米、阿里巴巴跌超3%。A股因中秋节休市。",
+            "external_links": []
+          },
+          {
+            "post_id": 69400,
+            "published": "2026-09-25T02:03:39+00:00",
+            "text": ">>미 주택담보대출 금리 7% 돌파! 고금리로 미국 ‘주거비 부담 위기’ 심화 •미국 30년 만기 고정 주택담보대출 금리가 7.03%까지 상승해 1년 반여 만에 최고치를 기록함. 7%선 돌파로 매수자와 매도자 모두 관망하는 분위기가 심화되면서 기존주택 판매가 계속 부진하고, 봄철 성수기 회복도 무산 •매도자의 ‘금리 고정 효과’가 다시 나타날 가능성이 있으며, 재고 개선이 다시 악화될 위험이 있음. 높은 금리는 동시에 주택 개발업체의 이익률을 압박하면서 신규주택 공급 의향도 위축시키고 있음 >按揭利率突破7%！高利率加剧美国“可负担危机”   https://wallstreetcn.com/articles/3782521#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782521#from=ios"
+            ]
+          },
+          {
+            "post_id": 69401,
+            "published": "2026-09-25T02:06:12+00:00",
+            "text": ">>미·이란, 호르무즈 해협 단계적 재개방 논의 보도…이란 관영매체 부인, 대통령은 “중간선거 전 협정 체결” 촉구, 군은 “인도양까지 전쟁 확대” 위협 •미·이란 협상 보도와 강경 발언이 엇갈리면서 국제유가가 크게 동요. 로이터는 양측이 해협의 통항 재개와 봉쇄 해제를 맞바꾸는 방안을 논의하고 있다고 보도했지만, 이란 관영 매체는 이를 신속 부인 •여기에 이란 군이 전쟁을 인도양 지역까지 확대할 수 있다고 위협하면서 브렌트유가 한때 106달러까지 상승했고, 종가는 다시 100달러선을 회복 •실물시장에서도 공급 부족 신호가 이어지고 있어 외교적 교착과 지정학적 리스크가 지속되는 가운데 단기적으로 유가의 큰 변동성이 이어질 전망 >报道称美伊探讨分阶段重启霍尔木兹海峡，伊朗官媒否认、总统喊话“中期选举前签协议”、军方威胁“将战事扩大至印度洋地区”  https://wallstreetcn.com/articles/3782499#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782499#from=ios"
+            ]
+          },
+          {
+            "post_id": 69403,
+            "published": "2026-09-25T03:19:58+00:00",
+            "text": ">>미국 ‘반발 물결’ 거세져…오라클 대형 데이터센터 ‘불가항력’ 직면, 예정대로 완공 어려울 가능성 (중국언론)  •오라클이 Project Jupiter 개발사에 ‘불가항력’ 통지를 보냄. 뉴멕시코주에 위치한 이 데이터센터 프로젝트가 당초 계획대로 2028년 가동에 들어가기 어려울 가능성을 우려한 것임. 해당 프로젝트는 OpenAI에 3,000억 달러 규모의 연산을 제공 예정 •앞서 이 프로젝트는 규제 및 자금조달 압박에 직면했고, 관련 대출도 스트레스 수준까지 하락한 상황. 이번 통지로 프로젝트의 실제 추진 및 자금조달 체인의 안정성에 대한 시장 우려가 더욱 커지고 있음 >美国“反抗浪潮”愈演愈烈！甲骨文巨型数据中心遭遇“不可抗力”，恐无法按期完工   https://wallstreetcn.com/articles/3782479#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782479#from=ios"
+            ]
+          },
+          {
+            "post_id": 69404,
+            "published": "2026-09-25T03:23:57+00:00",
+            "text": ">>중국   테슬라, 최대 7,000위안 할인…다시 가격 인하 프로모션 •테슬라가 최신 할인 정책을 발표. 2026년 10월 31일까지 주문 시 Model 3 전 모델은 한시적으로 잔금 5,000위안을 할인하고, Model Y 일부 모델은 한시적으로 잔금 7,000위안을 할인. 동시에 ‘5년 무이자, 8,000위안 한시적 차량 도색 옵션 혜택, 특별 충전 혜택’ 중 하나를 선택할 수 있음. 또한 Model 3 일부 모델에는 8,000위안 보험 보조금이 제공 •위 혜택 적용 후 Model 3 가격은 22만2,500위안부터, Model Y 가격은 25만6,500위안부터~",
+            "external_links": []
+          },
+          {
+            "post_id": 69405,
+            "published": "2026-09-25T03:25:57+00:00",
+            "text": ">>‘초강수’ 점점 임박? 트럼프 고문, ‘단기 디젤 수출 금지’ 영향 분석 (중국언론)  •백악관이 단기적인 디젤 수출 금지 조치에 대해 공식적인 경제 평가를 진행하고  있어 정치권과 업계 간 치열한 논쟁이 벌어지고 있음. •지정학적 충돌과 수출 급증의 영향으로 미국 디젤 재고는 40년 만에 같은 기간 기준 최저 수준으로 떨어졌으며, 소매 평균 가격 상승이 중간선거를 앞둔 정치적 압력을 더욱 높이고 있음. •에너지 전문가들은 수출 금지가 단기적으로 가격을 억제할 수 있지만, 저장시설이 가득 차고 정유사들이 감산에 나서면서 오히려 미국 내 공급에 역효과를 초래할 수 있다고 지적 >“大招”越来越近？特朗普顾问分析“短期柴油出口禁令”影响   https://wallstreetcn.com/articles/3782522#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782522#from=ios"
+            ]
+          },
+          {
+            "post_id": 69406,
+            "published": "2026-09-25T03:30:54+00:00",
+            "text": ">>다카이치, 미국서 고위급 영접 못 받아 vs 시진핑, 트럼프 직접 영접 (대만경제일보)  •일본 총리 다카이치 사나에가 뉴욕 JFK 공항에 도착했지만 미국 고위급 인사의 영접은 없었던 반면, 시진핑 중국 국가주석은 트럼프 대통령과 멜라니아 여사가 앤드루스 합동기지에서 직접 영접했음. 시진핑 영접에는 21발 예포, 100피트 레드카펫, 의장대와 B-1 폭격기 축하 비행까지 동원됐음. •일본 정치권에서는 양국 정상의 접대 수준 차이를 두고 논란이 확산됐음. 하라구치 가즈히로 전 총무상은 일본의 미국 내 정치적 존재감 하락을 지적했고, 다지마 마이코 의원은 트럼프가 일본을 넘어 미중 관계 구축으로 방향을 전환하고 있다고 주장 > https://money.udn.com/money/story/5599/9777026?from=ednappsharing **미중도 실속은 없어용",
+            "external_links": [
+              "https://money.udn.com/money/story/5599/9777026?from=ednappsharing"
+            ]
+          },
+          {
+            "post_id": 69407,
+            "published": "2026-09-25T03:32:37+00:00",
+            "text": ">>휴머노이드 로봇, 2026년 전환점…대만 공급망 주목 (대만경제일보)  •휴머노이드 로봇이 기술 시연에서 산업화 단계로 전환. 중국은 양산과 비용 경쟁력에서 우위를 보이고, 미국은 AI 기술과 고부가가치 응용 분야 투자를 가속화하고 있음. 지정학적 요인까지 더해지면서 글로벌 산업 구도가 재편되고 있으며, 2026년이 중요한 전환점이 될 것으로 전망 •휴머노이드 로봇은 수십 개 관절로 구성돼 각 관절마다 모터·감속기·스크루·센서 등이 필요함. 대만에서는 HIWIN이 하모닉 감속기와 리니어 가이드 생산능력을 보유하고 있으며, TBI Motion, GPM은 볼스크루와 리니어 구동 부품을 개발하고 있음. •모터·제어 분야에서는 Delta Electronics, TECO Electric가 서보모터와 구동 시스템을 공급하고 있음. AI 연산 및 시스템 통합에서는 TSMC가 휴머노이드 로봇용 AI 칩을 위탁생산하고, Foxconn은 NVIDIA와 로봇 플랫폼 및 스마트팩토리 응용 분야를 공동 개발하고 있음. •미국의 비중국 공급망 구축이 진행되면서 대만 업체가 미국 고객 인증을 통과할 경우 공급망 진입 기회가 확대될 수 있음. 다만 현재 대부분 업체의 로봇 관련 매출 비중은 낮아 실제 기여도는 제품 인증과 출하 진행 상황을 지켜봐야 함. •향후 핵심 관전 포인트는 ▲비용 ▲AI 두뇌 ▲부품 공급망 ▲응용 분야임. 판매가격이 2만 달러 이하로 내려가는지가 대중화의 주요 기준이며, VLA 모델과 실제 데이터 축적이 로봇의 실용화를 좌우할 전망임. 감속기·서보모터·정교한 손·센서·AI 칩 수요가 함께 확대될 것으로 예상됨. •단기적으로는 공장과 물류 분야가 주요 적용처가 될 전망이며, 가정용은 안전성·신뢰성·개인정보 보호 등의 검증이 필요해 본격적인 보급까지는 3~5년이 더 필요할 가능성 > https://money.udn.com/money/story/5612/9777246?from=ednappsharing",
+            "external_links": [
+              "https://money.udn.com/money/story/5612/9777246?from=ednappsharing"
+            ]
+          },
+          {
+            "post_id": 69408,
+            "published": "2026-09-25T03:50:33+00:00",
+            "text": "•홍콩 바이오테크 최상위  •중추절 연후에도 불구 부동산주 최하위\n•홍콩 바이오테크 최상위  •중추절 연후에도 불구 부동산주 최하위",
+            "external_links": []
+          },
+          {
+            "post_id": 69410,
+            "published": "2026-09-25T04:57:35+00:00",
+            "text": ">>일본 재무상: 트럼프, 엔화 약세에 우려 표명…미국 측과 긴밀히 협의할 것 •일본 재무상 가타야마 사쓰키는 트럼프 대통령이 다카이치 사나에와 회담하는 과정에서 엔화 약세에 우려를 표명했다고 밝힘. 일본 측은 앞으로도 미국 측과 환율에 대해 계속 소통할 것이며, 구체적인 통화정책 수단은 일본은행이 결정한다고 강조함. 관련 발언이 발표된 후 엔화는 단기적으로 강세를 보였지만, 미일 금리차는 여전히 엔화 흐름을 제약하는 중요한 요인으로 작용중 >日本财务大臣：特朗普对日元贬值表达了担忧，将与美方密切协调  https://wallstreetcn.com/articles/3782526#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782526#from=ios"
+            ]
+          },
+          {
+            "post_id": 69411,
+            "published": "2026-09-25T04:58:57+00:00",
+            "text": ">>Unitree 왕싱싱: 로봇의 핵심 병목은 수mm 수준의 작업 오차 해결 여부 •9월 24일 제5회 글로벌 디지털 무역박람회에서 Unitree Robotics 창업자 왕싱싱이 ‘기계에서 지능으로-체화지능의 미래 진화론’을 주제로 발표함. 향후 체화지능 분야에도 독자적인 ‘ChatGPT 순간’이 도래할 것으로 전망함. •로봇이 낯선 환경의 80%에서 음성 기반 체화 능력을 통해 80%의 작업을 수행할 수 있게 되면 산업이 폭발적인 성장의 임계점에 도달하게 된다고 판단함. 로봇에 음성으로 지시해 특정 작업을 수행하도록 하는 것은 지난해 이미 가능해졌다고 설명 •현재 가장 큰 문제는 AI 모델의 입력·출력과 실제 물리 세계 간 정밀한 매칭도가 부족하다는 것. 로봇 작업에서 수mm 수준의 오차가 발생하고 있으며, 향후 누가 이 문제를 해결하느냐가 로봇 문제를 완전히 해결하는 핵심이라고 강조 (중국언론)",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 69371,
+          "published": "2026-09-24T12:24:09+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            69375,
+            69375
+          ],
+          [
+            69384,
+            69385
+          ],
+          [
+            69394,
+            69394
+          ],
+          [
+            69402,
+            69402
+          ],
+          [
+            69409,
+            69409
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 69411,
+        "last_processed_timestamp": "2026-09-25T04:58:57+00:00",
+        "latest_in_window_id": 69411,
+        "latest_in_window_timestamp": "2026-09-25T04:58:57+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 69411,
+          "published": "2026-09-25T04:58:57+00:00"
+        },
+        "latest_confirmed_id": 69411,
+        "latest_confirmed_timestamp": "2026-09-25T04:58:57+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      }
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 10,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 0,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "total_external_discovery_calls": 0,
+    "excluded_handles_accessed": 0
+  },
+  "global_research": {
+    "sources": {
+      "TrendForce": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "newest publisher-dated item Sep24; Sep22 boundary crossed",
+        "raw": 9,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Omdia": {
+        "status": "TIMELINE_PARTIAL",
+        "access": "OK",
+        "timeline": "required PR and Blogs opened; current listing date extraction incomplete",
+        "raw": 2,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "SemiAnalysis": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official archive checked through pre-window entries",
+        "raw": 3,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "TechInsights": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "newest publisher-dated item Sep24; future event excluded",
+        "raw": 4,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Tom's Hardware": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "Main source; archive and current streams newest Sep24, boundary crossed",
+        "raw": 5,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      }
+    }
+  },
+  "tech_blog": {
+    "source_count": 19,
+    "published": 0,
+    "executive_summary_count": 0,
+    "status": "PARTIAL",
+    "complete_zero_sources": [
+      "Alibaba",
+      "NVIDIA",
+      "SK hynix",
+      "CXMT",
+      "Kioxia"
+    ],
+    "partial_sources": [
+      "AWS",
+      "Google",
+      "Meta",
+      "Microsoft",
+      "Oracle",
+      "AMD",
+      "Huawei",
+      "Anthropic",
+      "OpenAI",
+      "Gemini",
+      "ZhipuAI",
+      "Samsung Semiconductor",
+      "Micron",
+      "Sandisk"
+    ],
+    "reason": "not all required first-party feeds yielded verified chronology/body through a dated pre-window boundary"
+  },
+  "main_discovery": {
+    "EET China": "PARTIAL: latest page checked; complete chronological/body-time verification not established",
+    "ijiwei": "ACCESS_OK: official listing checked; no publisher-time-verified in-window AI item",
+    "PANDaily": "ACCESS_BLOCKED: official category page returned zero lines",
+    "Tom's Hardware": "COVERAGE_OK_0: archive plus current News/AI streams checked; newest publisher-dated entry Sep23"
+  },
+  "selection": {
+    "main_items": 4,
+    "global_items": 0,
+    "tech_blog_items": 0,
+    "telegram_valid_news": 22,
+    "telegram_relevant_candidates": 5,
+    "telegram_selected": 4,
+    "body_verified_external_originals": 1,
+    "window_evidence": "publisher timestamps from raw HTML; only posts between 09:00 and 14:00 KST included"
+  },
+  "public_validation": {
+    "forbidden_string_hits": 0,
+    "source_label_link_rule": "verified publisher URL only; otherwise plain text"
+  },
+  "content_ready": true
+}

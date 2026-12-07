@@ -1,0 +1,40 @@
+{
+  "handle": "KISemicon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/KISemicon",
+      "attempts": [
+        "1:2026-11-19T14:07:33+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4827,
+      "published": "2026-11-19T00:08:12+00:00",
+      "text": "[한투 테크팀 고영민, 남채민, 황준태, 김연준] US Data Center Moratorium Daily (Nov 19 2026) 🔥 주정부 ▶️  Texas » 11/16) Texas Commission on Environmental Quality(TCEQ), 데이터센터 인허가 심사 재개(현 주지사 Greg Abbott의 중단 지시 해제) - 11/13 주지사 사무실로부터 ERCOT의 데이터센터 지역사회 영향 정보 수집 완료 통보 수령 - ERCOT, 대상 465개 프로젝트 중 93% 응답 확보, 12/10까지 보고서 발표 예정 📑   https://vo.la/jJ06MsS ☁️ 지방정부 - 특이사항 없음 💧 기업 대응 - 특이사항 없음",
+      "external_links": [
+        "https://vo.la/jJ06MsS"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4808,
+    "published": "2026-11-13T07:17:01+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4827,
+  "last_processed_timestamp": "2026-11-19T00:08:12+00:00",
+  "latest_in_window_id": 4827,
+  "latest_in_window_timestamp": "2026-11-19T00:08:12+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4827,
+    "published": "2026-11-19T00:08:12+00:00"
+  },
+  "latest_confirmed_id": 4827,
+  "latest_confirmed_timestamp": "2026-11-19T00:08:12+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

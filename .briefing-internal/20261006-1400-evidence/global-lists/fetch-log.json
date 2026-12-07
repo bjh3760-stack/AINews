@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://www.trendforce.com/presscenter/news",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 136624,
+    "elapsed_s": 1.335
+  },
+  {
+    "url": "https://www.trendforce.com/presscenter",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 232039,
+    "elapsed_s": 2.458
+  },
+  {
+    "url": "https://omdia.tech.informa.com/pr",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 188127,
+    "elapsed_s": 0.872
+  },
+  {
+    "url": "https://omdia.tech.informa.com/blogs",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 184482,
+    "elapsed_s": 0.34
+  },
+  {
+    "url": "https://newsletter.semianalysis.com/archive",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 304751,
+    "elapsed_s": 0.453
+  },
+  {
+    "url": "https://www.techinsights.com/about-techinsights/overview/newsroom",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 91247,
+    "elapsed_s": 0.487
+  },
+  {
+    "url": "https://www.techinsights.com/resources/blogs",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 131024,
+    "elapsed_s": 0.438
+  }
+]

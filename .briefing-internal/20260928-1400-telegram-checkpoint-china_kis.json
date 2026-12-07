@@ -1,0 +1,46 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 3960,
+      "published": "2026-09-28T04:26:21+00:00",
+      "text": "미국과 중국은 약 300억 달러 규모의 상품에 대해 관세를 인하할 계획을 담은 목록을 각각 발표했습니다.  해당 목록에는  중국산 제품 77개와 미국산 제품 1,619개 가 포함됐다. 이 가운데 약 90%의 제품은 관세가 최혜국 세율 수준으로 인하될 예정입니다.  • 대상 품목으로는 -  중국산:  불꽃놀이, 식기류, 주방용품, 섬유제품, 전자제품 등 -  미국산:  석탄 제품, 가축, 수산물, 유제품, 화장품 등 기사 원문:  https://www.bloomberg.com/news/articles/2026-09-28/here-s-the-list-of-goods-the-us-china-agreed-on-for-tariff-cuts",
+      "external_links": [
+        "https://www.bloomberg.com/news/articles/2026-09-28/here-s-the-list-of-goods-the-us-china-agreed-on-for-tariff-cuts"
+      ]
+    },
+    {
+      "post_id": 3961,
+      "published": "2026-09-28T04:55:59+00:00",
+      "text": "(위) 중국 CPO 지수 -7.97%  금일 이노라이트를 포함한 중국 CPO 들 주가 급락 중  미국 의회의원들이 이노라이트 등 중국기업을 콕 집어 수입 제한해야 한다는 언론 보도로, 매도압력 확대 CPO 공급망에서 중국 기업 배제 노이즈 계속 진행 중. 미중 정상회담에서도 관련 언급 부재한 것도 금일 주가에 부담요인",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 3942,
+    "published": "2026-09-15T04:18:21+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 3961,
+  "last_processed_timestamp": "2026-09-28T04:55:59+00:00",
+  "latest_in_window_id": 3961,
+  "latest_in_window_timestamp": "2026-09-28T04:55:59+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 3961,
+    "published": "2026-09-28T04:55:59+00:00"
+  },
+  "latest_confirmed_id": 3961,
+  "latest_confirmed_timestamp": "2026-09-28T04:55:59+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

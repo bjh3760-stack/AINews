@@ -1,0 +1,54 @@
+{
+  "handle": "auto_call",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_call",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 5637,
+      "published": "2026-09-27T22:27:01+00:00",
+      "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] HMC Auto News (26.09.28) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call 1. 국내뉴스 ▶️ \"\"자율주행 기술, 한국만 제자리걸음…정부 R&D 예산은 43% 감소\"\"(연합뉴스) -  미국과 기술격차 13.6개월…중국은 8.4개월로 유럽 앞질러 -   https://buly.kr/FAgL46S ▶️ 현대차 2세대 팰리세이드 출시 20개월만 누적 30만대 판매 육박(연합뉴스) -  하이브리드 인기가 성장 견인…\"\"글로벌 대형 SUV 선도 위치 강화\"\" -   https://buly.kr/1RHEYTP ▶️ 美 현대차 4대 중 1대는 ‘투싼’…하이브리드로 관세 파고 넘는다(헤럴드경제) -  10월 1일 뉴욕서 ‘디 올 뉴 투싼’ 글로벌 데뷔 -   https://buly.kr/A48McSA ▶️ 기아 첫 정통 픽업트럭 타스만 글로벌 누적 판매 3만대 돌파(연합뉴스) -  해외 판매량, 국내의 1.8배…\"\"새 수출 효자 모델 자리매김\"\" -   https://buly.kr/5qAB4sS ▶️ 한국타이어, ‘2026 걸프컵’ 공식 파트너 합류…중동 스포츠 마케팅 확대(더구루) -  걸프 8개국 참가 국가대항전…유일한 타이어 브랜드 파트너 -   https://buly.kr/Ezla5Ir ▶️ 로보티즈, 휴머노이드에 비전 센서 채택...자율보행 진화 목표(지디넷코리아) -  'AI 사피엔스', 올해 말 출시...RGB 뎁스 카메라 탑재 -   https://buly.kr/15RiarB 2.해외뉴스 ▶️ 트럼프 \"\"자동차 연비 기준 낮춰…전기차 의무화 폐지\"\"(지디넷코리아) -  \"\"신차 가격 하락 예상\"\"…고유가에 물가 부담 가중 우려도 -   https://buly.kr/FsLMzOB ▶️ 중국 전기차 수출 8월 28만대…한국에 1.6만대 판매(지디넷코리아) -  최대 수입국 벨기에…브라질·호주 판매도 세 자릿수 증가 -   https://buly.kr/90dojZl ▶️ 테슬라, 전기트럭 ‘세미’ 인도 시작…자율주행 도입 예고(지디넷코리아) -  네바다 공장서 양산…화주 연합에 대규모 수주 확보 -   https://buly.kr/4Qq7EMs ▶️ GM, 하이브리드 픽업 추격에 V8 증산…전기 픽업 생산은 내연기관 전환(지디넷코리아) -  유가 상승에도 실버라도·시에라 증산…대형 디젤 엔진도 새로 투입 -   https://buly.kr/Gkv9tTk ▶️ Toyota, 2027년 중국서 자사 최초 EREV 생산 계획(KAMA) ▶️ Dongfeng, 연말 휴머노이드 로봇 소량 시험생산 추진(KAMA) ▶️ Audi, 중국 전용 EV의 독일 병행수입 차단 위해 법적 조치(KAMA) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call   *컴플라이언스 검 필",
+      "external_links": [
+        "https://buly.kr/FAgL46S",
+        "https://buly.kr/1RHEYTP",
+        "https://buly.kr/A48McSA",
+        "https://buly.kr/5qAB4sS",
+        "https://buly.kr/Ezla5Ir",
+        "https://buly.kr/15RiarB",
+        "https://buly.kr/FsLMzOB",
+        "https://buly.kr/90dojZl",
+        "https://buly.kr/4Qq7EMs",
+        "https://buly.kr/Gkv9tTk"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 5617,
+    "published": "2026-09-14T22:27:01+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      5632,
+      5632
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 5637,
+  "last_processed_timestamp": "2026-09-27T22:27:01+00:00",
+  "latest_in_window_id": 5637,
+  "latest_in_window_timestamp": "2026-09-27T22:27:01+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 5637,
+    "published": "2026-09-27T22:27:01+00:00"
+  },
+  "latest_confirmed_id": 5637,
+  "latest_confirmed_timestamp": "2026-09-27T22:27:01+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

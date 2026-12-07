@@ -1,0 +1,38 @@
+{
+  "handle": "china_kis",
+  "current_run_attempts": 1,
+  "terminal_state": "DIRECT_LIVE",
+  "checkpoint_persisted": true,
+  "latest_confirmed": {
+    "owner": "china_kis",
+    "id": 3971,
+    "published_at": "2026-10-05T01:36:57+00:00",
+    "text": "대만가권지수, +2.3% 상승\n미국 금리 인상 확률이 낮아지면서 일본과 마찬가지로 대만 증시 급등(+2.3%) 시작",
+    "links": []
+  },
+  "latest_in_window": null,
+  "pre_window_boundary": {
+    "owner": "china_kis",
+    "id": 3971,
+    "published_at": "2026-10-05T01:36:57+00:00",
+    "text": "대만가권지수, +2.3% 상승\n미국 금리 인상 확률이 낮아지면서 일본과 마찬가지로 대만 증시 급등(+2.3%) 시작",
+    "links": []
+  },
+  "in_window_posts": [],
+  "pending_after_cutoff": [],
+  "pages": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "parsed": 20
+    }
+  ],
+  "attempt_log": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempt": 1,
+      "started_at": "2026-10-06T14:09:12.076427+09:00",
+      "status": 200
+    }
+  ],
+  "gaps": []
+}

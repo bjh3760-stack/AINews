@@ -1,0 +1,40 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 3959,
+      "published": "2026-09-27T22:48:14+00:00",
+      "text": "📮 [메리츠증권 신흥국 투자전략 최설화] 최설화의 Real China, 2026.9.28(월) <미·중 2차 정상회담: 중국이 내준 것과 원하는 것> - 중국이 내준 것: 석탄·농산물·희토류 등 실물 교환에서 먼저 양보 - 중국이 원하는 것: 전략적 안정과 대만 이슈를 둘러싼 미국의 입장 변화 - 회담 결과는 기대 하회, 지수보다 이익 개선 퀄리티 종목 중심의 알파 전략 필요 (보고서)  https://tinyurl.com/92vp6kte * 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+      "external_links": [
+        "https://tinyurl.com/92vp6kte"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 3940,
+    "published": "2026-09-14T09:10:29+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 3959,
+  "last_processed_timestamp": "2026-09-27T22:48:14+00:00",
+  "latest_in_window_id": 3959,
+  "latest_in_window_timestamp": "2026-09-27T22:48:14+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 3959,
+    "published": "2026-09-27T22:48:14+00:00"
+  },
+  "latest_confirmed_id": 3959,
+  "latest_confirmed_timestamp": "2026-09-27T22:48:14+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

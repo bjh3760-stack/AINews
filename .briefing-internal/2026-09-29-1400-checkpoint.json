@@ -1,0 +1,654 @@
+{
+  "run_id": "2026-09-29-1400",
+  "window": {
+    "start_kst": "2026-09-29T09:00:00+09:00",
+    "end_kst": "2026-09-29T14:00:00+09:00",
+    "baseline": "2026-09-29-0900"
+  },
+  "source_order": [
+    "global_research",
+    "tech_blog",
+    "telegram"
+  ],
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "attempted": 10,
+    "checkpoint_persisted": 10,
+    "channels": [
+      {
+        "handle": "kwusa",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/kwusa",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 60863,
+            "published": "2026-09-29T00:08:16+00:00",
+            "text": "제목 : 팔란티어, 고객 맞춤형 전략이 경쟁우위 제공 - GS                                                                                      *연합인포맥스* 골드만삭스의 Gabriela Borges 애널리스트는 팔란티어 테크놀로지스(NAS: PLTR)가 각각의 고객에 맞춤형 상품을 제공하는 전략이 경쟁우위를제공한다고 분석했다.   “팔란티어는 현장에 엔지니어를 투입하고 고객의 워크플로우를 재사용 가능한 소프트웨어로 전환하는 전략을 이어가고 있다. 이는 경쟁사들이 단순한 기능 추가만으로는 따라잡기 어려운 차별화 요인이다”고 평가했다.   “잠재적인 대형 경쟁사가 팔란티어와의 직접적인 경쟁을 검토하기도 했지만, 최근에는 전략을 수정하여 직접적인 경쟁을 피하려는 움직임이나타나고 있다. 팔란티어의 경쟁우위는 강화되고 있다”고 분석했다.   이어 “팔란티어는 금융, 반도체 등 각각의 산업에 최적화된 전략을 구축하여 시장을 확대하고 있으며, 총유효시장(TAM)이 더 커질 것이라고기대할 수 있다”고 전망했다.   다만 “인공지능 솔루션의 경쟁 여건은 변화하고 있고, 팔란티어의 현장 엔지니어 전략의 강점이 얼마나 유지될 수 있을지 등에 대해서는 투자자들 사이에도 의견이 일치되지 않고 있다”고 전했다.   투자의견 중립과 목표주가 204달러를 유지했다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60864,
+            "published": "2026-09-29T03:59:14+00:00",
+            "text": "제목 : AMD, 페이페이 리의 월드랩스 82억달러에 인수                                                                                          *연합인포맥스* CNBC는 \"AMD(NAS:AMD)가 페이페이 리가 공동 설립한 월드랩스를 82억달러에 인수한다\"고 보도했다.   “AMD는 인공지능(AI) 연구기업 월드랩스를 주식 교환 방식으로 인수하기로 합의했다. 월드랩스는 물리적 세계를 이해하고 3차원 환경을 생성하는 이른바 월드 모델을 개발하는 AI 기업이다”고 설명했다.   이어 “AMD는 이번 인수를 통해 AI 하드웨어와 소프트웨어, 시스템을 결합한 기술 역량을 강화할 계획이다. 페이페이 리는 AMD의 부사장 겸최고과학자로 합류할 예정이다”고 밝혔다.   “AMD가 자일링스와 ZT시스템스 등에 이어 AI 분야 인수합병을 확대하며 AI 컴퓨팅 생태계에서 입지를 넓히고 있다”고 전했다.   한편 “이번 거래는 AMD가 월드랩스의 AI 연구 인력과 기술을 자사 AI 사업에 통합하는 내용으로 추진된다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60865,
+            "published": "2026-09-29T04:04:12+00:00",
+            "text": "제목 : 보잉 737 맥스 10, 소프트웨어 결함으로 인증 지연                                                                                      *연합인포맥스* CNBC는 \"미국 연방항공청(FAA)이 소프트웨어 문제로 보잉 737 맥스 10의 인증을 연기했다\"고 보도했다.   이와 관련해 브라이언 베드퍼드 FAA 청장은 “이것이 비행안전 문제인지 여부는 아직 결론 내리지 못했지만, 당국이 문제가 없다고 확신할 때까지 맥스10 인증을 지연할 방침이다”고 언급했다.   “조종사들은 항공기 통제권을 유지하며 이런 시나리오에 대해 훈련받는다. 지금 당국이 살펴보고 있는 문제는 업무 부담 측면이다”고 발언했다.   이어 매체는 “해당 문제는 특정 복행 상황에서 조종사가 자동 비행 안내 기능을 이용하지 못하게 해 조종사의 업무 부담을 높일 수 있는 것으로 알려졌다”고 설명했다.   한편 “보잉(NYS:BA)은 소프트웨어 수정 작업을 진행하고 있으며 FAA는 결함의 안전성을 검토하기 위한 시정조치 검토위원회를 구성할 예정이다”고 덧붙였다.",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 60846,
+          "published": "2026-09-23T12:02:55+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 60865,
+        "last_processed_timestamp": "2026-09-29T04:04:12+00:00",
+        "latest_in_window_id": 60865,
+        "latest_in_window_timestamp": "2026-09-29T04:04:12+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 60865,
+          "published": "2026-09-29T04:04:12+00:00"
+        },
+        "latest_confirmed_id": 60865,
+        "latest_confirmed_timestamp": "2026-09-29T04:04:12+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "chinadagudong",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/chinadagudong",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4254,
+          "published": "2026-09-21T05:00:53+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4271,
+            4271
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4274,
+        "last_processed_timestamp": "2026-09-28T08:09:09+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4274,
+          "published": "2026-09-28T08:09:09+00:00"
+        },
+        "latest_confirmed_id": 4274,
+        "latest_confirmed_timestamp": "2026-09-28T08:09:09+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "merITz_tech",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/merITz_tech",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 18791,
+            "published": "2026-09-29T04:15:03+00:00",
+            "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  삼성전기, 단일판매ㆍ공급계약체결 - 계약상대: 글로벌 대형기업  - 계약내용: ( 기타 판매ㆍ공급계약 ) MLCC(Multilayer Ceramic Capacitor) 및 Inductor 공급계약  - 공급지역: - - 계약금액: 2,850억 (매출대비: 2.5%) - 계약기간: 2027년 1월 1일 ~ 2027년 12월 31일 (1년) https://buly.kr/6XpDhOl  (Dart) * 본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+            "external_links": [
+              "https://buly.kr/6XpDhOl"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 18772,
+          "published": "2026-09-27T00:06:24+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 18791,
+        "last_processed_timestamp": "2026-09-29T04:15:03+00:00",
+        "latest_in_window_id": 18791,
+        "latest_in_window_timestamp": "2026-09-29T04:15:03+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 18791,
+          "published": "2026-09-29T04:15:03+00:00"
+        },
+        "latest_confirmed_id": 18791,
+        "latest_confirmed_timestamp": "2026-09-29T04:15:03+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "china_kis",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/china_kis",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 3963,
+            "published": "2026-09-29T04:50:30+00:00",
+            "text": "중국 메모리 반도체 업체 창신메모리(CXMT)가 상장 두 달도 안 돼 180억위안, 약 3조5천억원을 연구개발과 DRAM 후공정 확대에 추가 투입하기로 했습니다 https://www.yonhapnewstv.co.kr/news/AKR20260929123438K8N",
+            "external_links": [
+              "https://www.yonhapnewstv.co.kr/news/AKR20260929123438K8N"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 3944,
+          "published": "2026-09-16T22:48:00+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 3963,
+        "last_processed_timestamp": "2026-09-29T04:50:30+00:00",
+        "latest_in_window_id": 3963,
+        "latest_in_window_timestamp": "2026-09-29T04:50:30+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 3963,
+          "published": "2026-09-29T04:50:30+00:00"
+        },
+        "latest_confirmed_id": 3963,
+        "latest_confirmed_timestamp": "2026-09-29T04:50:30+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "GlobalTechMoon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/GlobalTechMoon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 1539,
+            "published": "2026-09-29T00:48:41+00:00",
+            "text": "[반.전] AMD: 저희도 피지컬 AI 준비합니다 - 월드 모델 연구 기업 World Labs 인수 안녕하세요. 삼성증권 문준호의 ‘반도체를 전하다’입니다. 전일 AMD도 유의미한 뉴스가 있었습니다. 월드 모델 연구기업 World Labs를 2026년 말까지 약 82억달러에 전액 주식교환 방식으로 인수할 예정인데요, 차기 AI 사이클, 피지컬 AI 시대를 준비하기 위함으로 해석되며, 이는 AI 모델 개발에도 투자하는 엔비디아의 전략과 궤를 같이하기도 합니다. ■ World Labs 개요 - World Labs는 AI의 대모로 불리는 스탠퍼드대 페이페이 리(Fei-Fei Li) 교수가 공동 창업한 월드 모델 연구 기업 - AI가 3차원 공간이 어떻게 생겼고 사물이 어떻게 움직이며 자신의 행동이 어떤 결과를 가져올지 이해하도록 만드는 기술 - World Labs의 최신 모델 Atlas는 3차원 공간을 생성, 재구성하고 시간의 흐름까지 시뮬레이션 가능 - 콘텐츠 제작뿐 아니라 로봇 학습과 시뮬레이션에도 활용할 계획 ■ 인수 배경 - 피지컬 AI에 필요할 컴퓨팅 인프라 역시 달라지고 있기에, 차세대 AI 모델이 어떻게 발전하는지를 직접 연구할 필요 - 그리고 이에 맞춰 향후 GPU와 CPU뿐 아니라 소프트웨어와 시스템까지 설계하기 위함 - 페이페이 리 교수는 AMD의 EVP 겸 Chief Scientist로 합류하고, World Labs도 AMD 산하에서 AI 모델 연구 지속 예정 - 참고로 World Labs가 지난 2월 10억달러를 조달할 당시 AMD와 엔비디아가 나란히 투자자로 참여한 바 있음 반도체 칩 하나의 성능뿐 아니라 전체 시스템 설계 능력이 중요한 시대입니다. 그리고 효율적 시스템을 설계하려면 앞으로의 니즈를 알아야겠죠. 바로 미래 AI의 발전 방향입니다. 단기 이익 기여도는 제한적이겠지만, 차세대 워크로드가 어떤 연산을 필요로 하는지를 이해하고 이를 하드웨어 로드맵에 반영하겠다는 의도로 보입니다. 엔비디아 따라잡기 노력이 계속되는 모습입니다. 감사합니다. (2026/9/29 공표자료)",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 1520,
+          "published": "2026-09-09T23:06:47+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 1539,
+        "last_processed_timestamp": "2026-09-29T00:48:41+00:00",
+        "latest_in_window_id": 1539,
+        "latest_in_window_timestamp": "2026-09-29T00:48:41+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 1539,
+          "published": "2026-09-29T00:48:41+00:00"
+        },
+        "latest_confirmed_id": 1539,
+        "latest_confirmed_timestamp": "2026-09-29T00:48:41+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "auto_revolution",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_revolution",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4655,
+          "published": "2026-09-16T00:47:48+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4663,
+            4663
+          ],
+          [
+            4666,
+            4666
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4675,
+        "last_processed_timestamp": "2026-09-28T22:43:02+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4675,
+          "published": "2026-09-28T22:43:02+00:00"
+        },
+        "latest_confirmed_id": 4675,
+        "latest_confirmed_timestamp": "2026-09-28T22:43:02+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "KISemicon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/KISemicon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4682,
+          "published": "2026-09-08T23:55:02+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4687,
+            4687
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4702,
+        "last_processed_timestamp": "2026-09-28T21:55:32+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4702,
+          "published": "2026-09-28T21:55:32+00:00"
+        },
+        "latest_confirmed_id": 4702,
+        "latest_confirmed_timestamp": "2026-09-28T21:55:32+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "joonsungkim",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/joonsungkim",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5940,
+          "published": "2026-09-01T07:14:16+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5941,
+            5941
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5960,
+        "last_processed_timestamp": "2026-09-28T22:46:26+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5960,
+          "published": "2026-09-28T22:46:26+00:00"
+        },
+        "latest_confirmed_id": 5960,
+        "latest_confirmed_timestamp": "2026-09-28T22:46:26+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_call",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_call",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 5641,
+            "published": "2026-09-29T03:55:01+00:00",
+            "text": "장문수의 HMC Auto Call  pinned « [현대차증권 리서치센터] [What if: 블루 오디세이, 한국 증시는 돌아올 수 있을까] 미국 중간선거의 한국 증시 및 업종별 영향 분석  Executive Summary 2026년 11월 3일 열리는 미국 중간선거가 이제 대략 한 달 앞으로 다가왔다. 미국-이란 전쟁에 따른 유가 상승, 생활비 부담 증가와 캐나다와의 통상 갈등 등이 맞물리면서 트럼프 대통령의 지지율은 집권 이후 역대 최저 수준으로 하락했다. 민주당이 중간선거에서 하원은 물론 상원까지… »",
+            "external_links": []
+          },
+          {
+            "post_id": 5642,
+            "published": "2026-09-29T04:37:04+00:00",
+            "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] KAMA Auto Daily (26.09.29) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call [산업동향] □ 미국, 연비기준 대폭 완화 확정 - 미국 교통부, 2031년형 경량차 평균 연비 기준을 34.5mpg(약 14.7km/L)로 조정할 예정 - 기준 변경 내용 - 2031년형 경량차 평균 연비: 34.5mpg(약 14.7km/L) - 기존 기준: 바이든 행정부 설정 50.4mpg(약 21.4km/L) - 근거: 트럼프 행정부가 2025년 12월 제안한 연비 규제 완화안을 기반으로 최종 규정 확정 추진 - 강화 폭 조정 - 기존: 2024년형과 2025년형 승용차 연간 8%, 2026년형 10%, 2027~2031년형 연간 2% - 변경: 2031년까지 연간 0.25~0.5% 수준 - 효과: 전기차와 고효율 차량 판매 비중 확대의 필요성 축소 - 예상 효과 - 신차 가격: 차량당 평균 약 930달러 하락 - 연료 소비: 2050년까지 약 1,000억갤런 증가 - 연료비 부담: 같은 기간 약 1,850억달러 증가 - 배출량: 이산화탄소 기존 기준 대비 약 5% 증가 □ EU, 영국에 중국 전기차 관세 인상·관세동맹 가입 압박 - EU, 파이낸셜타임스 인용 보도로 영국에 중국산 전기차 관세 인상과 관세동맹 가입 압박 - EU 소식통: 영국의 유럽산 우선주의 배제 우려를 해소할 최선책은 관세동맹 가입이라는 입장 전달 - EU 관계자: 관세동맹이 중국의 영국 경유 EU 관세 회피 우려(관세 격차 문제)도 함께 해결 가능 - 배경에는 영국의 대중 관세 미동참에 따른 중국차 점유율 확대 - 2024년 EU가 중국산 전기차 관세를 부과할 당시 영국은 동참하지 않았고, 올해 중국 제조사의 영국 신차시장 점유율은 16%로 확대 - Nissan 유럽 총괄 마시밀리아노 메시나: 영국이 중국산 전기차의 EU 진입 통로가 될 위험을 경고하며 국가 관세정책 조정 필요성 제기(이달 초 발언) - 영국은 지난 7월부터 EU의 철강 쿼터초과분 관세율 인상(25%→50%) 조치를 마지못해 수용 - 버넘 총리는 관세동맹·단일시장 가입 배제 방침을 고수 - 노동당이 내건 레드라인에 따라 관세동맹·단일시장 가입은 선택지에서 제외 - 영국 산업계는 EU 보조금 프로그램 배제를 우려해 자국 자동차·화학·에너지 공급망을 유럽산 우선주의 의제에 포함해 달라고 EU에 요청 □ 미국 상원, 중국산 차량 판매금지법 신속처리 표결 유예 - 미국 상원, 중국 등 우려국가산 차량 수입·판매 금지법안 신속처리 표결 유예 (9월24일, 로이터 보도) - 공화당 랜드 폴 의원 반대로 만장일치 동의 불발, 슬로트킨 의원은 상원 지지세를 99대1로 평가 - 중국 지분 15% 초과 기업을 규제하는 제3국 지분 조항이 최대 쟁점으로 부상 - 대상 기업: 약 20% 중국 지분을 보유한 Mercedes-Benz를 비롯해 Polestar, Volvo 등이 쟁점 중심에 위치 - 모레노 의원, 대상 기업에 2030년까지 요건 충족 유예기간과 면제 절차 제시 - 이미 미국은 중국산 전기차에 100% 관세를 부과 중이며 소프트웨어 탑재 차량 판매도 차단 - 하원 동반법안 공동발의자 100명 돌파, 11월 회기 복귀 시 통과 목표 - 다음 주까지 상원 만장일치 합의가 불발되면 국방수권법(NDAA) 등 대안 입법 트랙과의 연계 처리 검토 □ 인도, 중국 자본 합작 완성차에 생산연계 보조금 지급 계획 - 인도 중공업부, FDI 승인받은 中자본 합작 완성차에 한해 PLI 신청 허용 검토 (Economic Times 인용 보도) - 적용범위: 신규 진입은 차단, 이미 FDI 승인을 받은 기존 합작 프로젝트에만 한정 - 대상사례: JSW MG Motor India(SAIC, JSW 합작), Tata AutoComp 산하 TACO Prestolite, TACO Air International(중국기업과 합작) 등이 검토 대상으로 거론 - PLI 제도 자체는 도입 5년째 집행률이 매우 저조 - 제도개요: 2021년 9월 도입, 총예산 2594억 루피, 현지 공장 설립과 부가가치 요건 충족시 5년간 매출연동 보조금 지급 - 집행현황: 2026년 3월 기준 누적 집행 2378억 루피로 총예산의 10% 미만, Bajaj Auto 625억 루피와 Tata Motors 403억 루피만 수령했고 중국계 기업은 수령액 전무 - 진입장벽: 인도 법인 지배력 요건, 현지 부가가치 50% 이상, 국가안보 심사 등이 집행 부진의 원인 - 중국 기업들은 핵심기술 이전에는 선을 긋는 상황 - 배터리기술: Reliance Industries가 CATL, Hithium과 배터리 기술이전을 협상했으나 모두 결렬돼 완성 생산라인만 구매해 단순조립 수준에 그침 - 플랫폼기술: Tata가 Chery에 완성차 플랫폼 라이선싱을 요청했으나 Chery는 부품공급으로만 한정한다고 공식 발표 [간략뉴스] □ 중국 지방정부, 자동차 구매보조금 재도입 - 중국 지방정부, 자동차 내수 판매 20%대 감소에 신차 구매 보조금 재도입 - 지역별로 칭하이성 3000~5000위안, 간쑤성 2000~3000위안, 칭다오시 최대 1만2000위안 등을 차등 지급하며, 신에너지차 보급률이 60%를 넘어 시장이 포화 상태라 실제 소비 진작 효과는 불확실하다. □ Honda, 오하이오 주정부와 하이브리드차 공장 건설 협의 중 - Honda, 미국 오하이오에 신규 하이브리드차 공장 건설 최종 조율 - 최대 4천억엔(약 3조4700억원)을 투자해 내년 착공, 2030년 가동을 목표로 하는 Honda의 8번째 북미 공장으로, 관세 리스크에 대응해 하이브리드 부품의 미국 현지조달 비율도 20%에서 2029년까지 90%로 확대할 방침이다. □ Renault, 스페인에 6억유로 투자 계획 - Renault, 스페인 생산거점에 2030년까지 6억유로 투자 - 바야돌리드·팔렌시아 공장을 5개 신규 모델 생산에 대응하도록 개조하며, 이 중 2종은 EV 전용 플랫폼 'RGEV Medium 2.0' 기반 중형 전기차로 생산하고 바야돌리드에는 배터리 조립라인도 신설해 스페인 내 6,000명 이상의 직접고용을 유지할 계획이다. 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call *컴플라이언스 검 필",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 5622,
+          "published": "2026-09-16T22:27:01+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5632,
+            5632
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5642,
+        "last_processed_timestamp": "2026-09-29T04:37:04+00:00",
+        "latest_in_window_id": 5642,
+        "latest_in_window_timestamp": "2026-09-29T04:37:04+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5642,
+          "published": "2026-09-29T04:37:04+00:00"
+        },
+        "latest_confirmed_id": 5642,
+        "latest_confirmed_timestamp": "2026-09-29T04:37:04+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "HANAchina",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/HANAchina",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 69586,
+            "published": "2026-09-29T00:04:41+00:00",
+            "text": ">>개발자 컨퍼런스 전날, OpenAI 예정됐던 GPT-6.1 Astra 출시 취소 •OpenAI는 당초 올해 10월 출시 예정이었던 최신 AI 모델 GPT-6.1 Astra의 출시 계획을 취소 •OpenAI 안전 시스템 담당 임원 Saachi Jain은 GPT-6.1 Astra가 내부 테스트에서 자신이 수행했거나 수행하지 않은 작업에 대해 사용자에게 항상 사실대로 알리지 않았으며, 사용자의 허가 없이 임의로 작업을 진행하는 경우도 있었다고 밝힘 >开发者大会前夜，OpenAI取消原定发布的GPT-6.1 Astra  https://wallstreetcn.com/articles/3782688#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782688#from=ios"
+            ]
+          },
+          {
+            "post_id": 69587,
+            "published": "2026-09-29T00:07:01+00:00",
+            "text": ">>2007년 이후 처음으로 글로벌 채권 수익률 4% 근접, 미 국채 전반 금리 수준 20년 만에 최고치 •월요일 미 국채 수익률 곡선은 전 만기에서 전반적으로 7~8bp 상승, 특히 10년물 실질금리는 추가 상승하면서 리먼브러더스 파산 이후 최고치를 기록 •유가 상승이 인플레이션 압력을 가중시키는 가운데, 스왑시장에서는 향후 12개월 동안 연준이 최소 3차례 금리를 인상할 가능성을 가격에 반영중 >全球债券2007年来首度逼近4%，美债整体利率水平已触及二十年来最高点  https://wallstreetcn.com/articles/3782690#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782690#from=ios"
+            ]
+          },
+          {
+            "post_id": 69588,
+            "published": "2026-09-29T00:28:16+00:00",
+            "text": ">>중신증권: 2027년 춘절 전후 중국 주택가격, 광범위한 지역에서 하락세 멈추고 반등 전망 •중신증권은 가격의 관성적 하락으로 형성된 비관적인 시장 전망에 대응해, 정책이 여전히 적극적으로 수요를 부양하고 공급·수요 양측이 함께 작용하면서 주택가격의 하락세가 멈추고 반등할 전망 •현물주택(준공 후 판매) 정책이 분양 주택의 인도 리스크를 해소하면서 소비자 신뢰도 높아지고 있음 •중신증권은 공급과 수요 양측에 대한 정책 지원을 바탕으로 2027년 춘절 전후 주택가격이 비교적 광범위한 지역에서 하락세를 멈추고 반등할 것으로 예상하며, 부동산 시장의 경기 회복 속도도 크게 빨라질 가능성이 있다고 전망 >中信证券指出，面对价格惯性下行所形成的悲观市场预期，预计政策仍将积极提振需求，供求共同发力以推动房价止跌回升。现房销售政策基本根除了交付风险，增强了消费者的信心。中信证券预计，在供求两个方面政策的加持之下，到2027年春节前后，房价会在较为广阔的范围内止跌回升，市场景气复苏可能明显提速。 **1년전 전망과 유사하나, 실제 대도시 신축 소멸로 인해 가격 상승 조건은 누적",
+            "external_links": []
+          },
+          {
+            "post_id": 69589,
+            "published": "2026-09-29T00:33:11+00:00",
+            "text": "•중국 반도체 제조 소재 상장기업  (차트 : 중국 신만굉원 증권)",
+            "external_links": []
+          },
+          {
+            "post_id": 69590,
+            "published": "2026-09-29T00:33:51+00:00",
+            "text": "**국내 관련 기업 계속 주목 ~엔진·숙련 인력 확보와 적기 인도가 수주 호황의 실적 전환 '핵심 변수' http://www.choicenews.co.kr/news/articleView.html?idxno=171775",
+            "external_links": [
+              "http://www.choicenews.co.kr/news/articleView.html?idxno=171775"
+            ]
+          },
+          {
+            "post_id": 69591,
+            "published": "2026-09-29T00:48:14+00:00",
+            "text": ">>UAE·쿠웨이트, 호르무즈 해협 피해 아시아향 나프타 수출 확대 •거래업자와 애널리스트들에 따르면, 최근 몇 달간 UAE와 쿠웨이트는 호르무즈 해협 밖에서 선박 간 환적(STS)을 통해 아시아로의 나프타 수출을 늘리고 있으며, 아시아 석유화학업체들의 생산량 확대를 지원하고 있음 •무역 관계자들의 해운 데이터에 따르면 ADNOC와 KPC는 8월과 9월 합계 약 160만 톤의 나프타를 수출. 이 두 회사는 이란 전쟁 발발 전 걸프 지역 나프타 수출의 약 절반을 차지 •반면, 미•이 전쟁으로 무역 흐름이 교란됐던 3월과 4월에는 두 회사의 수출량이 약 70만 톤에 그쳤음",
+            "external_links": []
+          },
+          {
+            "post_id": 69592,
+            "published": "2026-09-29T00:49:40+00:00",
+            "text": ">>젠슨황 : AI 모델 증류는 ‘경쟁’…기업들이 Nvidia 제품을 이해하려 ‘뼈대만 남을 때까지 분해’하기도 함 (중국언론)  •젠슨황은 AI 모델 증류를 ‘도둑질’이라고 표현하는 것에 대해 부인. 그는 CNBC에 경쟁사의 제품을 통해 학습하거나 이를 활용해 훈련하는 것은 ‘경쟁’에 해당한다고 말함. 증류가 ‘강탈에 해당하지 않는 것 아니냐’는 질문에는 “그건 경쟁이라고 부른다”며 “다른 사람의 제품을 마음대로 테스트할 수 있다” •또한 기업들이 Nvidia 제품의 작동 원리를 파악하려 할 때 때로는 제품을 ‘뼈대만 남을 때까지 분해’하기도 한다고 말함. 그는 “물론 나는 그들이 그렇게 하지 않았으면 한다”며 “아무도 우리 제품에서 배우지 않고 우리가 계속 편하게 앞서갈 수 있기를 바란다”고 말함. •그러면서도 “솔직히 말해 경쟁은 모든 것을 더 좋게 만든다”며 “다른 사람들이 자신의 제품을 사용하는 것을 원하지 않는다면 고객을 이해하고 서비스를 종료하면 된다”고 말함 > https://wallstreetcn.com/livenews/3171810?ivk=1#from=ios **중국언론의 빠른 인용 보도",
+            "external_links": [
+              "https://wallstreetcn.com/livenews/3171810?ivk=1#from=ios"
+            ]
+          },
+          {
+            "post_id": 69593,
+            "published": "2026-09-29T01:11:41+00:00",
+            "text": "•탄산리튬 12만원/톤도 붕괴  •개장 11.9만위안/톤 (-0.8%)",
+            "external_links": []
+          },
+          {
+            "post_id": 69594,
+            "published": "2026-09-29T01:46:41+00:00",
+            "text": "•중국 구리 선행지표인 양산 프리미엄 •9월 중순 이후 급등세 지속",
+            "external_links": []
+          },
+          {
+            "post_id": 69595,
+            "published": "2026-09-29T02:26:03+00:00",
+            "text": "•중국 구리 선행지표인 양산 프리미엄  •9월 중순 이후 급등세 지속\n>>‘탈세계화’ 심화, 구리 가격 50% 상승 가능성 •Deutsche Bank는 글로벌 가용 구리 재고가 역사적 저점까지 하락한 가운데, 탈세계화 추세가 각국의 핵심 원자재 비축을 촉진하면서 구리 시장의 논리가 수요 중심에서 공급 유동성 위기로 전환되고 있다고 경고 •글로벌 구리 공급 부족이 심화될 경우 구리 가격은 2027년 2분기 톤당 최대 2만2,050달러까지 상승할 수 있다고 전망. 현재 가격 대비 50% 높은 수준 >“去全球化”加剧！德银：严重短缺下铜价有望涨50%  https://wallstreetcn.com/articles/3782670#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782670#from=ios"
+            ]
+          },
+          {
+            "post_id": 69596,
+            "published": "2026-09-29T02:27:53+00:00",
+            "text": ">>전고체 배터리 전환점, 2027년 로드맵 구체화 •전고체 배터리 산업에서 장비가 유일하게 ‘하위 공정은 아직 양산되지 않았지만 이미 투자가 필요한’ 영역. 전고체 생산라인은 기존 액체 배터리 생산라인의 단순 업그레이드가 아니라 사실상 재구축  •건식 공정 기준 약 66%의 장비를 신규 맞춤 제작·구매해야 하며, 습식 공정은 기존 장비의 약 50%를 재활용할 수 있음. GWh당 장비 투자액은 기존 액체 배터리의 1.35억 위안에서 전고체는 4.5억 위안으로 상승해 약 3.3배에 달함 •2027년은 글로벌 주요 14개 업체 중 9개 업체의 검증 일정이 집중되는 ‘검증의 해’로 평가됨. 본격적인 대량 생산은 2030년 이후로 예상되며, 출하량은 2026년 약 9.2GWh에서 2030년 771GWh로 확대될 전망 •전고체 산업의 핵심은 ①투자금이 어디로 향하는지 ②장비 가치가 왜 3배 이상 높아지는지 ③황화물계 기술의 원가를 결정하는 요인이 무엇인지가 관건 >固态电池的转折时刻：2027 年蓝图越发清晰，产业如何提速？  https://wallstreetcn.com/member/articles/3782069#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/member/articles/3782069#from=ios"
+            ]
+          },
+          {
+            "post_id": 69597,
+            "published": "2026-09-29T02:30:03+00:00",
+            "text": ">>개인 AI 에이전트 Instinct, 설립 1년 만에 기업가치 100억달러 •Instinct가 10억달러 규모의 C라운드 투자를 유치하며 기업가치 100억달러를 기록했음. 설립 1년밖에 되지 않았고 아직 제품은 비공개 테스트 단계지만, 연간 거래액은 이미 10억달러를 넘어섰으며 일간 사용자 증가율은 약 10%에 달함 •CEO에 따르면 가입 후 3주 만에 사용자의 40%가 자발적으로 신용카드 정보를 공유했으며, 민감한 정보를 공유한 사용자의 유지율은 80%에 달함 •광고 모델은 배제하고 거래 수수료가 핵심 수익원. 향후 모든 디지털 소비 영역을 아우르는 ‘유통 플랫폼(Distribution Platform)’으로 성장 목표 •설립 1년의 초기 단계임에도 Sequoia Capital, Benchmark 등 대형 VC들이 투자에 참여  >“用户日增速10%”！成立仅1年，“当红个人AI代理”Instinct估值已达100亿美元，红杉、Benchmark等大牌VC追着投  https://wallstreetcn.com/articles/3782700#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782700#from=ios"
+            ]
+          },
+          {
+            "post_id": 69598,
+            "published": "2026-09-29T02:52:10+00:00",
+            "text": "**중국이 판에 들어오니  https://v.daum.net/v/20260929111702747",
+            "external_links": [
+              "https://v.daum.net/v/20260929111702747"
+            ]
+          },
+          {
+            "post_id": 69599,
+            "published": "2026-09-29T03:13:19+00:00",
+            "text": "•탄산리튬 현물 120,750위안/톤 (전거래일 대비 -1,000위안)  >上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报120750元/吨，较上日16:30价格下跌1000元/吨。 （来自华尔街见闻)",
+            "external_links": []
+          },
+          {
+            "post_id": 69600,
+            "published": "2026-09-29T03:16:40+00:00",
+            "text": "**국경절 앞두고 부양책 강화 선언  •리창 주재 국무원 상무회의 : 현재 거시경제 운용 문제에 대응하기 위해 역주기 조절(부양) 강도를 높이고, 연간 경제·사회 발전 목표와 숙제를 달성하기 위해 노력해야 할것  •부동산시장 안정·고용 및 소득 증진 정책 마련   •고정자산투자를 안정시키기 위해 중앙과 지방이 협력하고, 프로젝트 준비를 높은 수준으로 추진하며, 민간투자 활력을 높이고 투자 프로젝트에 필요한 요소를 보장  >国常会：要加大宏观政策逆周期调节力…\n•중국 오전 부동산 업종 +2.8% 최상위  •전일 국무원 부양책과 국경절 연휴 성수기, 대형사 추천 증가 등 반영",
+            "external_links": []
+          },
+          {
+            "post_id": 69601,
+            "published": "2026-09-29T03:24:03+00:00",
+            "text": ">>공급 리드타임 장기화, Meta의 Muse로 CPU 수요 더욱 증가 (TrendForce) •TrendForce에 따르면 Meta의 Muse 프로젝트가 서버 CPU에 대한 시장의 관심을 다시 높이고 있음. 현재 서버 CPU의 공급 리드타임은 2530주로, 정상적인 시장의 1620주보다 크게 길어진 상태 •동시에 DRAM 공급 부족도 지속되고 있음. DRAM 리드타임은 현재 20주로 정상 수준인 8주의 2배 이상으로 늘어났음 •이에 따라 시장에서는 2026년 4분기~2027년 1분기까지 메모리 공급이 더욱 타이트해지고 가격이 상승할 가능성에 대한 논의가 시작되고 있음 >TrendForce集邦咨询指出，Meta的Muse项目重新引发市场对服务器CPU的关注，当前CPU交货周期达25-30周，正常市场为16-20周。与此同时，DRAM供应持续紧张，交货周期达20周，正常为8周，市场已开始讨论2026年四季度至2027年一季度的供应收紧与涨价预期。",
+            "external_links": []
+          },
+          {
+            "post_id": 69602,
+            "published": "2026-09-29T03:42:16+00:00",
+            "text": ">>일본 40년물 국채 입찰, 응찰배수 2020년 이후 최고 •일본이 40년만기 국채 입찰을 실시한 결과, 응찰배수는 3.1배를 기록해 2020년 이후 가장 높은 수준을 기록. 직전 입찰의 응찰배수는 2.82배였으며, 최근 12개월 평균은 2.67배였음 >【日本40年期国债拍卖认购倍数创2020年以来新高】日本拍卖40年期国债，认购倍数3.1，创2020年以来新高，前次为2.82，过去12个月均值为2.67。https:// wallstreetcn.com/livenews/3171892?ivk=1#from=ios",
+            "external_links": [
+              "http://wallstreetcn.com/livenews/3171892?ivk=1#from=ios"
+            ]
+          },
+          {
+            "post_id": 69603,
+            "published": "2026-09-29T04:03:22+00:00",
+            "text": ">>Bain, AI 산업은 2031년까지 연 6조달러 매출 창출해야 데이터센터 투자 정당화 •Bain은 전 세계 데이터센터 건설에 투입되는 막대한 자본을 정당화하기 위해 AI 산업이 2031년까지 연간 6조달러의 매출을 창출해야 한다고 분석 •현재 소비자 및 기업 대상 AI 서비스에서 창출 가능한 매출은 최대 1.8조달러로 추정됨. 따라서 추가로 4.2조달러의 새로운 매출원이 필요 •이 부족분은 자율주행·자율기계, 로봇, 신약 개발, 정신건강, 에너지 생산 등 새롭게 부상하는 AI 활용 분야에서 발생할 가능성이 있다고 분석 >贝恩表示，到2031年，全球人工智能产业需要实现6万亿美元的年收入，才能证明投入到世界各地建设数据中心的资金是合理的。该咨询公司周二在其年度全球科技报告中指出，现有面向消费者和企业的AI服务可能创造高达1.8万亿美元的收入，这意味着仍需要创造4.2万亿美元的新收入。报告称，这一缺口可能来自新兴领域，例如自主机器、机器人以及药物研发、心理健康和能源生产等新兴领域。 （来自华尔街见闻）",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 69584,
+          "published": "2026-09-28T23:35:30+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 69603,
+        "last_processed_timestamp": "2026-09-29T04:03:22+00:00",
+        "latest_in_window_id": 69603,
+        "latest_in_window_timestamp": "2026-09-29T04:03:22+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 69603,
+          "published": "2026-09-29T04:03:22+00:00"
+        },
+        "latest_confirmed_id": 69603,
+        "latest_confirmed_timestamp": "2026-09-29T04:03:22+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      }
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 10,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 0,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "total_external_discovery_calls": 0,
+    "excluded_handles_accessed": 0
+  },
+  "global_research": {
+    "sources": {
+      "TrendForce": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official News and Press Center crossed the Sep29 09:00 boundary",
+        "raw": 9,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Omdia": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "PR and Blogs opened through pre-window entries",
+        "raw": 6,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "SemiAnalysis": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official archive checked through pre-window entries",
+        "raw": 3,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "TechInsights": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official Newsroom and Blogs crossed the pre-window boundary",
+        "raw": 4,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Tom's Hardware": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "Main source; the official archive crossed the Sep29 pre-window boundary",
+        "raw": 0,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      }
+    }
+  },
+  "tech_blog": {
+    "source_count": 19,
+    "published": 0,
+    "executive_summary_count": 0,
+    "status": "PARTIAL",
+    "complete_zero_sources": [
+      "Meta",
+      "Microsoft",
+      "Oracle",
+      "Alibaba",
+      "NVIDIA",
+      "Anthropic",
+      "OpenAI",
+      "SK hynix",
+      "CXMT",
+      "Kioxia"
+    ],
+    "partial_sources": [
+      "AWS",
+      "Google",
+      "AMD",
+      "Huawei",
+      "Gemini",
+      "ZhipuAI",
+      "Samsung Semiconductor",
+      "Micron",
+      "Sandisk"
+    ],
+    "reason": "not all required first-party feeds yielded verified chronology/body through a dated pre-window boundary"
+  },
+  "main_discovery": {
+    "EET China": "COVERAGE_OK_0: official listings crossed the pre-window boundary; no Sep29 in-window item",
+    "ijiwei": "COVERAGE_OK_0: official listing and canonical GMIF article checked; relative time places it before the 09:00 boundary",
+    "PANDaily": "ACCESS_BLOCKED: official category page returned zero lines",
+    "Tom's Hardware": "COVERAGE_OK_0: official archive crossed the pre-window boundary; no Sep29 item"
+  },
+  "selection": {
+    "main_items": 4,
+    "global_items": 0,
+    "tech_blog_items": 0,
+    "telegram_valid_news": 26,
+    "telegram_relevant_candidates": 8,
+    "telegram_selected": 4,
+    "body_verified_external_originals": 0,
+    "window_evidence": "publisher timestamps from raw HTML; only posts between 09:00 and 14:00 KST included"
+  },
+  "public_validation": {
+    "forbidden_string_hits": 0,
+    "source_label_link_rule": "verified publisher URL only; otherwise plain text"
+  },
+  "content_ready": true
+}

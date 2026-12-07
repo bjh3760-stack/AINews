@@ -1,0 +1,49 @@
+{
+  "handle": "kwusa",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/kwusa",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 60850,
+      "published": "2026-09-25T21:01:04+00:00",
+      "text": "2026년 9월 25일(금)  #뉴욕증시   #마감시황 https://naver.me/5jX4CRSp #시장동향   #BIG7   #유가   #금리   #미중정상회담   #호르무즈해협   #AI모멘텀",
+      "external_links": [
+        "https://naver.me/5jX4CRSp"
+      ]
+    },
+    {
+      "post_id": 60851,
+      "published": "2026-09-25T21:55:13+00:00",
+      "text": "2026년 9월 25일(금)  #뉴욕증시   #마감시황 https://naver.me/FjmtxofB #SP500   #이슈종목   #주요ETF   #SK하이닉스   #xAI   #앤쓰로픽   #EWY",
+      "external_links": [
+        "https://naver.me/FjmtxofB"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 60832,
+    "published": "2026-09-22T10:32:05+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 60851,
+  "last_processed_timestamp": "2026-09-25T21:55:13+00:00",
+  "latest_in_window_id": 60851,
+  "latest_in_window_timestamp": "2026-09-25T21:55:13+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 60851,
+    "published": "2026-09-25T21:55:13+00:00"
+  },
+  "latest_confirmed_id": 60851,
+  "latest_confirmed_timestamp": "2026-09-25T21:55:13+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

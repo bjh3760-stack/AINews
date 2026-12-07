@@ -1,0 +1,47 @@
+{
+  "handle": "auto_revolution",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_revolution",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4674,
+      "published": "2026-09-28T03:58:58+00:00",
+      "text": "<SNT모티브, 보유 자사주 전량 소각 업데이트> - 소각 주식수: 270.6만주 - 기존 발행주식수의 10.2% - 소각 예정금액: 690억원 - 소각 예정일: 2026년 10월 12일 - 소각 후 발행주식수: 2,654만주 → 2,383만주 - 기존 보유 자사주 전량 소각 ※ 위 내용은 공개된 공시자료 및 언론보도를 단순 요약한 것으로 별도의 컴플라이언스 절차 없이 제공됩니다.",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 4654,
+    "published": "2026-09-16T00:01:39+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4663,
+      4663
+    ],
+    [
+      4666,
+      4666
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4674,
+  "last_processed_timestamp": "2026-09-28T03:58:58+00:00",
+  "latest_in_window_id": 4674,
+  "latest_in_window_timestamp": "2026-09-28T03:58:58+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4674,
+    "published": "2026-09-28T03:58:58+00:00"
+  },
+  "latest_confirmed_id": 4674,
+  "latest_confirmed_timestamp": "2026-09-28T03:58:58+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

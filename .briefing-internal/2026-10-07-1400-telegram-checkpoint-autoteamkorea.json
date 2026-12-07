@@ -1,0 +1,44 @@
+{
+  "handle": "autoteamkorea",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/autoteamkorea",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 2197,
+      "published": "2026-10-07T01:41:16+00:00",
+      "text": "[한투증권  🚘  자동차 / 김창호 & 전유나]  pinned « ▣ 한권으로 끝내는 자동차 3Q26 Preview: 환율과 파업이 컸다  ① 결론: 11개사 중 6개사 컨센서스 하회, 그러나 환율 영향으로 이익 체력 훼손은 아님 현대차 영업이익 2조 2,510억원(컨센 -5.1%), 기아 2조 3,590억원(-6.6%). 둔화의 대부분은 환율이라는 외생 변수 — 환율이 걷히면 볼륨 성장이 견조한 기아 실적이 보다 빨리 회복될 것으로 전망  ② 환율: 평균환율 -83원 하락하며 분기 영업이익 악화폭은 현대차 -4,000억… »",
+      "external_links": []
+    },
+    {
+      "post_id": 2198,
+      "published": "2026-10-07T04:14:20+00:00",
+      "text": "[한투증권 자동차 김창호] 현대모비스 회사분할 결정 공시 관련 코멘트 및 해석  - 현대모비스 회사분할 결정 공시 (https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930000478)  - 분할대상 사업부문은 자동차용 램프(가칭: 현대모비스 램프 주식회사), 단순 물적분할, 분할기일 2027년 4월 1일(예정)  - 매수인은 프랑스 OP모빌리티이며 매각 예정 금액은 미공시(매각 프리미엄 고려 시 최소 자기가본 이상에…\n현대모비스에서 공유한 램프 사업부 분할 및 매각 설명서 공유 드립니다",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 2179,
+    "published": "2026-09-29T23:22:01+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 2198,
+  "last_processed_timestamp": "2026-10-07T04:14:20+00:00",
+  "latest_in_window_id": 2198,
+  "latest_in_window_timestamp": "2026-10-07T04:14:20+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 2198,
+    "published": "2026-10-07T04:14:20+00:00"
+  },
+  "latest_confirmed_id": 2198,
+  "latest_confirmed_timestamp": "2026-10-07T04:14:20+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

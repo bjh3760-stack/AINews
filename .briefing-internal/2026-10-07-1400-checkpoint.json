@@ -1,0 +1,413 @@
+{
+  "run_id": "2026-10-07-1400",
+  "window": {
+    "start": "2026-10-07T09:00:00+09:00",
+    "end": "2026-10-07T14:00:00+09:00"
+  },
+  "checkpoints": [
+    {
+      "name": "STATE_LOAD",
+      "status": "OK",
+      "completed_handles": [],
+      "terminal_total": 0,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "assess current tips and boundaries"
+    },
+    {
+      "name": "STALE_ASSESSMENT",
+      "status": "OK",
+      "completed_handles": [],
+      "terminal_total": 0,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "run official raw-HTML collector"
+    },
+    {
+      "name": "BATCH_1_RECOVERY",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis"
+      ],
+      "terminal_total": 4,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "persist batch 1"
+    },
+    {
+      "name": "BATCH_1_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis"
+      ],
+      "terminal_total": 4,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "recover batch 2"
+    },
+    {
+      "name": "BATCH_2_RECOVERY",
+      "status": "OK",
+      "completed_handles": [
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea"
+      ],
+      "terminal_total": 7,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "persist batch 2"
+    },
+    {
+      "name": "BATCH_2_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea"
+      ],
+      "terminal_total": 7,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "recover batch 3"
+    },
+    {
+      "name": "BATCH_3_RECOVERY",
+      "status": "OK",
+      "completed_handles": [
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "persist batch 3"
+    },
+    {
+      "name": "BATCH_3_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "assert coverage"
+    },
+    {
+      "name": "TELEGRAM_COVERAGE_ASSERT",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis",
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea",
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "assemble content",
+      "current_run_endpoint_attempts": 10,
+      "persisted_checkpoints": 9
+    },
+    {
+      "name": "CONTENT_READY",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis",
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea",
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "site write"
+    },
+    {
+      "name": "SITE_WRITE",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis",
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea",
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "live read"
+    },
+    {
+      "name": "LIVE_READ",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis",
+        "GlobalTechMoon",
+        "KISemicon",
+        "autoteamkorea",
+        "joonsungkim",
+        "HANAchina"
+      ],
+      "terminal_total": 9,
+      "state_revision": "v44.5-2026-10-07-1400",
+      "retry_count": 0,
+      "next_action": "await next scheduled collection window",
+      "public_url": "https://ai-storage-intelligence.bjh3760.chatgpt.site",
+      "selected_snapshot": "2026-10-07 14:00",
+      "live_item_count": 9,
+      "forbidden_public_text_hits": 0,
+      "forbidden_public_link_hits": 0,
+      "style_violations": 0
+    }
+  ],
+  "terminal_totals": {
+    "FALLBACK_LIVE": 9,
+    "TOTAL": 9
+  },
+  "source_output": ".briefing-internal/2026-10-07-1400-telegram.json",
+  "channels": [
+    {
+      "handle": "kwusa",
+      "latest_confirmed_id": 61058,
+      "latest_confirmed_timestamp": "2026-10-07T05:00:09+00:00",
+      "latest_in_window_id": 61057,
+      "latest_in_window_timestamp": "2026-10-07T04:52:11+00:00",
+      "pre_window_boundary_id": 61037,
+      "pre_window_boundary_timestamp": "2026-10-06T22:21:43+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [
+        [
+          61040,
+          61041
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 2,
+      "pending_after_cutoff": [
+        {
+          "post_id": 61058,
+          "published": "2026-10-07T05:00:09+00:00"
+        }
+      ]
+    },
+    {
+      "handle": "chinadagudong",
+      "latest_confirmed_id": 4278,
+      "latest_confirmed_timestamp": "2026-10-01T07:53:54+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "pre_window_boundary_id": 4258,
+      "pre_window_boundary_timestamp": "2026-09-22T05:37:10+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [
+        [
+          4271,
+          4271
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": true,
+      "checkpoint_persisted": true,
+      "selected_published_count": 0,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "merITz_tech",
+      "latest_confirmed_id": 18947,
+      "latest_confirmed_timestamp": "2026-10-07T02:04:05+00:00",
+      "latest_in_window_id": 18947,
+      "latest_in_window_timestamp": "2026-10-07T02:04:05+00:00",
+      "pre_window_boundary_id": 18927,
+      "pre_window_boundary_timestamp": "2026-10-06T21:30:21+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [
+        [
+          18928,
+          18928
+        ],
+        [
+          18931,
+          18931
+        ],
+        [
+          18934,
+          18934
+        ],
+        [
+          18943,
+          18943
+        ],
+        [
+          18946,
+          18946
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 1,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "china_kis",
+      "latest_confirmed_id": 3971,
+      "latest_confirmed_timestamp": "2026-10-05T01:36:57+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "pre_window_boundary_id": 3952,
+      "pre_window_boundary_timestamp": "2026-09-21T01:27:50+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": true,
+      "checkpoint_persisted": true,
+      "selected_published_count": 0,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "GlobalTechMoon",
+      "latest_confirmed_id": 1548,
+      "latest_confirmed_timestamp": "2026-10-07T00:48:05+00:00",
+      "latest_in_window_id": 1548,
+      "latest_in_window_timestamp": "2026-10-07T00:48:05+00:00",
+      "pre_window_boundary_id": 1529,
+      "pre_window_boundary_timestamp": "2026-09-16T22:39:34+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 1,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "KISemicon",
+      "latest_confirmed_id": 4716,
+      "latest_confirmed_timestamp": "2026-10-07T02:08:58+00:00",
+      "latest_in_window_id": 4716,
+      "latest_in_window_timestamp": "2026-10-07T02:08:58+00:00",
+      "pre_window_boundary_id": 4696,
+      "pre_window_boundary_timestamp": "2026-09-17T21:56:36+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [
+        [
+          4713,
+          4713
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 0,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "autoteamkorea",
+      "latest_confirmed_id": 2198,
+      "latest_confirmed_timestamp": "2026-10-07T04:14:20+00:00",
+      "latest_in_window_id": 2198,
+      "latest_in_window_timestamp": "2026-10-07T04:14:20+00:00",
+      "pre_window_boundary_id": 2179,
+      "pre_window_boundary_timestamp": "2026-09-29T23:22:01+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 0,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "joonsungkim",
+      "latest_confirmed_id": 5973,
+      "latest_confirmed_timestamp": "2026-10-06T22:58:41+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "pre_window_boundary_id": 5956,
+      "pre_window_boundary_timestamp": "2026-09-20T22:41:59+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 1,
+      "gaps": [
+        [
+          5965,
+          5965
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": true,
+      "checkpoint_persisted": true,
+      "selected_published_count": 0,
+      "pending_after_cutoff": []
+    },
+    {
+      "handle": "HANAchina",
+      "latest_confirmed_id": 69997,
+      "latest_confirmed_timestamp": "2026-10-07T04:51:02+00:00",
+      "latest_in_window_id": 69997,
+      "latest_in_window_timestamp": "2026-10-07T04:51:02+00:00",
+      "pre_window_boundary_id": 69957,
+      "pre_window_boundary_timestamp": "2026-10-06T13:14:14+00:00",
+      "path": "telegram.me",
+      "retries": 0,
+      "current_run_attempts": 2,
+      "gaps": [
+        [
+          69971,
+          69971
+        ],
+        [
+          69988,
+          69990
+        ]
+      ],
+      "terminal_state": "FALLBACK_LIVE",
+      "no_new_item": false,
+      "checkpoint_persisted": true,
+      "selected_published_count": 1,
+      "pending_after_cutoff": []
+    }
+  ]
+}

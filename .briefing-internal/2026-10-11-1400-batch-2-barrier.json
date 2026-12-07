@@ -1,0 +1,8 @@
+{
+  "run_id": "2026-10-11-1400",
+  "batch": 2,
+  "status": "OK",
+  "completed_handles": ["GlobalTechMoon", "KISemicon", "autoteamkorea"],
+  "terminal_total": 3,
+  "checkpoint_persisted": true
+}

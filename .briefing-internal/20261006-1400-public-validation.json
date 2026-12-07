@@ -1,0 +1,13 @@
+{
+  "sanitization_hits": [],
+  "validation_errors": [],
+  "executive_bullets": 3,
+  "section_counts": {
+    "Main News": 9,
+    "Tech Blog": 0,
+    "Global Market Research": 0
+  },
+  "tech_source_rows": 19,
+  "global_source_rows": 4,
+  "forbidden_public_fields_present": false
+}

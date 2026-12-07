@@ -1,0 +1,33 @@
+[
+  {
+    "name": "jwnews",
+    "attempt": 1,
+    "status": 200,
+    "bytes": 99544,
+    "fetched_at_kst": "2026-10-06T14:12:08.369074+09:00",
+    "final_url": "https://www.ijiwei.com/jwnews"
+  },
+  {
+    "name": "jwnictation",
+    "attempt": 1,
+    "status": 200,
+    "bytes": 97283,
+    "fetched_at_kst": "2026-10-06T14:12:11.314565+09:00",
+    "final_url": "https://www.ijiwei.com/jwnictation"
+  },
+  {
+    "name": "rss",
+    "attempt": 1,
+    "status": 502,
+    "error": "HTTP Error 502: Bad Gateway",
+    "fetched_at_kst": "2026-10-06T14:12:13.939115+09:00"
+  },
+  {
+    "name": "rss",
+    "attempt": 2,
+    "status": 200,
+    "bytes": 76413,
+    "fetched_at_kst": "2026-10-06T14:12:18.956875+09:00",
+    "final_url": "https://www.laoyaoba.com/api/rss/hbb"
+  }
+]

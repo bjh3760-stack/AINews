@@ -1,0 +1,38 @@
+{
+  "handle": "GlobalTechMoon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/GlobalTechMoon",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 1539,
+      "published": "2026-09-29T00:48:41+00:00",
+      "text": "[반.전] AMD: 저희도 피지컬 AI 준비합니다 - 월드 모델 연구 기업 World Labs 인수 안녕하세요. 삼성증권 문준호의 ‘반도체를 전하다’입니다. 전일 AMD도 유의미한 뉴스가 있었습니다. 월드 모델 연구기업 World Labs를 2026년 말까지 약 82억달러에 전액 주식교환 방식으로 인수할 예정인데요, 차기 AI 사이클, 피지컬 AI 시대를 준비하기 위함으로 해석되며, 이는 AI 모델 개발에도 투자하는 엔비디아의 전략과 궤를 같이하기도 합니다. ■ World Labs 개요 - World Labs는 AI의 대모로 불리는 스탠퍼드대 페이페이 리(Fei-Fei Li) 교수가 공동 창업한 월드 모델 연구 기업 - AI가 3차원 공간이 어떻게 생겼고 사물이 어떻게 움직이며 자신의 행동이 어떤 결과를 가져올지 이해하도록 만드는 기술 - World Labs의 최신 모델 Atlas는 3차원 공간을 생성, 재구성하고 시간의 흐름까지 시뮬레이션 가능 - 콘텐츠 제작뿐 아니라 로봇 학습과 시뮬레이션에도 활용할 계획 ■ 인수 배경 - 피지컬 AI에 필요할 컴퓨팅 인프라 역시 달라지고 있기에, 차세대 AI 모델이 어떻게 발전하는지를 직접 연구할 필요 - 그리고 이에 맞춰 향후 GPU와 CPU뿐 아니라 소프트웨어와 시스템까지 설계하기 위함 - 페이페이 리 교수는 AMD의 EVP 겸 Chief Scientist로 합류하고, World Labs도 AMD 산하에서 AI 모델 연구 지속 예정 - 참고로 World Labs가 지난 2월 10억달러를 조달할 당시 AMD와 엔비디아가 나란히 투자자로 참여한 바 있음 반도체 칩 하나의 성능뿐 아니라 전체 시스템 설계 능력이 중요한 시대입니다. 그리고 효율적 시스템을 설계하려면 앞으로의 니즈를 알아야겠죠. 바로 미래 AI의 발전 방향입니다. 단기 이익 기여도는 제한적이겠지만, 차세대 워크로드가 어떤 연산을 필요로 하는지를 이해하고 이를 하드웨어 로드맵에 반영하겠다는 의도로 보입니다. 엔비디아 따라잡기 노력이 계속되는 모습입니다. 감사합니다. (2026/9/29 공표자료)",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 1520,
+    "published": "2026-09-09T23:06:47+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 1539,
+  "last_processed_timestamp": "2026-09-29T00:48:41+00:00",
+  "latest_in_window_id": 1539,
+  "latest_in_window_timestamp": "2026-09-29T00:48:41+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 1539,
+    "published": "2026-09-29T00:48:41+00:00"
+  },
+  "latest_confirmed_id": 1539,
+  "latest_confirmed_timestamp": "2026-09-29T00:48:41+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

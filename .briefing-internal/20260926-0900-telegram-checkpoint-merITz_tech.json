@@ -1,0 +1,47 @@
+{
+  "handle": "merITz_tech",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/merITz_tech",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 18770,
+      "published": "2026-09-25T06:37:17+00:00",
+      "text": "[메리츠증권 전기전자/IT부품 양승수]  ▶  AI點火 台灣PCB產值估突破兆元 - 대만 TPCA, 2026년 대만 PCB 국내외 총 생산액 1조 1,365억 대만달러(+24.2% YoY)로 사상 최초 1조 대만달러 돌파 전망 - 2Q26 PCB 생산액은 2,791억 대만달러(+27.9% YoY) 달성. 제품별로 다층기판 +47.6%, 패키지기판 +36.7%, HDI +28.4% 기록 - AI 서버·HPC·고속 네트워크 수요 확대와 공급 부족에 따른 판가 상승이 성장 견인 - 1H26 PCB 소재 생산액은 2,716억 대만달러(+38.6% YoY) 기록. 고주파·고속 CCL이 성장을 주도했으며 유리섬유원단·동박 등 핵심 소재의 공급 부족 지속 - 1H26 PCB 장비 생산액도 460.8억 대만달러(+27.8% YoY) 기록. 특히 기계식 드릴링 장비 및 드릴비트의 성장세가 두드러짐 - 공급 부족이 고사양 소재에서 CCL → 고사양 PCB → ABF 기판 → 공정 장비·소모품으로 확산되었으며 일부 범용 CCL에서도 리드타임 연장 및 가격 인상 발생 - 업계 증설 물량은 2027~2029년 순차 가동 예정이나, AI 수요 증가와 제품 사양 고도화, 고객사 인증에 필요한 시간을 감안하면 단기간 내 공급 부족을 해소하기 어려울 것으로 전망 -  이에 따라 TPCA는 PCB 업계 전반의 공급 부족 국면이 최소 2027년까지 지속될 것으로 예상 - 하반기에는 부품 원가 상승에 따른 최종 수요 위축 가능성, PCB 핵심 소재의 지속적인 공급 부족, 지정학적 리스크, AI 인프라 투자 수익성과 수급 변동성 등이 주요 불확실성으로 제시 https://buly.kr/GEAsESx  (CTEE) * 본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다",
+      "external_links": [
+        "https://buly.kr/GEAsESx"
+      ]
+    },
+    {
+      "post_id": 18771,
+      "published": "2026-09-25T07:50:17+00:00",
+      "text": "Ibiden, Muse 등장에 따른 CPU 수요 확대 및 ABF 기판 수혜 기대감에 힘입어 일본 장 초반 +14% 급등\nIbiden, 이틀 연속 주가 강세 기록 Muse 등장에 따른 CPU 수요 확대와 고성능 CPU용 대면적·고다층 ABF 기판 수요 증가 기대감 지속",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 18752,
+    "published": "2026-09-21T22:57:26+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 18771,
+  "last_processed_timestamp": "2026-09-25T07:50:17+00:00",
+  "latest_in_window_id": 18771,
+  "latest_in_window_timestamp": "2026-09-25T07:50:17+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 18771,
+    "published": "2026-09-25T07:50:17+00:00"
+  },
+  "latest_confirmed_id": 18771,
+  "latest_confirmed_timestamp": "2026-09-25T07:50:17+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

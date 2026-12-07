@@ -1,0 +1,44 @@
+{
+  "handle": "auto_revolution",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_revolution",
+      "attempts": [
+        "1:URLError",
+        "2:URLError",
+        "3:URLError",
+        "4:URLError",
+        "5:OK"
+      ]
+    }
+  ],
+  "posts": [],
+  "boundary": {
+    "post_id": 4649,
+    "published": "2026-09-13T23:15:44+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4663,
+      4663
+    ],
+    [
+      4666,
+      4666
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4669,
+  "last_processed_timestamp": "2026-09-22T22:50:55+00:00",
+  "latest_in_window_id": null,
+  "latest_in_window_timestamp": null,
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4669,
+    "published": "2026-09-22T22:50:55+00:00"
+  },
+  "latest_confirmed_id": 4669,
+  "latest_confirmed_timestamp": "2026-09-22T22:50:55+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": true
+}

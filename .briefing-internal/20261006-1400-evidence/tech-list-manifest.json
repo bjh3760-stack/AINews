@@ -1,0 +1,21 @@
+[
+  {"file":"aws.html","url":"https://aws.amazon.com/blogs/aws/"},
+  {"file":"google.html","url":"https://blog.google/technology/ai/"},
+  {"file":"meta.html","url":"https://ai.meta.com/blog/"},
+  {"file":"microsoft.html","url":"https://www.microsoft.com/en-us/ai/blog/"},
+  {"file":"oracle.html","url":"https://blogs.oracle.com/ai-and-datascience/"},
+  {"file":"alibaba.html","url":"https://www.alibabacloud.com/blog"},
+  {"file":"amd.html","url":"https://www.amd.com/en/blogs.html"},
+  {"file":"nvidia.html","url":"https://blogs.nvidia.com/"},
+  {"file":"huawei.html","url":"https://www.huawei.com/en/news/"},
+  {"file":"anthropic.html","url":"https://www.anthropic.com/news"},
+  {"file":"openai.html","url":"https://openai.com/news/"},
+  {"file":"gemini.html","url":"https://blog.google/products/gemini/"},
+  {"file":"zhipu.html","url":"https://z.ai/blog"},
+  {"file":"samsung.html","url":"https://semiconductor.samsung.com/news-events/tech-blog/"},
+  {"file":"skhynix.html","url":"https://news.skhynix.com/en/category/tech-and-ai/"},
+  {"file":"micron.html","url":"https://www.micron.com/about/blog"},
+  {"file":"cxmt.html","url":"https://www.cxmt.com/en/news.html"},
+  {"file":"kioxia.html","url":"https://www.kioxia.com/en-jp/news.html"},
+  {"file":"sandisk.html","url":"https://www.sandisk.com/company/newsroom"}
+]

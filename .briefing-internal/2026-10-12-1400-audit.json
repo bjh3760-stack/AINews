@@ -1,0 +1,68 @@
+{
+  "run_id": "2026-10-12-1400",
+  "window": {
+    "start_kst": "2026-10-12T09:00:00+09:00",
+    "end_kst": "2026-10-12T14:00:00+09:00",
+    "anchor": "2026-10-12-0900 published snapshot"
+  },
+  "telegram_coverage": {
+    "attempted": 9,
+    "persisted": 9,
+    "terminal": 9,
+    "status": "OK",
+    "collector_output": ".briefing-internal/2026-10-12-1400-telegram.json"
+  },
+  "main_ranked": {
+    "general": [
+      {
+        "rank": 1,
+        "headline": "AI 하이퍼스케일러 수주잔고, OpenAI·Anthropic 신용 집중 위험 부각",
+        "source": "WallstreetCN",
+        "published_kst": "2026-10-12T10:01:28+09:00",
+        "score": 66,
+        "published": true,
+        "reason": "AI 신용집중의 경제적 파급은 크지만 기술·스토리지 직접성은 낮아 금융 단독 뉴스 우선순위를 적용함"
+      }
+    ],
+    "china": [],
+    "physical_ai_automotive": []
+  },
+  "main_exclusions": [
+    "AI 데이터센터 전력부족 32GW: 72시간 내 동일 Morgan Stanley 전력부족 이벤트와 의미 중복",
+    "Meta Muse 조직개발: 기존 Muse 공개 이벤트와 의미 중복이며 신규 제품·배치 없음",
+    "GlobalFoundries 실리콘 인터포저 계약: 전사 이력의 동일 이벤트",
+    "Reflection AI 거래: 2026-10-11 14:00 동일 이벤트",
+    "AI 칩 패키징·테스트 가격 인상: 2026-10-12 09:00 동일 이벤트",
+    "미래 실적 일정과 AI 비중이 낮은 가격·수출 통계: 적격성 또는 미래 이벤트 규칙 미충족"
+  ],
+  "china_sites": {
+    "eet_china": "PARTIAL: official list opened; no article with an absolute publisher time fully inside the slot",
+    "ijiwei": "PARTIAL: official list and RSS fetch returned parser/internal errors; discovery results could not prove publication",
+    "toms_hardware": "COVERAGE_OK_0: official archive newest dated boundary was 2026-10-11"
+  },
+  "tech_blog": {
+    "status": "PARTIAL_0",
+    "published": 0,
+    "sources": {
+      "AWS": 0, "Google": 0, "Meta": 0, "Microsoft": 0, "Oracle": 0,
+      "Alibaba": 0, "AMD": 0, "NVIDIA": 0, "Huawei": 0, "Anthropic": 0,
+      "OpenAI": 0, "Gemini": 0, "ZhipuAI": 0, "Samsung Semiconductor": 0,
+      "SK hynix": 0, "Micron": 0, "CXMT": 0, "Kioxia": 0, "Sandisk": 0
+    },
+    "gap": "Some dynamic official listings exposed no usable dated tail; no candidate was accepted without publisher date and body proof"
+  },
+  "global_market_research": {
+    "status": "OK_0",
+    "published": 0,
+    "sources": {"TrendForce": 0, "Omdia": 0, "SemiAnalysis": 0, "TechInsights": 0},
+    "routing": "TrendForce 2026-10-12 date-only items belong to the earliest logical snapshot; HBM4E item already appears at 09:00 and no backfill was performed"
+  },
+  "public_validation": {
+    "main_counts": {"general": 1, "china": 0, "physical_ai_automotive": 0},
+    "tech_blog": 0,
+    "global_market_research": 0,
+    "forbidden_public_tokens": 0,
+    "implication_fields": 0,
+    "style": "PASS"
+  }
+}

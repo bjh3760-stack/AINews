@@ -1,0 +1,814 @@
+{
+  "run_id": "2026-09-23-1400",
+  "window_start": "2026-09-23T09:00:00+09:00",
+  "cutoff": "2026-09-23T14:00:00+09:00",
+  "window_start_evidence": "Live Site version 110 contains the successfully published 2026-09-23 09:00 snapshot.",
+  "source_order": [
+    "GLOBAL_MARKET_RESEARCH",
+    "TECH_BLOG",
+    "TELEGRAM"
+  ],
+  "checkpoints": [
+    {
+      "name": "STATE_LOAD",
+      "status": "OK",
+      "state_revision_before": "legacy v44; last checkpoint 2026-09-23-0900"
+    },
+    {
+      "name": "STALE_ASSESSMENT",
+      "status": "PARTIAL",
+      "reason": "all active saved verified cursor fields were null or lacked full timestamp/boundary; observed IDs preserved as recovery hints"
+    },
+    {
+      "name": "BATCH_1_RECOVERY",
+      "status": "PARTIAL",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis"
+      ]
+    },
+    {
+      "name": "BATCH_1_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "kwusa",
+        "chinadagudong",
+        "merITz_tech",
+        "china_kis"
+      ],
+      "state_revision": "v44.2-2026-09-23-1400"
+    },
+    {
+      "name": "BATCH_2_RECOVERY",
+      "status": "PARTIAL",
+      "completed_handles": [
+        "GlobalTechMoon",
+        "auto_revolution",
+        "KISemicon"
+      ]
+    },
+    {
+      "name": "BATCH_2_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "GlobalTechMoon",
+        "auto_revolution",
+        "KISemicon"
+      ],
+      "state_revision": "v44.2-2026-09-23-1400"
+    },
+    {
+      "name": "BATCH_3_RECOVERY",
+      "status": "PARTIAL",
+      "completed_handles": [
+        "joonsungkim",
+        "auto_call",
+        "HANAchina"
+      ]
+    },
+    {
+      "name": "BATCH_3_PERSIST",
+      "status": "OK",
+      "completed_handles": [
+        "joonsungkim",
+        "auto_call",
+        "HANAchina"
+      ],
+      "state_revision": "v44.2-2026-09-23-1400"
+    },
+    {
+      "name": "TELEGRAM_COVERAGE_ASSERT",
+      "status": "OK",
+      "total_terminal": 10,
+      "terminal_totals": {
+        "DIRECT_LIVE": 0,
+        "POST_LIVE": 0,
+        "FALLBACK_LIVE": 0,
+        "CORROBORATED_LIVE": 0,
+        "STALE_WARNING": 10,
+        "BLOCKED": 0,
+        "TOTAL": 10
+      },
+      "external_discovery_calls": 0
+    }
+  ],
+  "global": {
+    "status": "PARTIAL",
+    "sources": [
+      {
+        "name": "TrendForce",
+        "opened": [
+          "https://www.trendforce.com/presscenter/news",
+          "https://www.trendforce.com/presscenter",
+          "https://www.trendforce.com/news/"
+        ],
+        "access": "OK",
+        "timeline": "dated entries crossed to pre-window boundary; no Sep23 in-window article verified",
+        "raw_count": null,
+        "in_window": 0,
+        "body_time_verified": 0,
+        "relevant": 0,
+        "selected": 0,
+        "final_status": "COVERAGE_OK_0"
+      },
+      {
+        "name": "Omdia",
+        "opened": [
+          "https://omdia.tech.informa.com/pr",
+          "https://omdia.tech.informa.com/blogs"
+        ],
+        "access": "OK",
+        "timeline": "newest publisher-dated entries Sep22/Sep21; older than window start",
+        "raw_count": null,
+        "in_window": 0,
+        "body_time_verified": 0,
+        "relevant": 0,
+        "selected": 0,
+        "final_status": "COVERAGE_OK_0"
+      },
+      {
+        "name": "SemiAnalysis",
+        "opened": [
+          "https://newsletter.semianalysis.com/archive"
+        ],
+        "access": "OK",
+        "timeline": "archive traversed through pre-window entries; top dates Sep21, Sep18, Sep15, Sep14",
+        "raw_count": 4,
+        "in_window": 0,
+        "body_time_verified": 0,
+        "relevant": 0,
+        "selected": 0,
+        "final_status": "COVERAGE_OK_0"
+      },
+      {
+        "name": "TechInsights",
+        "opened": [
+          "https://www.techinsights.com/about-techinsights/overview/newsroom",
+          "https://www.techinsights.com/resources/blogs"
+        ],
+        "access": "OK",
+        "timeline": "PARTIAL; newsroom latest-content dates/order not fully established",
+        "raw_count": null,
+        "in_window": 0,
+        "body_time_verified": 0,
+        "relevant": 0,
+        "selected": 0,
+        "final_status": "TIMELINE_PARTIAL",
+        "gap": "publisher-dated Newsroom boundary through window not established"
+      },
+      {
+        "name": "Tom's Hardware",
+        "opened": [
+          "https://www.tomshardware.com/news/archive",
+          "https://www.tomshardware.com/"
+        ],
+        "access": "OK",
+        "timeline": "archive newest group Sep22 and homepage latest Sep21; no Sep23 dated item found; relevant section streams not fully audited",
+        "raw_count": null,
+        "in_window": 0,
+        "body_time_verified": 0,
+        "relevant": 0,
+        "selected": 0,
+        "final_status": "TIMELINE_PARTIAL",
+        "role": "Main under 14:00 hotfix; no Global publication"
+      }
+    ]
+  },
+  "tech_blog": {
+    "status": "PARTIAL",
+    "fixed_sources": 19,
+    "raw_count": null,
+    "first_party_verified": null,
+    "in_window_body_time_verified": 0,
+    "published": 0,
+    "executive_summary_count": 0,
+    "reason": "Opened required primary listings for all 19 source identities where listed below; not every source reached a publisher-dated pre-window boundary and several required surfaces were inaccessible/JS-only. No verified new 14:00 Tech Blog item.",
+    "sources": [
+      {
+        "name": "AWS",
+        "opened": [
+          "https://aws.amazon.com/blogs/aws/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_OTHER_REQUIRED_FEEDS_NOT_ALL_OPENED"
+      },
+      {
+        "name": "Google",
+        "opened": [
+          "https://blog.google/technology/ai/"
+        ],
+        "access": "REDIRECTED",
+        "status": "PARTIAL_GEMINI_CLOUD_RESEARCH_FEEDS_NOT_ALL_OPENED"
+      },
+      {
+        "name": "Meta",
+        "opened": [
+          "https://engineering.fb.com/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_RESEARCH_FEEDS_NOT_ALL_OPENED"
+      },
+      {
+        "name": "Microsoft",
+        "opened": [
+          "https://azure.microsoft.com/en-us/blog/",
+          "https://www.microsoft.com/en-us/research/blog/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "Oracle",
+        "opened": [
+          "https://blogs.oracle.com/ai/"
+        ],
+        "access": "ERROR_INTERNAL",
+        "status": "ACCESS_BLOCKED"
+      },
+      {
+        "name": "Alibaba",
+        "opened": [
+          "https://www.alibabacloud.com/blog"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_OFFICIAL_AUTHOR_AND_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "AMD",
+        "opened": [
+          "https://www.amd.com/en/developer/resources/technical-articles.html#sortCriteria=%40amd_release_date%20descending"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_DYNAMIC_LISTING_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "NVIDIA",
+        "opened": [
+          "https://developer.nvidia.com/blog/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_CATEGORY_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "Huawei",
+        "opened": [
+          "https://www.huaweicloud.com/intl/en-us/blog/"
+        ],
+        "access": "ERROR_INTERNAL",
+        "status": "ACCESS_BLOCKED"
+      },
+      {
+        "name": "Anthropic",
+        "opened": [
+          "https://www.anthropic.com/news"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_ENGINEERING_RESEARCH_FEEDS_NOT_ALL_OPENED"
+      },
+      {
+        "name": "OpenAI",
+        "opened": [
+          "https://openai.com/news/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_REQUIRED_SURFACES_NOT_ALL_OPENED"
+      },
+      {
+        "name": "Gemini",
+        "opened": [
+          "https://deepmind.google/discover/blog/"
+        ],
+        "access": "REDIRECTED",
+        "status": "PARTIAL_GEMINI_SPECIFIC_SURFACES_NOT_ALL_OPENED"
+      },
+      {
+        "name": "ZhipuAI",
+        "opened": [
+          "https://z.ai/blog/"
+        ],
+        "access": "ERROR_INTERNAL",
+        "status": "ACCESS_BLOCKED"
+      },
+      {
+        "name": "Samsung Semiconductor",
+        "opened": [
+          "https://semiconductor.samsung.com/news-events/tech-blog/"
+        ],
+        "access": "OK",
+        "fallback": "homepage/category/exact-domain canonical checks attempted",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "SK hynix",
+        "opened": [
+          "https://news.skhynix.com/en/category/tech-and-ai/"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "Micron",
+        "opened": [
+          "https://www.micron.com/about/blog"
+        ],
+        "access": "OK",
+        "fallback": "first-party category/canonical date checks attempted",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "CXMT",
+        "opened": [
+          "https://www.cxmt.com/en/news.html"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "Kioxia",
+        "opened": [
+          "https://www.kioxia.com/en-jp/news.html"
+        ],
+        "access": "OK",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      },
+      {
+        "name": "Sandisk",
+        "opened": [
+          "https://www.sandisk.com/company/newsroom"
+        ],
+        "access": "ERROR_INTERNAL",
+        "fallback": "press-release path discovery attempted",
+        "status": "PARTIAL_DATE_BOUNDARY_NOT_PROVEN"
+      }
+    ]
+  },
+  "main": {
+    "sources": [
+      {
+        "name": "EET China",
+        "opened": [
+          "https://www.eet-china.com/mp"
+        ],
+        "access": "OK",
+        "timeline": "no selected verified in-window article; full chronology boundary not proven",
+        "status": "PARTIAL"
+      },
+      {
+        "name": "爱集微",
+        "opened": [
+          "https://www.ijiwei.com/jwnews",
+          "https://ijiwei.com/n/1111729",
+          "https://ijiwei.com/n/1111728",
+          "https://ijiwei.com/n/1111704",
+          "https://ijiwei.com/n/1111722",
+          "https://ijiwei.com/n/1111730"
+        ],
+        "access": "OK",
+        "raw_count": null,
+        "body_time_verified": 4,
+        "selected": 4,
+        "status": "PARTIAL_OTHER_SOURCE_COVERAGE",
+        "notes": "All four selected items had publisher relative-age bylines observed at 14:09 KST, placing article publication before the 14:00 cutoff and after the 09:00 snapshot. SD200 article omitted because body says product launched Sep21; stale backfill.",
+        "candidate_ledger": [
+          {
+            "url": "https://ijiwei.com/n/1111729",
+            "title": "Verda获得1.89亿美元B轮融资",
+            "publisher_time_evidence": "作者：43分钟前 observed 14:09:17 KST; approx 13:26 KST",
+            "body_verified": true,
+            "score": 91,
+            "status": "SELECTED"
+          },
+          {
+            "url": "https://ijiwei.com/n/1111728",
+            "title": "息壤开物完成数亿元种子轮及天使轮融资，聚焦世界模型赛道",
+            "publisher_time_evidence": "作者：44分钟前 observed 14:09:17 KST; approx 13:25 KST",
+            "body_verified": true,
+            "score": 78,
+            "status": "SELECTED"
+          },
+          {
+            "url": "https://ijiwei.com/n/1111704",
+            "title": "极佳视界完成股改冲刺港股IPO，200亿估值叩响“世界模型第一股”大门",
+            "publisher_time_evidence": "作者：2小时前 observed 14:09:17 KST; approx 12:09 KST",
+            "body_verified": true,
+            "score": 76,
+            "status": "SELECTED"
+          },
+          {
+            "url": "https://ijiwei.com/n/1111722",
+            "title": "Ande获得5200万美元A轮融资，系企业娱乐预订服务台提供商",
+            "publisher_time_evidence": "作者：48分钟前 observed 14:09:17 KST; approx 13:21 KST",
+            "body_verified": true,
+            "score": 73,
+            "status": "SELECTED"
+          },
+          {
+            "url": "https://ijiwei.com/n/1111730",
+            "title": "浪潮信息发布元脑SD200 Ultra超节点",
+            "publisher_time_evidence": "作者：15分钟前 observed 14:09:17 KST; article body dates launch/event to Sep21",
+            "body_verified": true,
+            "score": 88,
+            "status": "EXCLUDED_STALE_EVENT"
+          }
+        ]
+      },
+      {
+        "name": "PANDaily",
+        "opened": [
+          "https://pandaily.com/category/news"
+        ],
+        "access": "EMPTY_RESPONSE",
+        "timeline": "no article list returned; cannot prove zero",
+        "status": "PARTIAL"
+      }
+    ],
+    "selected": 4,
+    "group_counts": {
+      "일반": 2,
+      "China": 0,
+      "Physical AI/Automotive": 2
+    },
+    "dedup": "exact URL/title checked against existing archive; no prior copy found; semantic duplicates among current candidates none"
+  },
+  "telegram": {
+    "active_channels": 10,
+    "excluded_not_accessed": [
+      "jkc123",
+      "chinaitev",
+      "G2strategy"
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 0,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 10,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "external_discovery_calls": 0,
+    "selected": 0,
+    "published": 0,
+    "rows": [
+      {
+        "batch": 1,
+        "handle": "kwusa",
+        "preferred_path": "https://t.me/s/kwusa",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_STALE_TIP",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "60754 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=60800 inaccessible",
+        "unresolved_gaps": "full ISO timestamps, current high-water ID, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 1,
+        "handle": "chinadagudong",
+        "preferred_path": "https://t.me/s/chinadagudong",
+        "direct_root_result": "OPEN_CURRENT_CONTENT",
+        "landing_preview_result": "NOT_AVAILABLE_AFTER_LANDING_ERROR; landing=INTERNAL_ERROR",
+        "saved_cursor_id_time": "4238 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=4280 inaccessible",
+        "unresolved_gaps": "landing/Preview, current high-water ID, full-date pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 3,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 1,
+        "handle": "merITz_tech",
+        "preferred_path": "https://t.me/s/merITz_tech",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_STALE_TIP",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "18661 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=18700 inaccessible",
+        "unresolved_gaps": "full ISO timestamps, current high-water ID, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 1,
+        "handle": "china_kis",
+        "preferred_path": "https://t.me/s/china_kis",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_STALE_TIP",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "3934 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=3970 inaccessible",
+        "unresolved_gaps": "current high-water ID, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 2,
+        "handle": "GlobalTechMoon",
+        "preferred_path": "https://t.me/s/GlobalTechMoon",
+        "direct_root_result": "OPEN_BUT_STALE",
+        "landing_preview_result": "OPEN_BUT_STALE; landing=OPEN",
+        "saved_cursor_id_time": "1525 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=1560 inaccessible",
+        "unresolved_gaps": "fresh tip, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 2,
+        "handle": "auto_revolution",
+        "preferred_path": "https://t.me/s/daolresearch (same-firm official mirror)",
+        "direct_root_result": "INTERNAL_ERROR",
+        "landing_preview_result": "daolresearch landing+Preview opened; stale chronology",
+        "saved_cursor_id_time": "none",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "not recovered",
+        "unresolved_gaps": "mirror fresh tip and full-date pre-window boundary",
+        "attempts_by_path": {
+          "original_direct": 1,
+          "original_landing": 1,
+          "mirror_landing": 1,
+          "mirror_preview": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 2,
+        "handle": "KISemicon",
+        "preferred_path": "https://t.me/s/KISemicon",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_CLOCK_ONLY",
+        "landing_preview_result": "OPEN_CLOCK_ONLY; landing=OPEN",
+        "saved_cursor_id_time": "none",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=4730 inaccessible",
+        "unresolved_gaps": "concrete post ID, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 3,
+        "handle": "joonsungkim",
+        "preferred_path": "https://t.me/s/joonsungkim",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_STALE_TIP",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "5950 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=5980 inaccessible",
+        "unresolved_gaps": "fresh tip, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 3,
+        "handle": "auto_call",
+        "preferred_path": "https://t.me/auto_call (Landing→Preview)",
+        "direct_root_result": "INTERNAL_ERROR",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "5616 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=5650 inaccessible",
+        "unresolved_gaps": "current high-water ID, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      },
+      {
+        "batch": 3,
+        "handle": "HANAchina",
+        "preferred_path": "https://t.me/s/HANAchina",
+        "direct_root_result": "OPEN_CURRENT_CONTENT_STALE_TIP",
+        "landing_preview_result": "OPEN_NO_FULL_DATE; landing=OPEN",
+        "saved_cursor_id_time": "68862 (stale hint)",
+        "tip_discovery_method": "current run direct/Preview attempt; bounded Telegram-owned pagination did not yield verifiable high-water",
+        "newest_confirmed_id_time": null,
+        "newest_in_window_id_time": null,
+        "pre_window_boundary_id_time": null,
+        "walk_result": "?before=68900 inaccessible",
+        "unresolved_gaps": "current tip, full ISO timestamps, pre-window boundary",
+        "attempts_by_path": {
+          "direct_root": 1,
+          "landing": 1,
+          "preview": 1,
+          "bounded_pagination": 1
+        },
+        "transient_retries": 0,
+        "external_calls": 0,
+        "terminal_state": "STALE_WARNING",
+        "no_new_item": false,
+        "selected_published_count": 0,
+        "current_run_attempts": 4,
+        "checkpoint_persisted": true
+      }
+    ]
+  },
+  "public_sanitization": {
+    "status": "PASS",
+    "method": "18-test suite verifies latest snapshot + index contain none of the 13 active/excluded handles or Telegram/tracker strings",
+    "hits": 0,
+    "tested_payload": "2026-09-23-1400"
+  },
+  "site": {
+    "target": "https://ai-storage-intelligence.bjh3760.chatgpt.site",
+    "project_id": "appgprj_6a8f8ff56e48819182de0a5996952938",
+    "starting_version": 110,
+    "write_status": "PENDING",
+    "live_verified": false
+  },
+  "content_ready": true,
+  "content_ready_gate": {
+    "status": "OK",
+    "telegram_terminal_total": 10,
+    "all_10_current_run_attempts": true,
+    "all_10_atomic_checkpoints_persisted": true,
+    "global_reconciled": true,
+    "tech_blog_reconciled": true,
+    "selection_counts": {
+      "main": 4,
+      "global": 0,
+      "tech_blog": 0,
+      "telegram": 0
+    }
+  },
+  "progress_logs": [
+    {
+      "stage": "A Trigger/Context",
+      "status": "OK",
+      "detail": "14:00 target; same-day published 09:00 snapshot exists; window 09:00–14:00 KST"
+    },
+    {
+      "stage": "B Source Availability",
+      "status": "PARTIAL",
+      "detail": "TechInsights Newsroom and multiple Tech Blog official surfaces lacked complete dated boundary or returned internal errors; PANDaily empty response"
+    },
+    {
+      "stage": "C Candidate Collection",
+      "status": "PARTIAL",
+      "detail": "4 publisher-body/time verified Ijiwei candidates; Global, Tech Blog and Telegram ledgers reconciled with gaps explicit"
+    },
+    {
+      "stage": "D Time Filter",
+      "status": "OK",
+      "detail": "date-only stale/backfill items excluded; 4 Ijiwei articles with publisher relative-time evidence fall within window"
+    },
+    {
+      "stage": "E Global Research+Dedup",
+      "status": "PARTIAL",
+      "detail": "5 official research surfaces checked; selected 0; TechInsights and Tom's chronology gaps retained"
+    },
+    {
+      "stage": "F Tech Blog Coverage+Selection",
+      "status": "PARTIAL",
+      "detail": "19 fixed sources checked; selected 0; exact dated boundary incomplete for several feeds"
+    },
+    {
+      "stage": "G Content Assembly",
+      "status": "OK",
+      "detail": "Main 4; China 0; Global 0; Tech Blog 0; Telegram 0; date-only content remains on earliest snapshot"
+    },
+    {
+      "stage": "H Site acquire/edit/build/save/deploy",
+      "status": "START",
+      "detail": "existing project/version 110; same target slot only"
+    },
+    {
+      "stage": "I Live verification",
+      "status": "PENDING",
+      "detail": "must read live target slot after deployment"
+    }
+  ],
+  "local_payload_read": {
+    "status": "AUXILIARY_FAILED_AFTER_RETRY_LIMIT",
+    "endpoint": "local Vite SSR module setup / Cloudflare Request.cf dependency fetch",
+    "attempts": 5,
+    "errors": [
+      "TimeoutError: operation aborted while Miniflare fetched Request.cf",
+      "TimeoutError: operation aborted while Miniflare fetched Request.cf",
+      "TimeoutError: operation aborted while Miniflare fetched Request.cf",
+      "TimeoutError: operation aborted while Miniflare fetched Request.cf",
+      "TimeoutError: operation aborted while Miniflare fetched Request.cf"
+    ],
+    "impact": "No public data write occurred; equivalent snapshot sanitization and data assertions passed in npm test (18/18)."
+  }
+}

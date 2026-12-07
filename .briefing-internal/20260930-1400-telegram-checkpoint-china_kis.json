@@ -1,0 +1,39 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 3967,
+      "published": "2026-09-30T01:37:29+00:00",
+      "text": "9월 중국 PMI: 기준점 상회  기준점 상회하며, 다시 경기확장국면 진입.  특히 건설업과 서비스업 지표가 예상을 상회했고, 물가 지표가 전월보다 크게 반등했습니다.  ==========  -제조업: 50.1 (예상 50.1, 8월 49.8) -비제조업: 50.2 (예상 49.8, 8월 49.0)  . 건설업: 50.3 (8월 46.9)  . 서비스업: 50.2 (8월 49.3)  (세부 지표)  -신규주문: 50.5 (8월 50.6)  -신규수출주문: 50.0 (8월 50.1) -생산: 51.7 (8월 50.4) -원자재 구입가격: 60.8 (8월 56.6) -출고가격: 54.0 (8월 50.4) 출처: 국가통계국, 블룸버그 컨센서스",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 3948,
+    "published": "2026-09-18T07:12:40+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 3967,
+  "last_processed_timestamp": "2026-09-30T01:37:29+00:00",
+  "latest_in_window_id": 3967,
+  "latest_in_window_timestamp": "2026-09-30T01:37:29+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 3967,
+    "published": "2026-09-30T01:37:29+00:00"
+  },
+  "latest_confirmed_id": 3967,
+  "latest_confirmed_timestamp": "2026-09-30T01:37:29+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

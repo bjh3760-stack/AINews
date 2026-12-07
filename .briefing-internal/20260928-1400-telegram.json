@@ -1,0 +1,592 @@
+{
+  "start": "2026-09-28T09:00:00+09:00",
+  "end": "2026-09-28T14:00:00+09:00",
+  "total": 10,
+  "channels": [
+    {
+      "handle": "kwusa",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/kwusa",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 60856,
+          "published": "2026-09-28T01:55:13+00:00",
+          "text": "[키움 글로벌 ETF 김진영]  🌏 KIWOOM ETF Weekly (9/28) ▶  주간 ETF 수익률 상위 * 주식: MRNY +22.9%, AMDY +10.8%, FBY +10.1%, PSI +8.0%, SMHX +7.8% * 채권: IVOL +1.8%, RISR +0.6%, JBBB +0.5%, GGOV +0.4%, CLOZ +0.3% * 대체: BCHG +33.7%, LTCN +26.2%, GLNK +12.4%, XRPC +11.5%, GXRP +11.4% ▶  주간 ETF 자금유입 상위 자금유입($mln): IVV(35,803), SPY(19,567), IUSB(4,438), ACWX(4,392), IWM(3,197) ▶  KEY ISSUE 1) 美 대표 지수/ETF는 주 후반 낙폭을 되돌리며 상승 마감 (SPY +1.3%, QQQ +3.2%, DIA +0.3%, IWM -0.7%). 주중 미국채 금리 급등, 메타發 AI 모멘텀 재확인, 미-중 정상회담, 미-이란 협상 진전 기대감 등 여러 이슈가 혼재되었으나 AI/반도체주 중심 강한 회복세 보이며 3대 지수 모두 강세 마감. 지난주 미국 10년물 금리는 주 초반 국제유가 하락에 안정되는 양상이었으나, 주 후반 강한 경기지표 및 수급 부담에 재차 급등. 그럼에도 AI 밸류체인 기업들은 높은 금리 수준을 뛰어넘는 견조한 성장성 기대로 상승폭 확대. 미-중 정상회담은 빅딜 없이 유예 수준에서 일단락되었고, 미-이란 협상 역시 진전 가능성을 남겨두며 정치 이벤트는 소강 상태로 진입. 금리가 여전히 핵심 변수로 남아있는 가운데 이번 주에는 미국 비농업 고용, PCE 물가, ISM 제조업 등 경제지표와 마이크론 실적, 트럼프-AI 기업 CEO 간 회동 등 대기. 최근 AI 인프라주 중심 회복세가 강했던 만큼 마이크론 실적과 매크로 지표 확인에 따른 금리 방향성이 관련주 상승에 지속성을 더할 지 여부에 주목. AI 기업 CEO들과 회동에서는 최근 이슈가 되었던 AI 속도 조절론 및 규제 논의를 이어갈 것으로 예상 2) 업종별로 GICS 분류 기준 IT(XLK +3.5%), 커뮤니케이션 서비스(XLC +1.9%), 헬스케어(XLV +1.4%) 등 강세 마감한 반면, 유틸리티(XLU -3.9%), 에너지(XLE -3.5%), 리츠(XLRE -2.3%) 등은 약세 마감. 이 외 반도체(SOXX +7.4%, FTXL +7.3%, XSD +6.8%), AI밸류체인(THNQ +6.6%, LRNZ +5.9%, IGPT +5.8%), 바이오테크(GNOM +5.7%, IDNA +4.9%, BBH +4.8%), 드론(JEDI +4.2%), 건설/인프라(BULD +4.0%, EEMO +4.0%), 데이터 처리/활용(DAT +3.9%, TRFK +3.7%, XDAT +3.6%), 로봇/자동화(PBOT +3.5%, ROBO +3.3%, IBOT +3.0%) 등 테마 강세 3) 신규 상장 ETF - Yorkville America, 22일(현지시간) 자사 MANGOS Plus ETF(FRUT)의 일간 수익률 -200%를 추구하는 'Yorkville America 2X Inverse MANGOS Plus Daily Target ETF(MNGB)' 신규 상장. FRUT를 기초자산으로 두고 스왑·옵션 등 파생상품을 통해 -2배 노출 - Tidal Investments, 22일 북미의 에너지 자립·에너지 안보 밸류체인에 투자하는 ‘Ninepoint North American Energy Independence ETF (ENRG)’ 상장. 업스트림 생산업체 중심으로 미드스트림, 원전·우라늄, 핵심광물 등을 포함한 25~50개 종목에 집중 투자  - REX Advisers, 23일 AI 반도체 자체보다 AI 칩 제조 공정의 핵심 장비·공정 기업들에 투자하는 ‘REX AI Chipmaking ETF(CHIP)' 출시. 웨이퍼 제조 장비에 50%, 첨단 패키징과 계측 장비에 각각 25% 투자하며, 약 55개 종목 편입 - BlackRock, 23일 AI를 만드는 기업이 아닌 AI를 도입해 수혜를 얻는 기업에 초점을 둔 ‘iShares Future AI Beneficiaries ETF (AIBF)’ 출시. AI 도입을 통한 비용 절감 효과가 큰 미국 기업을 선별하며 AI에 따른 매출 확대 효과도 평가. 기존 반도체·AI 인프라 ETF와 다른 AI Adoption Beneficiary로 차별화 공략 ▶  보고서:  https://bbn.kiwoom.com/rfTP791 감사합니다. * 컴플라이언스 검 필 더 많은 해외주식 리서치 자료를 보고싶으신 분은 키움증권 앱 영웅문S#에 접속하셔서 해외주식/리서치 메뉴에서 확인하세요! (참고: 영웅문S#이 설치된 단말기에서만 확인이 가능 합니다.  https://invest.kiwoom.com/inv/no/3176 )",
+          "external_links": [
+            "https://bbn.kiwoom.com/rfTP791",
+            "https://invest.kiwoom.com/inv/no/3176"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 60837,
+        "published": "2026-09-22T23:46:26+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 60856,
+      "last_processed_timestamp": "2026-09-28T01:55:13+00:00",
+      "latest_in_window_id": 60856,
+      "latest_in_window_timestamp": "2026-09-28T01:55:13+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 60856,
+        "published": "2026-09-28T01:55:13+00:00"
+      },
+      "latest_confirmed_id": 60856,
+      "latest_confirmed_timestamp": "2026-09-28T01:55:13+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "chinadagudong",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/chinadagudong",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 4270,
+          "published": "2026-09-28T01:38:02+00:00",
+          "text": "중국 상무부, 8차 미중 경제무역 협상 성과 발표 1.  미중 무역이사회 신설 기존 경제무역 협상 메커니즘 산하에 무역이사회 설치 양국 교역 확대와 분쟁 관리의 상설 협의체로 활용 2.  300억달러 규모 상호 관세 인하 양측이 각각 약 300억달러 규모 수입품의 관세 인하에 합의 대상 품목의 약 90%를 최혜국(MFN) 세율 수준까지 인하 3.미국산 석탄 수입 확대 미국산 석탄을 300억달러 관세 인하 프레임에 포함 2027~2028년 중국의 미국산 석탄 수입 확대 여건 마련 4.  미중 투자이사회 설립 양국 투자 기회·투자 장벽을 정기적으로 논의 정책 투명성과 예측 가능성 제고 5.  농업 작업반 신설 중국 상무부와 미국 USTR 공동 주도 농산물 시장접근·비관세 장벽·규제 문제 논의 2026년 말 이전 첫 회의 개최 예정 6.  금융서비스 개방 원칙적 합의 중국은 미국계 금융기관의 중국 내 영업·지점 설립 신청을 법규에 따라 심사 미국에도 중국 금융기관에 대한 공정하고 안정적인 정책 환경 요구 7.  미중 AI 대화 공식화 허리펑 부총리–베선트 재무장관 주도로 별도 AI 대화 채널 구축 AI 리스크·편익 논의 및 AI 사건 커뮤니케이션 채널 설치 11월 말 이전 차기 회의 예정 8.  기존 관세·비관세 조치 유예 연장 2025년 쿠알라룸푸르 합의의 유예기간을 2027년 1월 10일까지 연장 핵심 갈등은 해결보다 추가 협상을 위한 시간 확보 성격 9. 중·미 직항편 증편 협의 양측, 중·미 직항 여객편 증편에 대해 의견 교환 구체적인 증편 규모·시점은 미정이며, 항공편 증편 및 관련 사안에 대해 지속 협의하기로 합의 10. 기존 경제·무역 합의 이행 재확인 8차례 경제·무역 협상에서 도출된 기존 합의의 지속 이행 재확인 중·미 경제·무역 관계의 안정성 유지 강조 * 상무부 설명 기준, 이번 협상은 관세·교역·투자 등 비민감 분야의 구체적 합의를 확대하는 한편 AI·수출규제 등 핵심 갈등은 별도 대화 채널과 유예를 통해 관리하는 방향",
+          "external_links": []
+        },
+        {
+          "post_id": 4272,
+          "published": "2026-09-28T04:33:52+00:00",
+          "text": "중국이 왜 빅파마의R&D 공급처가 되는가 (글로벌 바이오텍 서미화 / 중국 전략 박수진 ) 당사 글로벌 바이오텍 담당 서미화 위원과 함께 중국 바이오 보고서를 발간했습니다.  최근 중국 바이오 주가가 견조한 가운데, 중국 혁신신약이 글로벌 빅파마의 R&D 공급처로 부상하는 배경과 License-out, 임상 경쟁력, 정책 변화를 담았습니다.  글로벌 R&D 자산 공급자로서 중국 바이오를 주목할 시점이라고 판단합니다. 많은 관심 부탁드립니다.  https://securities.miraeasset.com/bbs/download/2147447.pdf?attachmentId=2147447",
+          "external_links": [
+            "https://securities.miraeasset.com/bbs/download/2147447.pdf?attachmentId=2147447"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 4252,
+        "published": "2026-09-21T01:50:11+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          4271,
+          4271
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4272,
+      "last_processed_timestamp": "2026-09-28T04:33:52+00:00",
+      "latest_in_window_id": 4272,
+      "latest_in_window_timestamp": "2026-09-28T04:33:52+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4272,
+        "published": "2026-09-28T04:33:52+00:00"
+      },
+      "latest_confirmed_id": 4272,
+      "latest_confirmed_timestamp": "2026-09-28T04:33:52+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "merITz_tech",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/merITz_tech",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [],
+      "boundary": {
+        "post_id": 18763,
+        "published": "2026-09-22T22:59:32+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [
+        {
+          "post_id": 18782,
+          "published": "2026-09-28T05:03:15+00:00"
+        }
+      ],
+      "last_processed_id": 18781,
+      "last_processed_timestamp": "2026-09-27T23:45:15+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 18782,
+        "published": "2026-09-28T05:03:15+00:00"
+      },
+      "latest_confirmed_id": 18782,
+      "latest_confirmed_timestamp": "2026-09-28T05:03:15+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": true
+    },
+    {
+      "handle": "china_kis",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/china_kis",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 3960,
+          "published": "2026-09-28T04:26:21+00:00",
+          "text": "미국과 중국은 약 300억 달러 규모의 상품에 대해 관세를 인하할 계획을 담은 목록을 각각 발표했습니다.  해당 목록에는  중국산 제품 77개와 미국산 제품 1,619개 가 포함됐다. 이 가운데 약 90%의 제품은 관세가 최혜국 세율 수준으로 인하될 예정입니다.  • 대상 품목으로는 -  중국산:  불꽃놀이, 식기류, 주방용품, 섬유제품, 전자제품 등 -  미국산:  석탄 제품, 가축, 수산물, 유제품, 화장품 등 기사 원문:  https://www.bloomberg.com/news/articles/2026-09-28/here-s-the-list-of-goods-the-us-china-agreed-on-for-tariff-cuts",
+          "external_links": [
+            "https://www.bloomberg.com/news/articles/2026-09-28/here-s-the-list-of-goods-the-us-china-agreed-on-for-tariff-cuts"
+          ]
+        },
+        {
+          "post_id": 3961,
+          "published": "2026-09-28T04:55:59+00:00",
+          "text": "(위) 중국 CPO 지수 -7.97%  금일 이노라이트를 포함한 중국 CPO 들 주가 급락 중  미국 의회의원들이 이노라이트 등 중국기업을 콕 집어 수입 제한해야 한다는 언론 보도로, 매도압력 확대 CPO 공급망에서 중국 기업 배제 노이즈 계속 진행 중. 미중 정상회담에서도 관련 언급 부재한 것도 금일 주가에 부담요인",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 3942,
+        "published": "2026-09-15T04:18:21+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 3961,
+      "last_processed_timestamp": "2026-09-28T04:55:59+00:00",
+      "latest_in_window_id": 3961,
+      "latest_in_window_timestamp": "2026-09-28T04:55:59+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 3961,
+        "published": "2026-09-28T04:55:59+00:00"
+      },
+      "latest_confirmed_id": 3961,
+      "latest_confirmed_timestamp": "2026-09-28T04:55:59+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "GlobalTechMoon",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/GlobalTechMoon",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [],
+      "boundary": {
+        "post_id": 1517,
+        "published": "2026-09-07T22:45:33+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 1536,
+      "last_processed_timestamp": "2026-09-27T22:32:42+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 1536,
+        "published": "2026-09-27T22:32:42+00:00"
+      },
+      "latest_confirmed_id": 1536,
+      "latest_confirmed_timestamp": "2026-09-27T22:32:42+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": true
+    },
+    {
+      "handle": "auto_revolution",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/auto_revolution",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 4674,
+          "published": "2026-09-28T03:58:58+00:00",
+          "text": "<SNT모티브, 보유 자사주 전량 소각 업데이트> - 소각 주식수: 270.6만주 - 기존 발행주식수의 10.2% - 소각 예정금액: 690억원 - 소각 예정일: 2026년 10월 12일 - 소각 후 발행주식수: 2,654만주 → 2,383만주 - 기존 보유 자사주 전량 소각 ※ 위 내용은 공개된 공시자료 및 언론보도를 단순 요약한 것으로 별도의 컴플라이언스 절차 없이 제공됩니다.",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 4654,
+        "published": "2026-09-16T00:01:39+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          4663,
+          4663
+        ],
+        [
+          4666,
+          4666
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4674,
+      "last_processed_timestamp": "2026-09-28T03:58:58+00:00",
+      "latest_in_window_id": 4674,
+      "latest_in_window_timestamp": "2026-09-28T03:58:58+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4674,
+        "published": "2026-09-28T03:58:58+00:00"
+      },
+      "latest_confirmed_id": 4674,
+      "latest_confirmed_timestamp": "2026-09-28T03:58:58+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "KISemicon",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/KISemicon",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [],
+      "boundary": {
+        "post_id": 4680,
+        "published": "2026-09-08T13:16:41+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          4687,
+          4687
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4700,
+      "last_processed_timestamp": "2026-09-27T21:51:20+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4700,
+        "published": "2026-09-27T21:51:20+00:00"
+      },
+      "latest_confirmed_id": 4700,
+      "latest_confirmed_timestamp": "2026-09-27T21:51:20+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": true
+    },
+    {
+      "handle": "joonsungkim",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/joonsungkim",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [],
+      "boundary": {
+        "post_id": 5940,
+        "published": "2026-09-01T07:14:16+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          5941,
+          5941
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 5959,
+      "last_processed_timestamp": "2026-09-27T22:36:59+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 5959,
+        "published": "2026-09-27T22:36:59+00:00"
+      },
+      "latest_confirmed_id": 5959,
+      "latest_confirmed_timestamp": "2026-09-27T22:36:59+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": true
+    },
+    {
+      "handle": "auto_call",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/auto_call",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 5638,
+          "published": "2026-09-28T00:51:13+00:00",
+          "text": "[현대차증권 리서치센터] [What if: 블루 오디세이, 한국 증시는 돌아올 수 있을까] 미국 중간선거의 한국 증시 및 업종별 영향 분석 Executive Summary 2026년 11월 3일 열리는 미국 중간선거가 이제 대략 한 달 앞으로 다가왔다. 미국-이란 전쟁에 따른 유가 상승, 생활비 부담 증가와 캐나다와의 통상 갈등 등이 맞물리면서 트럼프 대통령의 지지율은 집권 이후 역대 최저 수준으로 하락했다. 민주당이 중간선거에서 하원은 물론 상원까지 다수당이 되는 블루웨이브(Blue Wave) 가능성을 검토 및 반영할 필요성이 커지고 있다. 매크로 관점에서 블루웨이브가 가져올 중요한 테마 변화는 크게 세 가지다. 1) 정책 추진 시 상호 제약이 강해져 트럼프 행정부가 감세·재정지출을 일방적으로 확대할 수 있는 위험이 낮아진다. 2) 공화당 정책의 핵심 노선은 유지되나 생활비 부담(affordability)을 낮추기 위한 정책의 정치적 가치가 높아진다. 3) 불확실성의 영역이 이동한다(대형 정책 입법 불확실성은 줄고, 예산·부채한도 협상·행정권 관련 이벤트 위험은 확대). 매크로 전망의 핵심은 블루웨이브가 미국의 추가 재정확대·물가·금리 상승 위험을 낮추면서 정책 및 시장금리 및 달러의 상방 꼬리위험을 줄이는 것이다. 이러한 관점에서 주요 매크로 영향에 대한 분석과 전망은 다음과 같다. - 성장 충격은 제한적: 추가 재정확대가 줄어드는 정도이며(상단의 제한), 경기의 가파른 둔화 가능성은 낮음. - 물가·금리 완화 요인: 재정확대 충격 완화, 생활비 경감 정책 확대 시 인플레와 추가 금리인상 압력 낮아질 수 있음. - 채권·달러: 2~5년물 금리 하락 압력 확대, 달러 강세 점차 완화될 가능성. 단, 예산/부채한도 이벤트 변동성은 확대 - 투자는 AI 중심 지속: AI·데이터센터 투자는 이어지고, 금융여건 개선 시 비AI 투자는 점진적 회복 - 한국에는 대체로 우호적: 미국 수요 유지되는 가운데 금리·달러·유가 상승 압력이 줄면 국내 금융여건에 긍정적   *자세한 내용은 하단 링크 자료 참고 부탁드립니다  🙂 *   https://vo.la/DOtlTb1 *현대차증권 투자전략팀 통합 채널:  t.me/hmsecstrat **동 자료는 compliance규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://vo.la/DOtlTb1"
+          ]
+        },
+        {
+          "post_id": 5639,
+          "published": "2026-09-28T00:55:34+00:00",
+          "text": "[현대차증권 리서치센터] [What if: 블루 오디세이, 한국 증시는 돌아올 수 있을까] 미국 중간선거의 한국 증시 및 업종별 영향 분석  Executive Summary 2026년 11월 3일 열리는 미국 중간선거가 이제 대략 한 달 앞으로 다가왔다. 미국-이란 전쟁에 따른 유가 상승, 생활비 부담 증가와 캐나다와의 통상 갈등 등이 맞물리면서 트럼프 대통령의 지지율은 집권 이후 역대 최저 수준으로 하락했다. 민주당이 중간선거에서 하원은 물론 상원까지…\n안녕하세요, 추석 연휴 잘 보내셨나요? 현대차증권 리서치센터는  1달여 앞둔 미국 중간선거에서 민주당 양원 탈환 시  국내 주식시장 및 섹터별 영향 점검 자료를 발간했습니다.  블루 웨이브의 국내 영향에 대한 매크로/전략/산업 애널리스트들이 심도 있는 분석 자료 입니다.  업무에 큰 도움이 되시길 바랍니다.",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 5619,
+        "published": "2026-09-15T04:03:12+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          5632,
+          5632
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 5639,
+      "last_processed_timestamp": "2026-09-28T00:55:34+00:00",
+      "latest_in_window_id": 5639,
+      "latest_in_window_timestamp": "2026-09-28T00:55:34+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 5639,
+        "published": "2026-09-28T00:55:34+00:00"
+      },
+      "latest_confirmed_id": 5639,
+      "latest_confirmed_timestamp": "2026-09-28T00:55:34+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "HANAchina",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/HANAchina",
+          "attempts": [
+            "1:OK"
+          ]
+        },
+        {
+          "url": "https://telegram.me/s/HANAchina?before=69521",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 69517,
+          "published": "2026-09-28T00:26:24+00:00",
+          "text": "•닛케이225 지수 상승폭 1%로 확대. •미국 국채 수익률 상승, 5년물 5bp 상승 >日经225指数涨幅扩大至1%。 美国国债收益率走高，5年期国债收益率上行5个基点。 （来自华尔街见闻）",
+          "external_links": []
+        },
+        {
+          "post_id": 69518,
+          "published": "2026-09-28T00:37:59+00:00",
+          "text": ">>중국 Montage Technology, DDR5 5세대 RCD 칩 양산 성공 •Montage Technology가 DDR5 5세대 레지스터 클록 드라이버(RCD05) 칩의 양산에 성공했다고 발표함. 해당 제품은 고성능 DDR5 RDIMM 메모리 모듈용으로, 데이터센터와 AI 서버 등의 고대역폭·고신뢰성 메모리 시스템에 대한 수요 증가에 대응하기 위한 제품 >澜起科技今日宣布，其DDR5第五子代寄存时钟驱动器芯片（RCD05）已成功实现量产。该产品面向高性能DDR5 RDIMM内存模组，旨在满足数据中心、AI服务器等应用对高带宽、高可靠性内存系统日益增长的需求。",
+          "external_links": []
+        },
+        {
+          "post_id": 69519,
+          "published": "2026-09-28T00:58:47+00:00",
+          "text": ">>트럼프, “디젤 수출 금지 매우 진지하게 검토”… 골드만삭스, 수출 금지의 ‘5대 영향’ 분석 •미국 디젤 가격이 갤런당 6.5달러까지 치솟아 사상 최고치를 기록한 가운데, 트럼프 대통령은 디젤 수출 금지를 “매우 진지하게” 검토하고 있다고 공개적으로 밝힘. 백악관 경제팀도 관련 검토에 착수 •골드만삭스는 이에 대한 시뮬레이션을 진행했으며, 수출 금지로 단기적으로 미국 내 디젤 가격을 주당 0.25달러 낮출 수 있지만, 9~10주 후에는 저장탱크가 가득 차면서 휘발유 가격이 주당 0.30달러 반등할 것으로 분석함. 즉, 디젤 가격을 낮추려는 조치가 오히려 휘발유 가격 상승을 촉발할 수 있음  >特朗普称“非常认真考虑柴油出口禁令”，高盛分析禁令的“五大影响”  https://wallstreetcn.com/articles/3782615#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782615#from=ios"
+          ]
+        },
+        {
+          "post_id": 69520,
+          "published": "2026-09-28T01:08:06+00:00",
+          "text": ">>양극단을 오가는 ‘AI 내러티브’에 투자자들 “진이 빠진다” (중국언론)  •짧은 2주 동안 나스닥100이 극심한 롤러코스터를 보였음. 먼저 ‘AI 위협론’으로 시가총액 6,000억 달러가 증발한 뒤, Meta의 AI 어시스턴트가 큰 인기를 끌면서 3조 달러를 회복 •분석에 따르면 시장 심리가 공포와 탐욕 사이에서 극단적으로 전환되며 펀더멘털에서 벗어나고 있음. 극심한 변동으로 Nvidia의 밸류에이션은 10년 만의 최저 수준까지 하락했고, 강세론과 약세론의 의견 차이도 확대되고 있음. 내러티브에 휘둘리는 높은 변동성이 투자자들에게 장기적인 일상으로 자리 잡았다는 분석 •금주 Micron이 실적을 발표할 예정이며, 실적 결과와 관계없이 시장 심리의 극심한 변동은 쉽게 진정되기 어려울 것으로  판단 >\"从ICU到KTV\"！两级摇摆的\"AI叙事\"让投资者\"心累\"  https://wallstreetcn.com/articles/3782611#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782611#from=ios"
+          ]
+        },
+        {
+          "post_id": 69521,
+          "published": "2026-09-28T01:11:52+00:00",
+          "text": "하나증권 중국/신흥국전략 김경환(T.02-3771-7616)  *텔레그램 채널 : https://t.me/HANAchina   ◈[김경환의 China Weekly] 美中, 만남 자체가 성과인 시대는 무엇을 의미하나?  ▶ 자료: https://bit.ly/4hyqSUH   > 전략 관점에서 시진핑 방미 총평 : 금번 시진핑 방미 이벤트는 5월 트럼프의 방중 당시 양측이 제시한 ‘건설적-전략적 안정 관계’라는 복잡한 수사의 연장선 상에서, ‘전술적인 휴전’의…\n>>제8차 미중 경제무역 협상 주요 합의 내용  (중국 상무부)  1. 미중 무역이사회 신설 : 미중 경제무역 협상 체계 내에 무역이사회를 신설하기로 합의. 양국 간 무역 최적화를 주요 목표로 하며, 우선 ‘300억 달러 대 300억 달러’ 상호 관세 인하 문제를 논의. 농업 실무그룹도 산하에 설치함. 2. ‘300억 달러 대 300억 달러’ 상호 관세 인하 : 양국이 상대국에서 수입하는 약 300억 달러 규모 제품의 관세를 상호 인하 합의. 양측 약 90% 제품의 관세를 최혜국(MFN) 세율 수준까지 낮추며, 국내 절차 완료 후 동시에 시행할 예정 3. 미국산 석탄 수입 확대 : 중국의 미국산 석탄 수입 관세를 ‘300억 달러 대 300억 달러’ 관세 인하 틀에 포함. 이를 통해 중국은 2027~2028년 매년 미국산 석탄을 수입할 수 있게 됨 4. 미중 투자이사회 신설 : 양국 투자 관련 상시 소통 플랫폼인 투자이사회를 신설. 잠재적 투자 기회와 투자 장애요인을 논의하고, 정책 투명성과 예측 가능성을 높이며 기업들의 합리적 요구에 대응 5. 농업 실무그룹 설치 : 중국 상무부와 미국 무역대표부가 공동으로 농업 실무그룹을 이끌기로 함. 농산물의 상호 시장 접근과 규제 문제를 논의하며, 2026년말까지 첫 회의를 개최할 예정 6. 금융 서비스 : 중국은 미국을 포함한 각국 금융기관의 중국내 영업 및 지점 설립 신청을 법에 따라 승인. 중국은 미국 역시 중국 금융기관에 공정하고 투명하며 안정적인 정책 환경을 제공하기를 희망 7. 미중 AI 대화 신설 : 허리펑 부총리와 베선트 재무장관을 양국 AI 대화의 대표로 지정하고 첫 회의를 진행함. AI 관련 위험과 혜택을 논의했으며, 11월 말 이전에 다음 회의를 개최. AI 사건 관련 소통 채널도 구축하기로 합의 8. 쿠알라룸푸르 공동 합의 연장 : 2025년 10월 쿠알라룸푸르 합의에 따른 일부 관세·비관세 조치의 유예 기간을 2027년 1월 10일까지 연장하는 방안을 계속 협의하기로 함. 연장 기간 동안 양국이 기존 합의 이행 상황을 점검하고 추가 해결책을 논의 9. 미중 직항 항공편 확대 : 양국 간 인적 교류와 경제무역 협력을 위해 직항 여객 항공편 확대 문제를 논의했으며, 관련 사안에 대해 지속적으로 소통  >商务部美大司负责人解读第八轮中美经贸磋商成果  https://wallstreetcn.com/articles/3782623#from=ios **스몰딜 재확인",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782623#from=ios"
+          ]
+        },
+        {
+          "post_id": 69522,
+          "published": "2026-09-28T01:15:46+00:00",
+          "text": ">>(영상) 젠슨 황: 먼저 아무도 갖고 있지 않은 기술을 만들고, 그 기술을 필요로 하는 시장을 만든다 •젠슨 황은 Nvidia가 창업 당시 사업계획서 없이 시작했으며, 입소문을 통해 투자를 유치했다고 밝힘. 가속 컴퓨팅을 하려면 킬러 애플리케이션을 찾아야 했고, 이에 3D 그래픽과 비디오게임을 선택했음. 하지만 당시 3D 그래픽은 백만 달러 수준의 고가 시장이었고, 게임 시장은 사실상 존재하지 않았음 •Nvidia는 기술과 시장을 동시에 만들어야 했음. 비싼 그래픽 기술을 저렴하게 만들고, 동시에 PC 게임 시장을 육성했음. 이러한 ‘먼저 기술을 만들고, 이후 시장을 만드는’ 방식이 Nvidia를 정의하는 성장 경로가 됐음 > https://wallstreetcn.com/charts/41959935#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/charts/41959935#from=ios"
+          ]
+        },
+        {
+          "post_id": 69523,
+          "published": "2026-09-28T01:19:28+00:00",
+          "text": "•탄산리튬 선물 13만위안/톤 붕괴, 장중 12만톤 선도 위협 •12.2만위안/톤 (-3.5%)  •연중 최저치 경신 추세 지속",
+          "external_links": []
+        },
+        {
+          "post_id": 69524,
+          "published": "2026-09-28T01:21:44+00:00",
+          "text": "•중국 운임(SCFI 유럽선) 선물 +5% 급등  •폴리실리콘, 화학 품목 강세  •비철금속, 리튬, 펄프 급락 출발",
+          "external_links": []
+        },
+        {
+          "post_id": 69525,
+          "published": "2026-09-28T01:30:11+00:00",
+          "text": ">>중국 인터넷의 가장 성공적인 부분이 오히려 AI Agent의 가장 큰 골칫거리일 가능성 •미국 AI Agent 제품 Muse가 일주일 만에 200만 회 호출을 기록하고, 미국·캐나다 앱스토어 무료 앱 순위에서 ChatGPT를 제치고 1위에 올랐음. 하지만 이 폭발적인 인기를 뒤집어 보면 반직관적인 사실이 숨어 있음 • 미국 인터넷이 중국 모바일 생태계에 비해 ‘뒤처져’ 있기 때문에 오히려 AI에 더 친화적인 웹 환경을 제공 하고 있다는 것임.  중국 모바일 인터넷이 강력할수록 소비자용 AI Agent는 실제 적용이 더 어려워지지만 , 다만 슈퍼앱 생태계가 오히려 전혀 다른 방식의 ‘추월 경로’를 만들어낼 가능성도 있음 **즉, 미국은 열린 웹 환경 덕분에 독립형 AI Agent가 먼저 뜨고 있고, 중국은 강력한 슈퍼앱 때문에 초기에는 불리하나, 향후 슈퍼앱 자체가 Agent의 실행 플랫폼이 되는 방식으로 다른 경로 추월이 가능  >中国互联网最成功的地方，可能恰恰是AI Agent最大的麻烦  https://wallstreetcn.com/articles/3782617#from=ios **한국도 참고 가능한 부분",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782617#from=ios"
+          ]
+        },
+        {
+          "post_id": 69526,
+          "published": "2026-09-28T01:31:53+00:00",
+          "text": ">>양극단을 오가는 ‘AI 내러티브’에 투자자들 “진이 빠진다” (중국언론)   •짧은 2주 동안 나스닥100이 극심한 롤러코스터를 보였음. 먼저 ‘AI 위협론’으로 시가총액 6,000억 달러가 증발한 뒤, Meta의 AI 어시스턴트가 큰 인기를 끌면서 3조 달러를 회복  •분석에 따르면 시장 심리가 공포와 탐욕 사이에서 극단적으로 전환되며 펀더멘털에서 벗어나고 있음. 극심한 변동으로 Nvidia의 밸류에이션은 10년 만의 최저 수준까지 하락했고, 강세론과…\n•한국 KOSPI vs 중국 신용잔고  •7월 이후 신중해진 중국 투자자",
+          "external_links": []
+        },
+        {
+          "post_id": 69527,
+          "published": "2026-09-28T01:33:34+00:00",
+          "text": "•9월에도 부양책을 놓고 있는 중국 정부  •국경절 연휴 전에도 신중한 유동성 공급",
+          "external_links": []
+        },
+        {
+          "post_id": 69528,
+          "published": "2026-09-28T01:36:28+00:00",
+          "text": ">중국 1-8월 제조업(공업기업) 이익 둔화 •8월 순이익 4.2% (7월 YoY+11.2%) •1-8월 순이익 YoY+15.7% (1-7월 순이익 YoY+17.6%) •1-8월 매출 YoY+6.6% (1-7월 매출 YoY+6.5%) **대형 제조기업 지표 시장 예상 하회  **다만, 높은 베이스와 매출총이익률 상승 감안하면 선방. 중국 전자 산업 이익의 전체 기여 계속 확대 >中国8月规模以上工业企业利润同比 4.2%，前值 11.2%  https://wallstreetcn.com/articles/3782624#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782624#from=ios"
+          ]
+        },
+        {
+          "post_id": 69529,
+          "published": "2026-09-28T02:06:18+00:00",
+          "text": "•일본 5년 국채 금리 2.430% 돌파  •사상 최고치 경신   >五年期日本国债收益率上升3个基点至2.430%，创历史新高。",
+          "external_links": []
+        },
+        {
+          "post_id": 69530,
+          "published": "2026-09-28T02:08:39+00:00",
+          "text": "•중국 유니트리 -5% 급락, 상장후 최저",
+          "external_links": []
+        },
+        {
+          "post_id": 69531,
+          "published": "2026-09-28T02:16:20+00:00",
+          "text": "**주가는 최근 30거래일중 20일 넘게 하락하며 1년래 최저치 경신중  https://v.daum.net/v/20260928103941525",
+          "external_links": [
+            "https://v.daum.net/v/20260928103941525"
+          ]
+        },
+        {
+          "post_id": 69532,
+          "published": "2026-09-28T02:29:25+00:00",
+          "text": ">>RoboSense, NVIDIA HSB 생태계 합류…로봇 ‘감지-컴퓨팅’ 핵심 연결고리 구축 •최근 RoboSense가 자사의 디지털 라이다 E2와 EM4가 NVIDIA Holoscan Sensor Bridge(HSB) 적용을 완료했다고 발표함. 이에 따라 RoboSense는 NVIDIA HSB 생태계의 글로벌 최초 라이다 파트너가 됐음. 앞서 NVIDIA Jetson, DRIVE 및 Omniverse 생태계에 합류한 데 이어, RoboSense는 고정밀 3D 감지를 NVIDIA의 엣지 AI 컴퓨팅 체계에 추가로 연결하며 실시간 감지, AI 컴퓨팅 및 시뮬레이션 개발 등 기술 분야에서 양사의 생태계 협력을 지속적으로 확대 •로봇 모델의 능력이 지속적으로 향상되면서, 로봇의 활용은 단일 동작 시연에서 여러 단계의 연속 작업으로 확대되고 있음. 물건의 이동이나 사람의 통행 등 주변 환경이 동적으로 변화하는 상황에서 로봇은 지속적으로 환경 정보를 확보하고, 이를 적시에 이해해 판단하고 동작을 조정해야 함. 동시에 센서의 해상도가 높아지고 감지 데이터가 더욱 다양해지면서, 데이터 접속 및 처리 효율성도 개발자가 해결해야 할 실제 과제가 되고 있음 (중국언론)",
+          "external_links": []
+        },
+        {
+          "post_id": 69534,
+          "published": "2026-09-28T02:31:06+00:00",
+          "text": "•한국 KOSPI vs 중국 신용잔고   •7월 이후 신중해진 중국 투자자\n•중국 반도체 과창50 -3% 급락  •7월 이후 장중 최저치  •대외 고금리, 국경절 이전 자금 유출, 미중 정상회담 예상 하회 등 악재   >科创50日内跌幅达3％，成分股中，四川华丰科技跌7.80％，源杰科技跌5.84％，科大国盾量子跌5.32％，生益电子跌5.16％。",
+          "external_links": []
+        },
+        {
+          "post_id": 69535,
+          "published": "2026-09-28T03:38:52+00:00",
+          "text": "**중국과 대만 화합의 장  https://v.daum.net/v/20260928123211262",
+          "external_links": [
+            "https://v.daum.net/v/20260928123211262"
+          ]
+        },
+        {
+          "post_id": 69536,
+          "published": "2026-09-28T04:31:01+00:00",
+          "text": ">>“AI 공매도 세력”의 시각: 클라우드 대형사의 ROIC 하락, 대형 모델의 해자 부재, OpenAI는 ‘AI 시대의 WeWork’, Muse 뒤에는 ‘인간 배터리’ (중국언론)  •두 명의 ‘AI 공매도 세력’은 하이퍼스케일 클라우드 업체들의 증분 ROIC가 2024년 정점을 찍은 뒤 빠르게 하락하고 있으며, 이러한 추세가 이어질 경우 2027년 중반에는 자본비용을 하회할 것으로 전망 •대형 AI 모델에는 진입장벽이 존재하지 않아 토큰 가격 경쟁이 불가피하다고 주장함. 또한 OpenAI를 ‘AI 시대의 WeWork’에 비유하면서, 향후 3~4년간 3,000억 달러를 소진할 것으로 예상되지만 여전히 S-1 공개를 꺼리고 있다고 평가 •두 사람은 또 Muse와 같은 AI Agent 제품의 이면에는 여전히 사람이 개입하는 작업이 존재한다 지적 >>중국어 원문 - “AI空头”思考：云大厂“ROIC下滑”、大模型“难有护城河”、OpenAI是“AI时代WeWork”、Muse背后“人肉电池”  https://wallstreetcn.com/articles/3782626#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782626#from=ios"
+          ]
+        },
+        {
+          "post_id": 69537,
+          "published": "2026-09-28T04:57:46+00:00",
+          "text": "•중국 반도체 과창50 -3% 급락   •7월 이후 장중 최저치   •대외 고금리, 국경절 이전 자금 유출, 미중 정상회담 예상 하회 등 악재    >科创50日内跌幅达3％，成分股中，四川华丰科技跌7.80％，源杰科技跌5.84％，科大国盾量子跌5.32％，生益电子跌5.16％。\n•중국증시 ChiNext  -4.3% 낙폭 확대  •미국발 광트랜시버 규제 우려와 미중 정상회담 종료로 중국 CPO 관련주 급락 (**앞서 미국 FCC가 중국 광모듈을 대상으로 관련 조치를 내놓을 가능성이 있다는 보도가 있었으나, 최종적으로 시행된 규정은 강도가 높지 않았음. 최근 미국 상원의 초당적 의원 그룹이 국가안보 관련 민감 시스템에 대해 연방정부가 지정 중국 기업이 생산한 광모듈을 조달하는 것을 금지하는 법안을 제안했다는 보도가 나옴)  •중국 반도체 국산화 테마도 -4.3%. 엔비디아 칩 승인 소식이 심리에 악재로 작용\n•중국증시 ChiNext  -4.3% 낙폭 확대  •미국발 광트랜시버 규제 우려와 미중 정상회담 종료로 중국 CPO 관련주 급락 (**앞서 미국 FCC가 중국 광모듈을 대상으로 관련 조치를 내놓을 가능성이 있다는 보도가 있었으나, 최종적으로 시행된 규정은 강도가 높지 않았음. 최근 미국 상원의 초당적 의원 그룹이 국가안보 관련 민감 시스템에 대해 연방정부가 지정 중국 기업이 생산한 광모듈을 조달하는 것을 금지하는 법안을 제안했다는 보도가 나옴)  •중국 반도체 국산화 테마도 -4.3%. 엔비디아 칩 승인 소식이 심리에 악재로 작용",
+          "external_links": []
+        },
+        {
+          "post_id": 69539,
+          "published": "2026-09-28T04:59:52+00:00",
+          "text": "https://v.daum.net/v/20260928134245084",
+          "external_links": [
+            "https://v.daum.net/v/20260928134245084"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 69498,
+        "published": "2026-09-27T12:11:49+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          69500,
+          69500
+        ],
+        [
+          69515,
+          69516
+        ],
+        [
+          69533,
+          69533
+        ],
+        [
+          69538,
+          69538
+        ]
+      ],
+      "pending_after_cutoff": [
+        {
+          "post_id": 69540,
+          "published": "2026-09-28T05:04:56+00:00"
+        },
+        {
+          "post_id": 69541,
+          "published": "2026-09-28T05:05:25+00:00"
+        }
+      ],
+      "last_processed_id": 69539,
+      "last_processed_timestamp": "2026-09-28T04:59:52+00:00",
+      "latest_in_window_id": 69539,
+      "latest_in_window_timestamp": "2026-09-28T04:59:52+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 69541,
+        "published": "2026-09-28T05:05:25+00:00"
+      },
+      "latest_confirmed_id": 69541,
+      "latest_confirmed_timestamp": "2026-09-28T05:05:25+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    }
+  ]
+}

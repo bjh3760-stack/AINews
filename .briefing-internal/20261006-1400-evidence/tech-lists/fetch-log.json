@@ -1,0 +1,154 @@
+[
+  {
+    "url": "https://aws.amazon.com/blogs/aws/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 195,
+    "elapsed_s": 0.109
+  },
+  {
+    "url": "https://blog.google/technology/ai/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 404846,
+    "elapsed_s": 0.532
+  },
+  {
+    "url": "https://ai.meta.com/blog/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 203708,
+    "elapsed_s": 1.221
+  },
+  {
+    "url": "https://www.microsoft.com/en-us/ai/blog/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 264806,
+    "elapsed_s": 1.221
+  },
+  {
+    "url": "https://blogs.oracle.com/ai-and-datascience/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 195,
+    "elapsed_s": 0.121
+  },
+  {
+    "url": "https://www.alibabacloud.com/blog",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 195,
+    "elapsed_s": 0.146
+  },
+  {
+    "url": "https://www.amd.com/en/blogs.html",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 202319,
+    "elapsed_s": 0.235
+  },
+  {
+    "url": "https://blogs.nvidia.com/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 147522,
+    "elapsed_s": 0.301
+  },
+  {
+    "url": "https://www.huawei.com/en/news/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 105287,
+    "elapsed_s": 0.567
+  },
+  {
+    "url": "https://www.anthropic.com/news",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 426085,
+    "elapsed_s": 0.295
+  },
+  {
+    "url": "https://openai.com/news/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 364357,
+    "elapsed_s": 0.31
+  },
+  {
+    "url": "https://blog.google/products/gemini/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 396309,
+    "elapsed_s": 0.431
+  },
+  {
+    "url": "https://z.ai/blog",
+    "attempt": 1,
+    "result": "HTTP_ERROR",
+    "status": 404,
+    "retryable": false,
+    "elapsed_s": 1.093
+  },
+  {
+    "url": "https://semiconductor.samsung.com/news-events/tech-blog/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 392712,
+    "elapsed_s": 0.309
+  },
+  {
+    "url": "https://news.skhynix.com/en/category/tech-and-ai/",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 152419,
+    "elapsed_s": 0.383
+  },
+  {
+    "url": "https://www.micron.com/about/blog",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 273284,
+    "elapsed_s": 0.26
+  },
+  {
+    "url": "https://www.cxmt.com/en/news.html",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 35260,
+    "elapsed_s": 0.257
+  },
+  {
+    "url": "https://www.kioxia.com/en-jp/news.html",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 887502,
+    "elapsed_s": 0.506
+  },
+  {
+    "url": "https://www.sandisk.com/company/newsroom",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 9063,
+    "elapsed_s": 0.439
+  }
+]

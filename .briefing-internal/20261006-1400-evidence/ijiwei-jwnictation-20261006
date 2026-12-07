@@ -1,0 +1,2037 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <!-- <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"> -->
+    
+    <meta name="baidu-site-verification" content="code-lsJi0ewBwW" />
+    <link
+      rel="shortcut icon"
+      href="https://s.laoyaoba.com/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="icon" href="https://s.laoyaoba.com/favicon.ico" />
+    <title>最新快讯 - 爱集微</title>
+    
+
+          <link rel="stylesheet" href="/styles/kx.5de1f.css" media="screen and (orientation: portrait)">
+          <link rel="stylesheet" href="/styles/kx.5de1f.css" media="screen and (orientation: landscape)">
+        
+<style>
+  .article-kx {
+    padding-top: 1.94rem;
+  }
+  .kx-list {
+    margin-top: 0.19rem;
+  }
+</style>
+
+    <script src="https://cdn.ijiwei.com/jquery/3.6.0/jquery.min.js"></script>
+  </head>
+
+  <body style="-webkit-overflow-scrolling: touch">
+     
+
+          <link rel="stylesheet" href="/styles/headermax.25dd1.css" media="screen and (orientation: portrait)">
+          <link rel="stylesheet" href="/styles/headermax.25dd1.css" media="screen and (orientation: landscape)">
+        
+ 
+<div id="header-root" class="min-h-[97px]"></div>
+
+<script>window.__NAV_DATA__ = [{"category_id":418,"category_name":"资讯","template_id":10001,"status":1,"cover":"","title":"集微网资讯改版","intro":"","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884375215934.jpeg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884375235614.jpeg","pc_show":0,"app_show":0,"h5_show":0,"link":"/","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":10006,"category_name":"推荐","template_id":10006,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":10007,"category_name":"最新","template_id":10007,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwnews","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0,"childrens":[{"category_id":10007,"category_name":"全部","template_id":10007,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":197,"category_name":"老杳吧","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2018/11/02/15411243758405.jpg","title":"老杳吧_爱集微 _国内知名的集成电路及手机行业门户网站_爱集微","intro":"集微网老杳吧页 – 爱集微，是半导体和手机行业的知名评论家王艳辉，笔名“老杳”创办。","keywords":"老杳吧，半导体，手机，反垄断，知识产权保护","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":418,"is_top":1,"is_edit":1,"show_attribute":0,"childrens":[]},{"category_id":423,"category_name":"学研","template_id":19,"status":1,"cover":"","title":"学研","intro":"聚焦高校院所科研成果、校企联动、国际学术会议等，展现科研硬实力、新进展","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/05/1688525116835.jpg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884377238064.jpg","pc_show":1,"app_show":1,"h5_show":1,"link":"","advert_id":10019,"parent_id":418,"is_top":1,"is_edit":1,"show_attribute":0,"childrens":[]},{"category_id":421,"category_name":"IC","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/168845113363.jpg","title":"IC栏目","intro":"即时获悉IC产业最新动态，立体洞察IC产业发展态势","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/05/16885250865068.jpg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884376617702.jpg","pc_show":1,"app_show":1,"h5_show":1,"link":"","advert_id":0,"parent_id":418,"is_top":1,"is_edit":1,"show_attribute":0,"childrens":[{"category_id":421,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":2,"category_name":"IC","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2018/11/02/15411443242976.png","title":"IC频道_IC_电子元件__电子器件__爱集微","intro":"","keywords":"本土IC、IC、电子元件、电子器件、IC产业","seo_intro":"集微网IC页汇聚全球IC产业大事，紧跟行业动态趋势","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":421,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":191,"category_name":"触控","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476341288.jpg","title":"触控频道_显示面板_触控板__爱集微","intro":"","keywords":"触控、触控屏软件、触控屏校准、显示面板，矢量压力传感技术触摸屏，电阻技术触摸屏，电容技术触摸屏，红外线技术触摸屏，表面声波技术触摸屏，光学指纹传感器，OLED，显示装置","seo_intro":"集微网触控频道专注触控行业资讯，报道显示装置产业链上下游企业动态。","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":421,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":193,"category_name":"IoT","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476736660.jpg","title":"IOT物联网频道_物联网_5G_集微网原创_集微资讯_爱集微","intro":"","keywords":"IOT、物联网、物联网资讯、5G， IOT，物联网，大数据，区块链，云计算，自动检测，物联网设备，aiot，物联网资讯，人工智能，人脸识别，指纹识别，智能工业，智慧医疗，智慧城市，智能家居，移动互联，硬件技术，物联网技术,物联网工程,物联网应用技术","seo_intro":"集微网IOT频道是物联网频道致力于聚焦物联网产业发展,物联网技术的应用与推广,汇集全球物联网资讯。","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":421,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":190,"category_name":"AI","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476815395.jpg","title":"AI频道_人工智能AI芯片_AI芯片__爱集微","intro":"","keywords":"AI、人工智能、AI芯片，云计算,深度学习,ai,智能网,机器人,物联网,自动驾驶,opencv,人工,计算机视觉,vr,ar","seo_intro":"集微网AI频道AI人工智能频道为您提供最权威AI人工智能新闻, AI人工智能产品行情, AI人工智能产品评测, 了解更多相关AI人工智能信息点击爱集微。","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":421,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":194,"category_name":"智驾","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476907257.jpg","title":"智驾频道_汽车_特斯拉_集微网原创_集微资讯_爱集微","intro":"","keywords":"汽车、特斯拉、比亚迪、电池、燃料","seo_intro":"集微网智驾频道是关注智驾行业、智能驾驶企业、国内外智驾产业链资讯的专业频道。","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":421,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":422,"category_name":"本土IC","template_id":1,"status":1,"cover":"","title":"本土IC","intro":"聚焦本土产业风向、政策发布、企业动态、项目进展等资讯及观点分析","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/05/16885251024541.jpg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884376806640.jpeg","pc_show":1,"app_show":1,"h5_show":1,"link":"","advert_id":0,"parent_id":418,"is_top":1,"is_edit":1,"show_attribute":0,"childrens":[{"category_id":422,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":90,"category_name":"产业风向","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2018/11/02/15411580831564.png","title":"本土IC频道_IC_电子元件__电子器件__爱集微","intro":"","keywords":"本土IC、IC、电子元件、电子器件、IC产业","seo_intro":"集微网本土IC页汇聚全球IC产业大事，紧跟行业动态趋势","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":422,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":215,"category_name":"投融资","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":422,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":202,"category_name":"园区","template_id":2,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/07/08/15625539794835.jpg","title":"园区频道_园区资讯_产业园区__爱集微","intro":"","keywords":"园区、园区资讯、产业园区","seo_intro":"集微网园区页聚焦园区项目、企业、政策动态，追踪重大项目进展","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":422,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":424,"category_name":"科技","template_id":1,"status":1,"cover":"","title":"科技栏目","intro":"探索科技新知，研判科技走势","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/05/16885255101948.jpg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/07/04/16884377427365.jpg","pc_show":1,"app_show":1,"h5_show":1,"link":"","advert_id":0,"parent_id":418,"is_top":1,"is_edit":1,"show_attribute":0,"childrens":[{"category_id":424,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":568,"category_name":"AI&大模型","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2026/09/14/17893741374183.jpg","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":189,"category_name":"数码","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476167364.jpg","title":"数码频道_手机_资讯__爱集微","intro":"","keywords":"数码资讯、手机、OPPO、华为","seo_intro":"集微网数码页数码产品的专业报道，关注产品选型，剖析行业趋势","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":192,"category_name":"科技","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476635087.jpg","title":"爱集微 _科技_国内知名的集成电路及手机行业门户网站","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":94,"category_name":"知识产权","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476527583.jpg","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":3,"category_name":"芯品","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476999474.jpg","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":112,"category_name":"通信","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505476264162.jpg","title":"通信频道_行业_动态__爱集微","intro":"","keywords":"行业、动态","seo_intro":"集微网通信页紧跟5G大势，探索通信技术的发展路径与应用","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":424,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]}]},{"category_id":419,"category_name":"直播","template_id":10003,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwlive","advert_id":0,"parent_id":418,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":0,"category_name":"全部","template_id":0,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":6,"category_name":"集微开讲","template_id":12,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":2,"category_name":"集微公开课","template_id":12,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":10,"category_name":"双选会","template_id":12,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":1,"category_name":"集微龙门阵","template_id":12,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":11,"category_name":"发布会","template_id":12,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0}]},{"category_id":158,"category_name":"视听","template_id":10004,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505477166019.jpg","title":"视频频道_科技_智能_手机_EDA_上市_数码_光刻机_爱集微","intro":"","keywords":"视频,直播,连线,演讲,发言,芯片，光刻机，科技，集微芯知，EDA，台积电，公开课，龙门阵，A股,上市,融资,降价,股市,手机,智能,消费,特斯拉","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwvideos","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":158,"category_name":"全部","template_id":10004,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":260,"category_name":"集微访谈","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":261,"category_name":"集微品宣","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":426,"category_name":"集微连线","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":356,"category_name":"客户品宣","template_id":1,"status":1,"cover":"","title":"宣传推广 原来可以这么酷","intro":"精美宣传推广视频，更是一种视听享受。集微网专业视频团队，立足行业深刻认知，为您提供视频策划、植入、制作、投放等一站式服务。服务类型包括宣传片、广告片、动画、后期制作、新媒体视频等。","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":427,"category_name":"活动访谈","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":357,"category_name":"资讯视频","template_id":1,"status":1,"cover":"","title":"芯鲜资讯 视听感受","intro":"集微网专业视频团队打造，用视听语言为您第一时间呈现全球IC资讯。","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":158,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":750283,"category_name":"集微说","template_id":10,"status":1,"intro":"一针见血、犀利地点评IC圈内关注度高的事件。","cover":"http://s.laoyaoba.com/jwImg/newsCover/2020/05/28/15906364318474.jpeg","title":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0}]},{"category_id":420,"category_name":"会议","template_id":10005,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwmeetings","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":10001,"category_name":"全部会议","template_id":13,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"extend":{"industry":[{"name":"全部行业","value":0},{"name":"IT","value":1},{"name":"互联网","value":2},{"name":"科技","value":3},{"name":"IC","value":4},{"name":"半导体","value":5},{"name":"芯片","value":6}],"status":[{"name":"全部状态","value":0},{"name":"会议中","value":1},{"name":"报名中","value":2},{"name":"未开始","value":3},{"name":"已结束","value":4}],"time":[{"name":"全部时间","value":0},{"name":"一周","value":1},{"name":"最近一月","value":2},{"name":"最近三月","value":3},{"name":"最近六月","value":4}]},"show_attribute":0,"is_edit":0},{"category_id":196,"category_name":"会议资讯","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2019/02/19/15505477074818.jpg","title":"会展频道_大会_峰会_年会_上市酒会_论坛_爱集微","intro":"","keywords":"会展、半导体、大会、峰会、科技、宣传活动、投资者、全国、论坛、影响力、年度大会","seo_intro":"集微网会议展览页面汇集会议及半导体行业会议的信息","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":420,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":117,"category_name":"概念股","template_id":7,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2018/11/02/15411588332235.jpg","title":"概念股频道_股票_一周概念股__爱集微","intro":"","keywords":"概念股、一周概念股、IPO价值观","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwnews/117","advert_id":0,"parent_id":418,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":557,"category_name":"个股动态","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwnews/557","advert_id":0,"parent_id":418,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":557,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":559,"category_name":"公告","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":557,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":560,"category_name":"股价变动","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":557,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":561,"category_name":"问答","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":557,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":565,"category_name":"财报快解","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":557,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]}]},{"category_id":6,"category_name":"VIP","template_id":10002,"status":1,"cover":"","title":"爱集微 _VIP_国内知名的集成电路及手机行业门户网站","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwvip","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":10008,"category_name":"首页","template_id":10008,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwvip","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0,"childrens":[{"category_id":10008,"category_name":"全部","template_id":10008,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":406,"category_name":"全球热点","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/09/28/17590410672309.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":237,"category_name":"行业报告","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/09/28/17590410821068.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":237,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":445,"category_name":"报告库","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":237,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":238,"category_name":"行业周刊","template_id":14,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2021/11/10/16365332603564.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":237,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":443,"category_name":"存储市场报告","template_id":15,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":237,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":444,"category_name":"EDA市场报告","template_id":15,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":237,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":567,"category_name":"科技前沿","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2026/08/24/17875622219927.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":556,"category_name":"国内新闻","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2026/08/24/17875622415172.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/jwnews/556","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":236,"category_name":"集微咨询","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/09/28/17590410956696.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":236,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":436,"category_name":"集微咨询报告","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":236,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":438,"category_name":"并购报告","template_id":15,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":236,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":239,"category_name":"政策指引","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/09/28/17590411125791.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[{"category_id":239,"category_name":"全部","template_id":1,"status":1,"cover":"","title":"","intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"is_top":0,"show_attribute":0,"is_edit":0},{"category_id":439,"category_name":"政策申报","template_id":17,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":239,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":440,"category_name":"项目专刊","template_id":15,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":239,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":441,"category_name":"政策专刊","template_id":14,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":239,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":259,"category_name":"重大项目","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/09/28/17590411415618.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":459,"category_name":"视频","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/10/10/17600622484218.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"","advert_id":0,"parent_id":6,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":558,"category_name":"Agent 服务","template_id":1,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/agents/home","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":1,"childrens":[]},{"category_id":447,"category_name":"舆情","template_id":20,"status":1,"cover":"","title":"实时洞察，智能预警，全面护航，稳健前行","intro":"‘舆情’提供实时新闻和舆论分析，帮助企业了解实时行业动态，了解企业舆情，让您运筹帷幄！","keywords":"","seo_intro":"","pc_cover":"https://s.laoyaoba.com/jwImg/category/2023/11/24/17007998047813.jpeg","app_cover":"https://s.laoyaoba.com/jwImg/category/2023/11/24/17007998238085.png","pc_show":1,"app_show":1,"h5_show":0,"link":"/jwopinion","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":455,"category_name":"企业洞察","template_id":23,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/company","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":1,"childrens":[]},{"category_id":460,"category_name":"知产交易","template_id":1,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2025/12/11/17654349795618.png","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":1,"h5_show":0,"link":"/jwiptransaction","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]},{"category_id":405,"category_name":"集微报告","template_id":11,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2022/07/12/16576151774820.png","title":"集微报告","intro":"","keywords":"集微报告","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/bookreport","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}]},{"category_id":448,"category_name":"JiweiGPT","template_id":21,"status":1,"cover":"","title":"","intro":"","keywords":"","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"https://ai.laoyaoba.com/chat/","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":1,"childrens":[]},{"category_id":405,"category_name":"集微报告","template_id":11,"status":1,"cover":"https://s.laoyaoba.com/jwImg/category/2022/07/12/16576151774820.png","title":"集微报告","intro":"","keywords":"集微报告","seo_intro":"","pc_cover":"","app_cover":"","pc_show":0,"app_show":0,"h5_show":0,"link":"/bookreport","advert_id":0,"parent_id":0,"is_top":1,"is_edit":0,"show_attribute":0,"childrens":[]}];</script>
+
+ 
+<script>
+	(function flexible(window, document) {
+		function resetFontSize() {
+			let size = 0;
+			size = (document.documentElement.clientWidth / 1920) * 16;
+			document.documentElement.style.fontSize = (size <= 14 ? 13 : size) + 'px';
+		}
+
+		resetFontSize();
+		window.addEventListener('pageshow', resetFontSize);
+		window.addEventListener('resize', resetFontSize);
+	})(window, document);
+</script>
+<script src="https://cdn.ijiwei.com/axios/v0.27.2/axios.min.js"></script>
+<script src="https://cdn.ijiwei.com/react/v18.2.0/react.production.min.js"></script>
+<script src="https://cdn.ijiwei.com/react/v18.2.0/react-dom.production.min.js"></script>
+<script src="/scripts/headermax.25dd1.bundule.js"></script>
+
+
+
+<main class="list-ssr">
+  <article class="article-kx">
+    <div class="flex-row-left">
+      <section class="list-left">
+        <h5 class="line-title">最新快讯</h5>
+        <div id="news-list" class="video-menu list-more">
+          <ul class="list-body kx-list">
+                     
+<li
+  class="card"
+  data-id="1115419"
+  data-href="/n/1115419"
+  data-news-id="1115419"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1383801225010.3281.jpg?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="智谱股价涨超5%，GLM-5.3海外走红"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            智谱股价涨超5%，GLM-5.3海外走红
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">智谱旗下GLM系列模型近期接连获得海外认可。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              22小时前
+            </div>
+            
+            <div class="tag-list">
+              <span>智谱</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115403"
+  data-href="/n/1115403"
+  data-news-id="1115403"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1628082630016.3293.jpg?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="总投资约12亿元，光谷高端微电子器件产业园开建"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            总投资约12亿元，光谷高端微电子器件产业园开建
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">该项目聚焦高端微电子芯片产业载体建设。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-05 12:36
+            </div>
+            
+            <div class="tag-list">
+              <span>武汉</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.2w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115372"
+  data-href="/n/1115372"
+  data-news-id="1115372"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/914257068424.0326.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="SFS集团剥离中国汽车零部件业务 华泰证券担任卖方顾问"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            SFS集团剥离中国汽车零部件业务 华泰证券担任卖方顾问
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">近日多家媒体报道称，瑞士上市企业SFS集团正在剥离其在中国的汽车零部件制造业务，华泰证券已获委任担任本次交易的卖方财务顾问。目前交易已进入约束性报价阶段，预计2026年底完成交割，已吸引国内汽车产业买家及私募机构参与。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-05 10:00
+            </div>
+            
+            <div class="tag-list">
+              <span>SFS集团</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.7w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115322"
+  data-href="/n/1115322"
+  data-news-id="1115322"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1611610974517.741729188650576.7437.png?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="全球跨国投资十强榜单出炉：台积电居首、字节跳动位列第二"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            全球跨国投资十强榜单出炉：台积电居首、字节跳动位列第二
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">根据《fDi Report 2026》与Visual Capitalist的最新分析，2025年全球跨国企业宣布的新增外国直接投资总金额突破1.3万亿美元，较前一年微幅增长2.2%。
+
+该统计专注于实体建厂与基础设施等新投资，排除企业并购与公司间贷款，反映的是跨国企业对扩建实体产能的实质承诺——换言之，这是一份“真建厂、真投产”的榜单。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 18:33
+            </div>
+            
+            <div class="tag-list">
+              <span>台积电</span>
+              <span>字节跳动</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.4w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115316"
+  data-href="/n/1115316"
+  data-news-id="1115316"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/70649891051.992541167248988444.1262.jpg?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="谷歌搭载AI芯片测试卫星发射升空"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            谷歌搭载AI芯片测试卫星发射升空
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">太空正在成为AI算力的下一个前沿阵地。美国谷歌公司一颗搭载谷歌张量处理单元（TPU）芯片的原型卫星日前发射升空，以测试该芯片在太空环境中的运行性能，研究未来能否在太空部署人工智能基础设施。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 18:07
+            </div>
+            
+            <div class="tag-list">
+              <span>谷歌</span>
+              <span>AI芯片</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.7w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115315"
+  data-href="/n/1115315"
+  data-news-id="1115315"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/891197322028.56321497015749351.987.jpg?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="台积电被曝探索与马斯克Terafab合作"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            台积电被曝探索与马斯克Terafab合作
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">马斯克的芯片制造野心，可能即将迎来全球最大晶圆代工厂的加盟。据最新爆料，台积电正在探索与SpaceX、特斯拉共同投资发起的Terafab项目展开合作的可能性，并考虑将Terafab作为台积电未来得克萨斯州晶圆厂的重要客户。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 18:05
+            </div>
+            
+            <div class="tag-list">
+              <span>台积电</span>
+              <span>Terafab</span>
+              <span>英特尔</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.6w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115310"
+  data-href="/n/1115310"
+  data-news-id="1115310"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1546866518769.6775.jpg?insert-from=gallery&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="OpenAI前员工撰文抨击老东家“风险意识不足”"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            OpenAI前员工撰文抨击老东家“风险意识不足”
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">近日，美国人工智能公司OpenAI再次被推上舆论风口。一名刚刚离职的前员工公开发文，猛烈抨击这家ChatGPT的缔造者“风险意识不足”，并呼吁整个AI产业借鉴航空或核能等高危行业的做法，建立多重安全防护机制。与此同时，美国科技界围绕AI安全风险的争论正因一系列事件持续升温。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5236657"
+              data-user-id="5236657"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2019/06/14/1560509770261blob?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="集小微"
+              />
+              集小微
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 17:53
+            </div>
+            
+            <div class="tag-list">
+              <span>OpenAI</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.4w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115217"
+  data-href="/n/1115217"
+  data-news-id="1115217"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1600378106844.7354.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="ST长方重大诉讼终审落槌：广东高院驳回上诉，维持原判"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            ST长方重大诉讼终审落槌：广东高院驳回上诉，维持原判
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">2026年9月30日，深圳市长方集团股份有限公司（证券代码：300301，证券简称：ST长方）发布公告称，公司于近日收到广东省高级人民法院送达的（2026）粤民终2420号《民事判决书》，涉及公司与邓子长、邓子权之间的重大诉讼进展。根据终审判决，广东高院驳回上诉，维持原判。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 15:00
+            </div>
+            
+            <div class="tag-list">
+              <span>长方集团</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">2.1w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115215"
+  data-href="/n/1115215"
+  data-news-id="1115215"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/570027801923.9881571055105952.3157.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="ST合纵收到执行裁定书：本次执行程序终结，已扣划存款956.77万元"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            ST合纵收到执行裁定书：本次执行程序终结，已扣划存款956.77万元
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">9月30日，合纵科技股份有限公司发布公告称，公司于近日收到湖北省鄂州市中级人民法院送达的《执行裁定书》（（2026）鄂07执75号之二），涉及公司作为被执行人的重大诉讼执行进展。根据裁定，法院已终结本次执行程序，但公司仍负有继续清偿剩余债务的义务。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 15:00
+            </div>
+            
+            <div class="tag-list">
+              <span>合纵科技</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.9w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115222"
+  data-href="/n/1115222"
+  data-news-id="1115222"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/261183129019.69458.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="欢创科技2026上半年扭亏为盈，激光雷达出货量超700万台"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            欢创科技2026上半年扭亏为盈，激光雷达出货量超700万台
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro-not"></p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 14:00
+            </div>
+            
+            <div class="tag-list">
+              <span>欢创科技</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.9w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115221"
+  data-href="/n/1115221"
+  data-news-id="1115221"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/537268575376.0182.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="汉邦高科终止发行股份购买资产并募集配套资金暨关联交易"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            汉邦高科终止发行股份购买资产并募集配套资金暨关联交易
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">2026年9月30日，北京汉邦高科数字技术股份有限公司（证券代码：300449，证券简称：汉邦高科）发布公告称，公司于2026年9月30日召开第五届董事会第十二次会议，审议通过了《关于终止发行股份购买资产并募集配套资金暨关联交易的议案》，决定终止本次交易。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 14:00
+            </div>
+            
+            <div class="tag-list">
+              <span>汉邦高科</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.8w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115220"
+  data-href="/n/1115220"
+  data-news-id="1115220"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/595991513423.5192.jpg?imageView2/0/w/900/q/55&amp;imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="范式智能宣布终止收购欢喜传媒新股，认购协议已按条款终止"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            范式智能宣布终止收购欢喜传媒新股，认购协议已按条款终止
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">​2026年10月1日，范式智能技术集团股份有限公司（前称“北京第四范式智能技术股份有限公司”，股份代号：6682）发布自愿公告，宣布终止收购欢喜传媒新股事项。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 14:00
+            </div>
+            
+            <div class="tag-list">
+              <span>范式智能</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.8w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115219"
+  data-href="/n/1115219"
+  data-news-id="1115219"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/425018314857.9033.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="电连技术合伙企业延长经营期限至8年，重新签署合伙协议"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            电连技术合伙企业延长经营期限至8年，重新签署合伙协议
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">9月30日，电连技术股份有限公司发布公告称，公司于近日收到深圳市电连德睿投资合伙企业（有限合伙）（以下简称“电连德睿”）的通知，鉴于电连德睿的经营期限即将到期，考虑到所投项目的实际情况，为了把握更好的项目退出时机，优化项目退出策略，经全体合伙人一致同意，电连德睿的经营期限在原期限（2020年10月9日至2026年10月9日）基础上延长2年，并就上述相关事项签署了新的《合伙协议》。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 14:00
+            </div>
+            
+            <div class="tag-list">
+              <span>电连技术</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.7w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115218"
+  data-href="/n/1115218"
+  data-news-id="1115218"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/28302702827.40983.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="博泰车联网完成收购目标公司70%股权，交易对价最高14亿元"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            博泰车联网完成收购目标公司70%股权，交易对价最高14亿元
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">2026年10月2日，博泰车联网科技（上海）股份有限公司（股份代号：2889）发布公告，宣布本次收购目标公司股权的交易已根据股份转让协议的条款及条件于2026年10月2日完成。交割后，公司持有目标公司合共53,518,613股股份，占目标公司已发行股份总额约70%，目标公司已成为公司的非全资附属公司，其财务业绩将并入本集团合并财务报表。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 14:00
+            </div>
+            
+            <div class="tag-list">
+              <span>博泰车联网</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.7w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115225"
+  data-href="/n/1115225"
+  data-news-id="1115225"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/904867006385.9757.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="宁德时代拟向控股子公司时代星曜提供5000万欧元财务资助"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            宁德时代拟向控股子公司时代星曜提供5000万欧元财务资助
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">9月30日，宁德时代新能源科技股份有限公司（证券代码：300750，证券简称：宁德时代）发布公告称，公司全资子公司Contemporary Amperex Technology Luxembourg S.a.r.l.（卢森堡时代新能源科技有限公司，以下简称“卢森堡时代”）拟以自有或自筹资金向其控股子公司CONTEMPORARY STAR ENERGY SL（时代星曜新能源科技有限公司，以下简称“时代星曜”）提供金额为5,000万欧元的股东贷款承诺，时代星曜可分一笔或多笔提取。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 13:00
+            </div>
+            
+            <div class="tag-list">
+              <span>宁德时代</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.8w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115231"
+  data-href="/n/1115231"
+  data-news-id="1115231"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/585212246416.0475.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="比亚迪：巴西工厂今年产出约25万辆，匈牙利工厂即将正式生产"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            比亚迪：巴西工厂今年产出约25万辆，匈牙利工厂即将正式生产
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">近日，比亚迪在接受机构调研时表示，针对地缘政治风险，公司做了充足准备。本地工厂方面，巴西工厂今年产出约25万辆，匈牙利工厂马上开始正式生产，未来还将投资建设更多工厂。未来，公司将把“中国的比亚迪”做到“世界的比亚迪”，最后成为“当地的比亚迪”，在品牌建立的过程中把技术融入到当地的文化、当地的历史、当地的艺术中。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 12:00
+            </div>
+            
+            <div class="tag-list">
+              <span>比亚迪</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.7w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115229"
+  data-href="/n/1115229"
+  data-news-id="1115229"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/623103160151.1299.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="星宸科技参与投资基金完成终关募集，认缴出资比例降至2.0236%"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            星宸科技参与投资基金完成终关募集，认缴出资比例降至2.0236%
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">9月30日，星宸科技发布公告称，公司收到基金管理人上海华登高科私募基金管理有限公司的通知，获悉公司参与投资的上海华科致芯创业投资合伙企业（有限合伙）已完成终关募集签约，各合伙人已重新签署《上海华科致芯创业投资合伙企业（有限合伙）合伙协议》。截至公告披露日，基金已募集完毕，基金最终认缴出资总额为人民币148,247.5万元。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 12:00
+            </div>
+            
+            <div class="tag-list">
+              <span>星宸科技</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.6w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115228"
+  data-href="/n/1115228"
+  data-news-id="1115228"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/215726631654.87112.jpg?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="苏大维格拟公开挂牌转让华日升100%股权，首次挂牌底价1.567亿元"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            苏大维格拟公开挂牌转让华日升100%股权，首次挂牌底价1.567亿元
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">10月1日，苏大维格发布公告称，公司拟在苏州产权交易中心公开挂牌转让公司及全资子公司苏大维格（盐城）光电科技有限公司（以下简称“盐城维格”）持有的常州华日升反光材料有限公司（以下简称“华日升”）100%股权，首次挂牌价格合计15,670.20万元。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 12:00
+            </div>
+            
+            <div class="tag-list">
+              <span>苏大维格</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.4w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115236"
+  data-href="/n/1115236"
+  data-news-id="1115236"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1315062614818.0461.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="长飞光纤：算力数据中心光纤需求持续上升，行业处于上行周期"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            长飞光纤：算力数据中心光纤需求持续上升，行业处于上行周期
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">近日，长飞光纤在接受机构调研时表示，当前，国内外算力数据中心资本开支仍保持较大强度，光纤需求持续上升，行业处于上行周期。按照独立调研机构英国商品研究所（CRU）发布的预测，全球2030年光纤需求总量将达8.6亿芯公里。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 11:00
+            </div>
+            
+            <div class="tag-list">
+              <span>长飞光纤</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.6w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+          
+<li
+  class="card"
+  data-id="1115235"
+  data-href="/n/1115235"
+  data-news-id="1115235"
+>
+  <div class="news-item-item">
+    <div class="flex-row-left">
+      
+      <div
+        class="left-img img-box img-hover-scale "
+      >
+        <img
+          src="http://s.laoyaoba.com/jwImg/1576079102190.9524.png?imageView2/1/w/270/h/180"
+          onerror="onerror=null; src='https://s.laoyaoba.com/node-def_bg.png'"
+          alt="中际旭创完成受让中石科技10.47%股份过户登记"
+        />
+        <!-- 栏目标签是否显示 -->
+        
+      </div>
+      
+
+      <div
+        class="news-info "
+      >
+        <div class="title-box">
+          <!-- 一张图展示 -->
+          
+          <p class="ell_two p_two title">
+            中际旭创完成受让中石科技10.47%股份过户登记
+          </p>
+          
+        </div>
+
+        
+        <!-- cover 或者正文图小于4张 展示 简介 -->
+        <div class="intro-box flex-1">
+          
+          <p class="intro ell_two">​2026年10月1日，中际旭创发布公告称，公司协议受让北京中石伟业科技股份有限公司（以下简称“中石科技”）部分股权已完成过户登记。</p>
+          
+        </div>
+        
+        <div class="flex-row-space user-info-box">
+          <div class="user-info">
+            <div
+              class="flex-row-center text-hover"
+              data-href="/home/#/author?id=5200468"
+              data-user-id="5200468"
+            >
+              <img
+                class="node-def_portrait"
+                src="http://s.laoyaoba.com/jwImg/avatar/2021/04/09/1617935129406820210409102528?imageView2/2/w/90/h/90"
+                onerror="onerror=null;src='https://s.laoyaoba.com/node-def_head.png'"
+                alt="黄仁贵"
+              />
+              黄仁贵
+            </div>
+            <div class="time flex-row-center">
+              <img
+                class="node-time"
+                src="https://s.laoyaoba.com/node-time.png"
+              />
+              10-04 11:00
+            </div>
+            
+            <div class="tag-list">
+              <span>中际旭创</span>
+              
+            </div>
+            
+          </div>
+          <div class="hot flex-row-center">
+            <span class="hot-color">1.6w</span>
+    <img class="node-list-look"  src="https://s.laoyaoba.com/node-media-hot.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+ 
+          </ul>
+        </div>
+      </section>
+
+      <aside class="list-right">
+        <!-- 热门文章 -->
+        <section class="hot">
+          <div class="flex-row-space h5-titlebg">
+            <h5 class="modular-title">热门文章</h5>
+          </div>
+          <ul class="hot-list">
+            
+            <li>
+              <a href="/n/1114455" target="_blank">
+                <p class="text-hover ell_two">
+                  LG电子为保时捷开发下一代车载中控显示屏
+                </p>
+                <p class="time">09-30 10:20</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1115040" target="_blank">
+                <p class="text-hover ell_two">
+                  盛美上海在手订单突破170亿元 同比大增88.2%
+                </p>
+                <p class="time">10-01 14:58</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114925" target="_blank">
+                <p class="text-hover ell_two">
+                  2026H1半导体封测板块：14家营收775.57亿，百亿规模竞速扩产
+                </p>
+                <p class="time">09-30 21:07</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114381" target="_blank">
+                <p class="text-hover ell_two">
+                  国补到手价5499元起！电竞新物种iQOO Pad Ultra正式发布
+                </p>
+                <p class="time">09-30 00:01</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114467" target="_blank">
+                <p class="text-hover ell_two">
+                  消息称苹果启动裁员，中层受波及
+                </p>
+                <p class="time">09-30 10:31</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114382" target="_blank">
+                <p class="text-hover ell_two">
+                  5499元起！iQOO16与Pad Ultra登场 打通移动与PC游戏壁垒
+                </p>
+                <p class="time">09-30 01:20</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1113174" target="_blank">
+                <p class="text-hover ell_two">
+                  【老王看产业】算力、现金流与商业模式-全球龙头大模型公司经营情况与中美差距
+                </p>
+                <p class="time">09-30 07:00</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114033" target="_blank">
+                <p class="text-hover ell_two">
+                  机构：中国智能手机OEM厂商印度市场份额从77%降至71%
+                </p>
+                <p class="time">09-29 17:11</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114237" target="_blank">
+                <p class="text-hover ell_two">
+                  中国科大首次观测到共振荧光中的多光子纠缠
+                </p>
+                <p class="time">09-29 20:46</p>
+              </a>
+            </li>
+            
+            <li>
+              <a href="/n/1114437" target="_blank">
+                <p class="text-hover ell_two">
+                  ​OpenAI计划融资300亿美元，估值将达1.4万亿美元
+                </p>
+                <p class="time">09-30 07:27</p>
+              </a>
+            </li>
+            
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </article>
+</main>
+
+
+<footer>
+
+ 
+<div class="footer">
+  <section class="top">
+    <div class="top-left">
+      <a class="top-left-logo" href="/">
+        <img src="https://s.laoyaoba.com/node-header-logo1.png" alt="集微logo" />
+      </a>
+      <!-- <a class="top-left-logo2" href="/">
+        <img src="https://s.laoyaoba.com/node-header-logo2.png" alt="集微logo" />
+      </a> -->
+
+      <div>
+        <a href="/" target="_blank">网站首页</a>
+        <a href="/n/729927" target="_blank">版权声明</a>
+        <!-- <a href="https://www.laoyaoba.com/html/jiade/jiade" target="_blank">嘉勤官网</a> -->
+        <a href="/workplace/#/" target="_blank">集微招聘</a>
+        <a href="/n/683318" target="_blank">联系我们</a>
+        <a href="/map" target="_blank">网站地图</a>
+        <a href="/n/683317" target="_blank">关于我们</a>
+        <a href="https://www.laoyaoba.com/static/view/business.html" target="_blank">商务合作</a>
+        <a href="https://www.laoyaoba.com/api/rss/hbb" target="_blank">rss订阅</a>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="top-right-info">
+        <div>
+          <p>联系电话：</p>
+          <p>0592-6892326</p>
+        </div>
+        <div>
+          <p>新闻投稿：</p>
+          <p>laoyaoba@gmail.com</p>
+        </div>
+        <div>
+          <p>商务合作：</p>
+          <p>chenhao@ijiwei.com</p>
+        </div>
+        <div>
+          <p>问题反馈：</p>
+          <p>1574400753 (QQ)</p>
+        </div>
+      </div>
+      <div class="top-right-code">
+        <div>
+          <img
+            src="https://s.laoyaoba.com/node-code-wx.png"
+            alt="集微官方微信"
+          />
+          <p>官方微信</p>
+        </div>
+        <div>
+          <img
+            src="https://s.laoyaoba.com/node-code-wb.png"
+            alt="集微官方微博"
+          />
+          <p>官方微博</p>
+        </div>
+        <div>
+          <img src="https://s.laoyaoba.com/node-code-app.png" alt="集微app" />
+          <p>APP下载</p>
+        </div>
+      </div>
+    </div>
+
+    </section>
+    <!-- <ul class="center">
+      <p>友情链接：</p>
+      <li>
+        <p><a href="https://tech.ifeng.com/" target="_blank">凤凰科技</a></p>
+      </li>
+      <li>
+        <p><a href="https://www.leiphone.com/" target="_blank">雷锋网</a></p>
+      </li>
+      <li>
+        <p>
+          <a href="https://www.cls.cn/depth?id=1111" target="_blank">财联社</a>
+        </p>
+      </li>
+      <li>
+        <p>
+          <a href="http://www.eepw.com.cn/" target="_blank">电子产品世界</a>
+        </p>
+      </li>
+      <li>
+        <p><a href="https://www.eefocus.com/" target="_blank">与非网</a></p>
+      </li>
+    </ul> -->
+  </article>
+  <section class="bottom">
+    <p>
+      Copyright 2007-2026©<span id="tt"></span>.com™Inc.All rights reserved |
+      <a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank"
+        >沪ICP备2025138789号</a
+      ><span id="ts"></span>
+    </p>
+    <div>
+      <img src="https://s.laoyaoba.com/node-footer-security.png" alt />
+      <a
+        href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011502404153"
+        target="_blank"
+        >沪公网安备 31011502404153号</a
+      >
+    </div>
+  </section>
+  <script>
+    if (RegExp(/jiweinet/).test(window.location.href)) {
+      document.getElementById('ts').innerHTML = '-1';
+      document.getElementById('tt').innerHTML = 'JiWeiNet';
+    } else if (RegExp(/laoyaoba/).test(window.location.href)) {
+      document.getElementById('ts').innerHTML = '-2';
+      document.getElementById('tt').innerHTML = 'IJiWei';
+    } else if (RegExp(/ijiwei.com/).test(window.location.href)) {
+      document.getElementById('ts').innerHTML = '-3';
+      document.getElementById('tt').innerHTML = 'IJiWei';
+    } else if (RegExp(/ijiwei.net/).test(window.location.href)) {
+      document.getElementById('ts').innerHTML = '-4';
+      document.getElementById('tt').innerHTML = 'IJiWei';
+    }else {
+      document.getElementById('ts').innerHTML = '';
+      document.getElementById('tt').innerHTML = 'IJiWei';
+    }
+  </script>
+</div>
+ 
+<script src="/scripts/footer.919a3.bundule.js"></script>
+
+</footer>
+  
+
+          <link rel="stylesheet" href="/styles/fixedbar.8bc9f.css" media="screen and (orientation: portrait)">
+          <link rel="stylesheet" href="/styles/fixedbar.8bc9f.css" media="screen and (orientation: landscape)">
+        
+<ul class="fixed-bar index-fixed">
+  <li>
+    <a href="/feedback" target="_blank">
+      <img
+        class="yj"
+        src="https://s.laoyaoba.com/node-fixed-yj.png"
+        alt="意见反馈"
+      />
+    </a>
+  </li>
+  <li>
+    <img
+      class="jiwei"
+      src="https://s.laoyaoba.com/node-fixed-jiwei.png"
+      alt=""
+    />
+    <section class="index-fixed-plane jiweiplane">
+      <img
+        src="https://s.laoyaoba.com/node-code-app.png"
+        alt="集微APP扫码下载"
+      />
+      <p>集微APP</p>
+      <p>扫码下载</p>
+    </section>
+  </li>
+  <li>
+    <img class="wx" src="https://s.laoyaoba.com/node-fixed-wx.png" alt="" />
+    <section class="index-fixed-plane wxplane">
+      <img
+        src="https://s.laoyaoba.com/node-code-wx.png"
+        alt="集微网微信公众号"
+      />
+      <p>集微网</p>
+      <p>微信公众号</p>
+    </section>
+  </li>
+  <li>
+    <a href="https://videos.ijiwei.com/" target="_blank">
+      <img
+        class="videoweb"
+        src="https://s.laoyaoba.com/node-fixed-videoweb.png"
+        alt="爱集微视频报价网站"
+      />
+    </a>
+    <!-- <img
+      class="tiktok"
+      src="https://s.laoyaoba.com/node-fixed-tiktok.png"
+      alt=""
+    />
+
+    <section class="index-fixed-plane tiktokplane">
+      <img
+        src="https://s.laoyaoba.com/node-code-tiktok.png"
+        alt="爱集微,抖音号：1862666521"
+      />
+      <p>爱集微</p>
+      <p>抖音号：1862666521</p>
+    </section> -->
+  </li>
+  <li>
+    <img class="fw" src="https://s.laoyaoba.com/node-fixed-fw.png" alt="" />
+    <section class="index-fixed-plane fwplane">
+      <img
+        src="https://s.laoyaoba.com/node-code-fw.png"
+        alt="爱集微数字化业务手册二维码"
+      />
+      <p>业务合作</p>
+      <p>爱集微业务电子手册</p>
+    </section>
+  </li>
+  <li>
+    <img
+      class="top"
+      id="top"
+      src="https://s.laoyaoba.com/node-fixed-top.png"
+      alt=""
+      onclick="document.documentElement.scrollTo({ top: 0, behavior: 'smooth'})"
+    />
+  </li>
+</ul>
+<script src="/scripts/fixedbar.8bc9f.bundule.js"></script>
+    
+<script>
+  var istoken = "";
+  var news_params = JSON.parse(JSON.stringify({"source":"pc","essence_level":2,"limit":20}));
+</script>
+
+<script src="/scripts/kx.5de1f.bundule.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "handle": "KISemicon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/KISemicon",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4698,
+      "published": "2026-09-21T21:56:37+00:00",
+      "text": "[한투증권 Tech Team] Tech Daily (Sep 22 2026) ● Daily News Clipping ▶️  엔비디아 베라 CPU, TPC-H 데이터베이스 벤치마크에서 88코어 구성으로 인텔 96코어 제온 6 대비 46~48% 높은 성능 기록 (WCCF Tech) <  https://vo.la/Z6SVHxI  > ▶️  TSMC, CoWoS 장비·공정 검증용 미니루프 라인 착공해 검증 효율 25~50% 개선 목표. CoWoS Capa는 2027년까지 연평균 80% 이상 증가 전망이며 차세대 CoPoS용으로 AUO 중부과학단지 부지 인수 검토 (Trendforce) <  https://vo.la/8jHqGOo  > ▶️  구형칩 임대료도 25% 인상...AI 연산비용 쓰나미 오나 (서울경제) <  https://vo.la/CCdB9dk  > ▶️  욜그룹 \"데이터센터 반도체 시장 2031년 2000조원…칩서 랙으로 경쟁 이동\" (전자신문) <  https://vo.la/LhU8uap  > ▶️  CXMT, 5세대 D램 공정으로 첫 양산 \"웨이퍼당 칩 수 50%↑…전력효율 개선\" (서울경제) <  https://vo.la/FMLvyJz  > ▶️  퀄컴·구글 AI 동맹…제미나이 품은 PC '구글북' 전격 공개 (Zdnet) <  https://vo.la/3zb0mAX  > ▶️  삼성전기, AI용 MLCC 추가 수주 임박…올해 장기계약 4조원 눈앞 (연합뉴스) <  https://vo.la/yYLzJLN  > 텔레그램 채널:  https://t.me/KISemicon",
+      "external_links": [
+        "https://vo.la/Z6SVHxI",
+        "https://vo.la/8jHqGOo",
+        "https://vo.la/CCdB9dk",
+        "https://vo.la/LhU8uap",
+        "https://vo.la/FMLvyJz",
+        "https://vo.la/3zb0mAX",
+        "https://vo.la/yYLzJLN"
+      ]
+    },
+    {
+      "post_id": 4699,
+      "published": "2026-09-22T21:56:21+00:00",
+      "text": "[한투증권 Tech Team] Tech Daily (Sep 23 2026) ● Daily News Clipping ▶️  TSMC, 1.4나노 A14 파일럿 생산을 2027년 1분기로 앞당김. 인텔이 14A 리스크 생산을 같은 1분기로 당긴 데 따른 결정이며 Fab 20·25 합산 Capa는 월 6만~7만장 계획 (Trendforce) <  https://vo.la/V8lKSS0  > ▶️  AMD, 시총 1조 달러 첫 돌파...서버용 에픽 CPU 기대감 ↑ (Zdnet) <  https://vo.la/eOmtgxU  > ▶️  앤스로픽과 오픈AI가 2027년부터 메모리 직접 구매에 나설 전망. 앤스로픽의 DRAM 직접 구매량은 400억~500억Gb에 이를 것 (Digitimes) <  https://vo.la/dn4rcb8  > ▶️  구글, 정부에 TPU 우선 공급 타진 (서울경제) <  https://vo.la/67dUNt5  > ▶️  한국의 HBM 관련 말레이시아 수출이 1년 새 5.7배 늘어 8월 16억 2천만달러 기록. 대만 후공정 Capa 병목으로 말레이시아가 대체 첨단 패키징 거점으로 부상하는 흐름 (Trendforce) <  https://vo.la/3c631Wa  > ▶️  딥시크, 美 엔비디아 의존 줄인다…中 화웨이 AI칩으로 추론 넘어 ‘학습’ 도전 (조선일보) <  https://vo.la/8FXZ7YY  > ▶️  SKC, 앱솔릭스 유상증자에 921억 추가 투입…유리기판 상용화 박차 (Zdnet) <  https://vo.la/rkPvvYZ  > 텔레그램 채널:  https://t.me/KISemicon",
+      "external_links": [
+        "https://vo.la/V8lKSS0",
+        "https://vo.la/eOmtgxU",
+        "https://vo.la/dn4rcb8",
+        "https://vo.la/67dUNt5",
+        "https://vo.la/3c631Wa",
+        "https://vo.la/8FXZ7YY",
+        "https://vo.la/rkPvvYZ"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4679,
+    "published": "2026-09-07T21:57:39+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4687,
+      4687
+    ]
+  ],
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4699,
+    "published": "2026-09-22T21:56:21+00:00"
+  },
+  "preferred_path": "telegram.me"
+}

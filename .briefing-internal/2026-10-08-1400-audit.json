@@ -1,0 +1,98 @@
+{
+  "run_id": "2026-10-08-1400",
+  "window_kst": {
+    "start": "2026-10-08T09:00:00+09:00",
+    "end": "2026-10-08T14:00:00+09:00",
+    "anchor": "same-day published 09:00 snapshot"
+  },
+  "checkpoints": {
+    "A_TRIGGER_CONTEXT": "OK",
+    "B_SOURCE_AVAILABILITY": "OK",
+    "C_CANDIDATE_COLLECTION": "OK",
+    "D_TIME_FILTER": "OK",
+    "E_GLOBAL_RESEARCH_DEDUP": "OK",
+    "F_TECH_BLOG_COVERAGE_SELECTION": "OK",
+    "G_CONTENT_ASSEMBLY": "OK",
+    "H_SITE_WRITE_DEPLOY": "OK",
+    "I_LIVE_READ": "OK"
+  },
+  "telegram_coverage": {
+    "required": 9,
+    "completed": 9,
+    "current_run_endpoint_attempts": 9,
+    "checkpoint_files_persisted": 9,
+    "terminal_totals": {
+      "FALLBACK_LIVE": 9
+    },
+    "batches": [
+      ["kwusa", "chinadagudong", "merITz_tech", "china_kis"],
+      ["GlobalTechMoon", "KISemicon", "joonsungkim"],
+      ["HANAchina", "autoteamkorea"]
+    ],
+    "selected_counts": {
+      "kwusa": 2,
+      "chinadagudong": 0,
+      "merITz_tech": 2,
+      "china_kis": 0,
+      "GlobalTechMoon": 0,
+      "KISemicon": 0,
+      "joonsungkim": 0,
+      "HANAchina": 1,
+      "autoteamkorea": 0
+    }
+  },
+  "source_counts": {
+    "main_news": {
+      "일반": 3,
+      "China": 2,
+      "Physical AI/Automotive": 0
+    },
+    "tech_blog": {
+      "AWS": 0,
+      "Google": 0,
+      "Meta": 0,
+      "Microsoft": 0,
+      "Oracle": 0,
+      "Alibaba": 0,
+      "AMD": 0,
+      "NVIDIA": 0,
+      "Huawei": 0,
+      "Anthropic": 0,
+      "OpenAI": 0,
+      "Gemini": 0,
+      "ZhipuAI": 0,
+      "Samsung Semiconductor": 0,
+      "SK hynix": 0,
+      "Micron": 0,
+      "CXMT": 0,
+      "Kioxia": 0,
+      "Sandisk": 0
+    },
+    "global_market_research": {
+      "TrendForce": 4,
+      "Omdia": 0,
+      "SemiAnalysis": 0,
+      "TechInsights": 0
+    }
+  },
+  "main_debug_ranking": {
+    "일반": [
+      {"rank": 1, "score": 95, "published": true, "headline": "NVIDIA, Hugging Face 인수·Figure 추가 투자 협상"},
+      {"rank": 2, "score": 76, "published": true, "headline": "Alphabet·Unity, 생성형 AI 게임 제작 플랫폼 Playground 출시"},
+      {"rank": 3, "score": 73, "published": true, "headline": "Ambiq Micro, 초저전력 MCU에서 엣지 AI 플랫폼으로 확장"}
+    ],
+    "China": [
+      {"rank": 1, "score": 88, "published": true, "headline": "AI 서버 수요로 BT 기판·메모리 모듈 PCB 공급 제약 확대"},
+      {"rank": 2, "score": 82, "published": true, "headline": "GlobalWafers, AI·HBM·실리콘 포토닉스 수요로 생산 확대"}
+    ],
+    "Physical AI/Automotive": []
+  },
+  "integrity": {
+    "all_history_exact_dedup": "PASS",
+    "rolling_72h_semantic_dedup": "PASS",
+    "date_routing": "PASS",
+    "public_telegram_sanitization": "PASS",
+    "implication_fields_absent": "PASS",
+    "korean_eum_seum_style": "PASS"
+  }
+}

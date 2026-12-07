@@ -1,0 +1,61 @@
+{
+  "run_id": "2026-10-10-1400",
+  "window": {
+    "start": "2026-10-10T09:00:00+09:00",
+    "end": "2026-10-10T14:00:00+09:00",
+    "anchor": "2026-10-10-0900"
+  },
+  "stages": {
+    "A_TRIGGER_CONTEXT": "OK",
+    "B_SOURCE_AVAILABILITY": "OK",
+    "C_CANDIDATE_COLLECTION": "OK",
+    "D_TIME_FILTER": "OK",
+    "E_TECH_BLOG_COVERAGE": "OK",
+    "F_GLOBAL_RESEARCH_DEDUP": "OK",
+    "G_CONTENT_ASSEMBLY": "OK",
+    "H_SITE_WRITE_DEPLOY": "OK",
+    "I_LIVE_READ": "OK"
+  },
+  "telegram_coverage": {
+    "current_run_attempts": 9,
+    "terminal_states": 9,
+    "checkpoints_persisted": 9,
+    "status": "OK"
+  },
+  "public_counts": {
+    "main_general": 0,
+    "main_china": 2,
+    "main_physical_ai_automotive": 0,
+    "tech_blog": 0,
+    "global_research": 0,
+    "total": 2
+  },
+  "main_debug_rankings": {
+    "general": [],
+    "china": [
+      {
+        "rank": 1,
+        "headline": "TSMC CoPoS·FOPLP·유리 코어 기판, AI 패키징 공급망 재편",
+        "source": "工商時報",
+        "publication_time_kst": "2026-10-10T10:33:10+09:00",
+        "score": 91,
+        "published": true
+      },
+      {
+        "rank": 2,
+        "headline": "NVIDIA AI 서버 중국 우회수출 공모 사건에서 하청업체 유죄 인정",
+        "source": "미국 검찰",
+        "publication_time_kst": "2026-10-10T10:41:46+09:00",
+        "score": 79,
+        "published": true
+      }
+    ],
+    "physical_ai_automotive": []
+  },
+  "integrity": {
+    "dedup": "PASS",
+    "routing": "PASS",
+    "public_sanitization": "PASS",
+    "style": "PASS"
+  }
+}

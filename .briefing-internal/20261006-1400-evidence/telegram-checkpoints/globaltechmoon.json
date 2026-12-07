@@ -1,0 +1,38 @@
+{
+  "handle": "globaltechmoon",
+  "current_run_attempts": 1,
+  "terminal_state": "DIRECT_LIVE",
+  "checkpoint_persisted": true,
+  "latest_confirmed": {
+    "owner": "GlobalTechMoon",
+    "id": 1546,
+    "published_at": "2026-10-05T22:43:58+00:00",
+    "text": "[삼성 문준호의 반.전] 2026년 10월 6일 주요 테크 뉴스\n■ Foxconn, AI 서버 수요에 힘입어 3분기 매출이 전년 대비 47% 증가한 3.03조 대만달러 기록. 9월 매출도 1.16조 대만달러로 월간 사상 최고치를 경신. 4분기 AI 사업의 추가 성장을 예상\n■ Huawei-Qualcomm, 5G·컴퓨팅·AI·네트워킹 특허를 포괄하는 다년 상호 라이선스 계약 체결. Qualcomm은 Huawei의 관련 미국 특허 일부도 매입\n■ 대만 PMIC·구동칩·MCU 업체들이 2026년 말~2027년 초 5% 이상 추가 가격인상을 검토\n■ 중국계 팹이 2024년 약 90대, 2025년 약 89대의 ASML NXT 1980i DUV 장비를 확보하는 데 130억달러 이상을 지출했다는 보도\n■ 샘 알트만 OpenAI CEO가 공식 소셜미디어에서 Cerebras를 긴밀한 파트너라고 언급\n감사합니다.",
+    "links": []
+  },
+  "latest_in_window": null,
+  "pre_window_boundary": {
+    "owner": "GlobalTechMoon",
+    "id": 1546,
+    "published_at": "2026-10-05T22:43:58+00:00",
+    "text": "[삼성 문준호의 반.전] 2026년 10월 6일 주요 테크 뉴스\n■ Foxconn, AI 서버 수요에 힘입어 3분기 매출이 전년 대비 47% 증가한 3.03조 대만달러 기록. 9월 매출도 1.16조 대만달러로 월간 사상 최고치를 경신. 4분기 AI 사업의 추가 성장을 예상\n■ Huawei-Qualcomm, 5G·컴퓨팅·AI·네트워킹 특허를 포괄하는 다년 상호 라이선스 계약 체결. Qualcomm은 Huawei의 관련 미국 특허 일부도 매입\n■ 대만 PMIC·구동칩·MCU 업체들이 2026년 말~2027년 초 5% 이상 추가 가격인상을 검토\n■ 중국계 팹이 2024년 약 90대, 2025년 약 89대의 ASML NXT 1980i DUV 장비를 확보하는 데 130억달러 이상을 지출했다는 보도\n■ 샘 알트만 OpenAI CEO가 공식 소셜미디어에서 Cerebras를 긴밀한 파트너라고 언급\n감사합니다.",
+    "links": []
+  },
+  "in_window_posts": [],
+  "pending_after_cutoff": [],
+  "pages": [
+    {
+      "url": "https://telegram.me/s/globaltechmoon",
+      "parsed": 20
+    }
+  ],
+  "attempt_log": [
+    {
+      "url": "https://telegram.me/s/globaltechmoon",
+      "attempt": 1,
+      "started_at": "2026-10-06T14:09:12.943524+09:00",
+      "status": 200
+    }
+  ],
+  "gaps": []
+}

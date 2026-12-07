@@ -1,0 +1,38 @@
+{
+  "handle": "GlobalTechMoon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/GlobalTechMoon",
+      "attempts": [
+        "1:2026-11-24T08:40:50+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 1627,
+      "published": "2026-11-23T22:38:50+00:00",
+      "text": "[삼성 문준호의 반.전] 2026년 11월 25일 주요 테크 뉴스 ■ 엔비디아, 이사회 만장일치로 젠슨 황을 CEO, 이사에 즉시 복귀. 트럼프가 미국 오픈웨이트 AI 생태계의 핵심 인물로 판단해 복귀 결정에 직접 관여했다는 보도 ■ Arm, Rene Haas CEO와 2033년까지의 장기 계약에 합의. Haas는 Arm CEO를 유지하며 12월 1일부터 SoftBank Group 부회장 겸임 예정 ■ 미 BIS, Megaspeed 등 동남아 7개 법인 Entity List 추가 최종규칙 공개 ■ 중국 일부 고객이 엔비디아 RTX PRO 5500 주문을 취소하거나 연기 ■ AMD, Microsoft Azure에서 Helios 랙 가동, 초기 워크로드 검증 확인 ■ Applied Digital, 투자등급 하이퍼스케일러와 150MW, 18년 임대계약 체결 ■ HPE, FY4Q26 매출 145.47억 달러, Non-GAAP EPS 1.43달러로 컨센서스 각각 0.5%, 11.7% 상회. 차기 분기 매출 가이던스 140~146억 달러로 컨센서스 10.1% 상회. FY2027 가이던스 매출 594~631억 달러, Non-GAAP EPS 5.05~5.35달러 제시 감사합니다.",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 1608,
+    "published": "2026-11-13T04:12:42+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 1627,
+  "last_processed_timestamp": "2026-11-23T22:38:50+00:00",
+  "latest_in_window_id": 1627,
+  "latest_in_window_timestamp": "2026-11-23T22:38:50+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 1627,
+    "published": "2026-11-23T22:38:50+00:00"
+  },
+  "latest_confirmed_id": 1627,
+  "latest_confirmed_timestamp": "2026-11-23T22:38:50+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "20261006-1400",
+  "completed_handles": [
+    "GlobalTechMoon",
+    "KISemicon",
+    "autoteamkorea"
+  ],
+  "completed": 3,
+  "terminal_totals": {
+    "DIRECT_LIVE": 3
+  },
+  "all_channel_checkpoints_persisted": true,
+  "state_revision": "20261006-1400-r2",
+  "retry_count": 0,
+  "next_action": "assert 9/9 project persistence then CONTENT_READY"
+}

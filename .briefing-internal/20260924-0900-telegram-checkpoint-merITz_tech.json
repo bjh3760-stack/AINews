@@ -1,0 +1,54 @@
+{
+  "handle": "merITz_tech",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/merITz_tech",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 18766,
+      "published": "2026-09-23T05:44:57+00:00",
+      "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  심텍, BT 레진 기판으로 FC-BGA 시장 진입 - 심텍은 기존 FC-CSP 기판 기술을 고도화한 BT 레진 기반 ‘슬림 FC-BGA’를 개발하고 수요처 확보에 착수 - 슬림 FC-BGA는 AI 반도체용 고부가 패키지기판 시장으로 제품 영역을 확대하기 위한 제품 - 회사는 SSD 컨트롤러 칩 등 기존 FC-BGA 기판에 패키징했던 제품을 BT 레진 기반 FC-CSP로 대응하기 위해 지속 개발해 왔다고 설명 - 심텍은 중급 수준의 FC-BGA가 필요한 제품군까지 슬림 FC-BGA를 적용할 수 있다고 언급 - 슬림 FC-BGA는 FC-CSP의 박형 특성을 유지하면서 기판 크기, 층수, 미세 피치 대응력을 높인 제품 - 제조 공정과 소재는 기존 FC-CSP처럼 BT 레진 기반 절연재를 사용하며, 심텍 제품 분류상으로도 FC-CSP에 포함 - 일반 FC-BGA는 기판 코어 위아래 층간 절연재로 ABF를 사용하는 반면, BT 레진 기판은 유리섬유에 전용 수지를 적신 적층재를 사용 - ABF는 기존 BT 레진 기반 적층재와 형태와 물성이 달라 별도 공정과 설비가 필요하지만, 심텍은 기존 FC-CSP 생산설비로 슬림 FC-BGA를 생산해 추가 설비투자 부담을 줄임 - FC-BGA 공급 부족은 고사양 제품에서 중·저사양 제품으로 확대되는 추세 - 글로벌 주요 기판 업체들이 AI 서버와 HPC 수요 대응을 위해 CPU, GPU용 고사양 FC-BGA 생산 비중을 늘리면서 중·저사양 제품의 공급 여력도 축소 - 심텍은 이러한 중급 FC-BGA 공급 공백을 BT 레진 기반 슬림 FC-BGA로 공략하려는 전략 - 심텍은 최대 10층, 30x30mm 크기의 슬림 FC-BGA를 양산 중이며, 샘플은 최대 14층, 50x50mm까지 제작 - 기존 FC-CSP의 양산 적용 층수는 최대 8층이었으나, 슬림 FC-BGA를 통해 대응 가능한 층수와 기판 크기를 확대 - FC-CSP에서 확보한 미세회로 공정과 파인피치 SOP 기술도 슬림 FC-BGA에 적용 - 파인피치 SOP는 기판 패드 위에 솔더를 미세 간격으로 형성해 칩과 기판 사이 접속 밀도를 높이는 기술 - 솔더 간격은 양산 제품 기준 120㎛, 개발 제품 기준 90㎛까지 구현 - 슬림 FC-BGA를 포함한 FC-CSP 매출은 지난해 약 2,200억원을 기록했으며, 올해는 1,000억원 이상 증가할 전망 - 올해 2분기 FC-CSP와 SiP 등 시스템IC향 제품 매출은 764억원으로 전분기 대비 약 24% 증가 - 시스템IC향 제품은 2분기 전체 매출의 약 15%를 차지 - 심텍은 슬림 FC-BGA 고객사 채택이 확대될 경우 고부가 제품 매출 비중을 높이는 효과가 있을 것으로 기대 - 회사는 슬림 FC-BGA가 SOCAMM과 함께 중장기 성장동력 중 하나로 부상할 것으로 전망 https://buly.kr/EI6Whre  (디일렉) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시 자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+      "external_links": [
+        "https://buly.kr/EI6Whre"
+      ]
+    },
+    {
+      "post_id": 18767,
+      "published": "2026-09-23T22:11:51+00:00",
+      "text": "[메리츠증권 전기전자/IT부품 양승수]  ▶  Meta Connect 2026: Opening Keynote 금일 오전 8시 Meta Connect World가 개최됩니다 최근 개인용 AI 에이전트 ‘Muse’의 등장과 함께 Meta가 제시할 차세대 AI 디바이스 전략에 대한 시장의 관심이 높아지고 있습니다 이번 행사에서는 2종의 신규 AI Glasses 공개가 예상되며, 특히 AI 에이전트와 AI Glasses의 결합 여부에 주목할 필요가 있습니다 AI가 스마트폰을 넘어 안경이라는 새로운 폼팩터로 확장되는 과정에서 Meta가 어떠한 사용자 경험과 하드웨어 전략을 제시할지가 핵심 관전 포인트입니다 행사 시청 링크 공유드립니다 https://buly.kr/4bkr0KV  (Youtube) * 본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다",
+      "external_links": [
+        "https://buly.kr/4bkr0KV"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 18740,
+    "published": "2026-09-21T05:28:12+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      18741,
+      18748
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 18767,
+  "last_processed_timestamp": "2026-09-23T22:11:51+00:00",
+  "latest_in_window_id": 18767,
+  "latest_in_window_timestamp": "2026-09-23T22:11:51+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 18767,
+    "published": "2026-09-23T22:11:51+00:00"
+  },
+  "latest_confirmed_id": 18767,
+  "latest_confirmed_timestamp": "2026-09-23T22:11:51+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

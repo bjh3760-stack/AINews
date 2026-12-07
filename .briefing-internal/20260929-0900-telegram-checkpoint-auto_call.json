@@ -1,0 +1,54 @@
+{
+  "handle": "auto_call",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_call",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 5640,
+      "published": "2026-09-28T23:14:37+00:00",
+      "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] HMC Auto News (26.09.29) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call 1. 국내뉴스 ▶️ 현대차·기아, 미국 시장서 RV 누적 판매 1천500만대 돌파(연합뉴스) -  1994년 미국 진출 이후 32년만…최다 판매 싼타페·투싼·쏘렌토 순 -   https://buly.kr/FAgLJHz ▶️ 현대차·기아, 1~8월 유럽 점유율 7.5%…4위 수성 속 BMW·토요타와 각축(더구루) -  현대차·기아 68만6252대 등록…기아가 성장 견인 -   https://buly.kr/HSaCHJn ▶️ 현대차, 中 재공략 신호탄 '아이오닉 V' 29일 출시…현지서 2000만원대 가격 승부(뉴시스) -  아이오닉 브랜드 中 첫 양산 모델…시작가 약 2400만원 -   https://buly.kr/6XpDSk1 ▶️ 넥센타이어, 기아 쏘렌토 하이브리드에 '로디안 GTX' 공급(뉴시스) -  20인치 규격 새로 적용…기존 17인치와 함께 OE 확대 -   https://buly.kr/Aase1VZ ▶️ 한국타이어, 북미 공략 강화…폭스바겐 '아틀라스' 신차 타이어 공급(뉴시스) -  폭스바겐그룹 내 40여 개 차종 공급…전략적 파트너십 강화 -   https://buly.kr/31W3qRG ▶️ LG화학, 폭스바겐과 친환경 차량 소재 개발 협력(한국경제) -  ‘차세대·친환경 모빌리티 소재 개발 및 적용 확대’를 위한 업무협약 -   https://buly.kr/31W3qRa 2.해외뉴스 ▶️ 멕시코, 미국과 무역협상 낙관론 유지…자동차·철강 관세 인하 추진(더구루) -  멕시코 외교장관 \"\"몇 주 내 후속 협상 진행\"\" -   https://buly.kr/GP5eImD ▶️ 英, EU 중국산 전기자동차 관세 인상 요구에 \"\"검토 중\"\"(뉴시스) -  英 기업통상부 장관 \"\"관세 부과 판단 기준 EU와 달라\"\" -   https://buly.kr/1RHF16o ▶️ '속도 조절' 나선 폭스바겐, 캐나다 배터리 공장 가동 2년 연기(더구루) -  건설 자체는 계획대로 이어간다는 방침 -   https://buly.kr/9MTL9pA ▶️ 日기업, 中서 휴머노이드 사업 가속…R&D 거점개설·지분 투자(연합뉴스) -  거대시장 진출 통해 데이터 확보·글로벌 판로 개척 겨냥 -   https://buly.kr/3CQopH2 ▶️ ercedes-Benz, Wayve ‘AI Driver’ 양산차 적용 계약 체결(KAMA) ▶️ VW 중국 CEO, \"\"2026년 중국 승용차 시장 20% 감소\"\" 전망(KAMA) ▶️ Uber, 로보택시에 100억달러 투자 계획(KAMA) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call   *컴플라이언스 검 필",
+      "external_links": [
+        "https://buly.kr/FAgLJHz",
+        "https://buly.kr/HSaCHJn",
+        "https://buly.kr/6XpDSk1",
+        "https://buly.kr/Aase1VZ",
+        "https://buly.kr/31W3qRG",
+        "https://buly.kr/31W3qRa",
+        "https://buly.kr/GP5eImD",
+        "https://buly.kr/1RHF16o",
+        "https://buly.kr/9MTL9pA",
+        "https://buly.kr/3CQopH2"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 5620,
+    "published": "2026-09-15T22:27:01+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      5632,
+      5632
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 5640,
+  "last_processed_timestamp": "2026-09-28T23:14:37+00:00",
+  "latest_in_window_id": 5640,
+  "latest_in_window_timestamp": "2026-09-28T23:14:37+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 5640,
+    "published": "2026-09-28T23:14:37+00:00"
+  },
+  "latest_confirmed_id": 5640,
+  "latest_confirmed_timestamp": "2026-09-28T23:14:37+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

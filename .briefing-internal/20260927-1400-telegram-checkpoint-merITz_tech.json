@@ -1,0 +1,41 @@
+{
+  "handle": "merITz_tech",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/merITz_tech",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 18772,
+      "published": "2026-09-27T00:06:24+00:00",
+      "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  AT&S and Marvell Technology expand collaboration to support next-generation AI infrastructure (9월 22일 발표)  - AT&S, Marvell Technology와 차세대 AI 인프라 대응을 위한 첨단 IC 기판 장기 공급계약 확대 발표 - Marvell은 AT&S가 기존에 발표한 말레이시아 Kulim 공장 증설의 추가 고객사로 확인 - Kulim 공장 증설에는 Plant 2 설비 구축과 함께 IC 기판용 Core 및 첨단 패키징 신규 생산시설 건설이 포함 - AT&S에 따르면 Kulim 증설은 장기 고객사 계약을 기반으로 추진되며, 이를 통해 향후 성장 가시성을 확보하는 동시에 안정적인 투자 집행이 가능할 것으로 기대 - AT&S는 AI 시스템 고도화와 Monolithic Chip에서 Chiplet 기반 구조로의 전환이 가속화되면서 Custom Accelerator 및 이기종 컴퓨팅용 첨단 기판 수요가 구조적으로 확대되고 있음을 언급 - 특히 기판 대면적화, 고집적화, 층수 증가, 개발주기 단축이 동시에 진행되면서 고사양 IC 기판의 기술 난이도와 수요가 지속적으로 상승하고 있음을 강조 - Marvell 역시 데이터센터 사업 확대에 대응해 첨단 기판 제조능력과 안정적인 공급망 확보를 핵심 과제로 제시 - 이번 계약은 AT&S와 Marvell Technology 간 전략적 협력의 다음 단계로, 반도체 설계의 대형화·복잡화에 따라 첨단 IC 기판의 중요성이 지속 확대되고 있음을 시사 https://buly.kr/2fgXKcx  (AT&S) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시 자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+      "external_links": [
+        "https://buly.kr/2fgXKcx"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 18753,
+    "published": "2026-09-21T22:57:33+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 18772,
+  "last_processed_timestamp": "2026-09-27T00:06:24+00:00",
+  "latest_in_window_id": 18772,
+  "latest_in_window_timestamp": "2026-09-27T00:06:24+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 18772,
+    "published": "2026-09-27T00:06:24+00:00"
+  },
+  "latest_confirmed_id": 18772,
+  "latest_confirmed_timestamp": "2026-09-27T00:06:24+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

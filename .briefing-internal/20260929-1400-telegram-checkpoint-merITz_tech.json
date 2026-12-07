@@ -1,0 +1,40 @@
+{
+  "handle": "merITz_tech",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/merITz_tech",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 18791,
+      "published": "2026-09-29T04:15:03+00:00",
+      "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  삼성전기, 단일판매ㆍ공급계약체결 - 계약상대: 글로벌 대형기업  - 계약내용: ( 기타 판매ㆍ공급계약 ) MLCC(Multilayer Ceramic Capacitor) 및 Inductor 공급계약  - 공급지역: - - 계약금액: 2,850억 (매출대비: 2.5%) - 계약기간: 2027년 1월 1일 ~ 2027년 12월 31일 (1년) https://buly.kr/6XpDhOl  (Dart) * 본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+      "external_links": [
+        "https://buly.kr/6XpDhOl"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 18772,
+    "published": "2026-09-27T00:06:24+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 18791,
+  "last_processed_timestamp": "2026-09-29T04:15:03+00:00",
+  "latest_in_window_id": 18791,
+  "latest_in_window_timestamp": "2026-09-29T04:15:03+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 18791,
+    "published": "2026-09-29T04:15:03+00:00"
+  },
+  "latest_confirmed_id": 18791,
+  "latest_confirmed_timestamp": "2026-09-29T04:15:03+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

@@ -1,0 +1,41 @@
+{
+  "handle": "kwusa",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/kwusa",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 60849,
+      "published": "2026-09-24T20:44:57+00:00",
+      "text": "2026년 9월 24일(목)  #뉴욕증시   #마감시황 https://naver.me/xWIhjzUf #시장동향   #BIG7   #유가   #금리   #뮤즈참   #미중정상회담   #호르무즈해협",
+      "external_links": [
+        "https://naver.me/xWIhjzUf"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 60830,
+    "published": "2026-09-22T08:03:11+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 60849,
+  "last_processed_timestamp": "2026-09-24T20:44:57+00:00",
+  "latest_in_window_id": 60849,
+  "latest_in_window_timestamp": "2026-09-24T20:44:57+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 60849,
+    "published": "2026-09-24T20:44:57+00:00"
+  },
+  "latest_confirmed_id": 60849,
+  "latest_confirmed_timestamp": "2026-09-24T20:44:57+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

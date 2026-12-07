@@ -1,0 +1,185 @@
+{
+  "content_ready": true,
+  "collection_cutoff_kst": "2026-11-19T14:00:00+09:00",
+  "eligible_publisher_dates_kst": [
+    "2026-11-18",
+    "2026-11-19"
+  ],
+  "site_preflight": {
+    "project_id": "appgprj_6a8f8ff56e48819182de0a5996952938",
+    "live_version": "255",
+    "live_source_commit": "bd174a2da84cf1c63e973be29f29069c5ffdcbcb",
+    "checked_out_commit": "bd174a2da84cf1c63e973be29f29069c5ffdcbcb",
+    "archive_snapshot_count": 148,
+    "archive_readable": true,
+    "rolling_ledger_readable": true,
+    "telegram_checkpoint_stores_readable": 9,
+    "status": "OK",
+    "reconciliation": "Version 255 added the 2026-11-19 09:00 snapshot and a placeholder 14:00 slot after the first preflight. The current source was reacquired and only the existing 14:00 slot was replaced; the 09:00 snapshot and all other version-255 changes were preserved."
+  },
+  "source_audit": {
+    "main_news": [
+      {
+        "source": "EET China",
+        "official_surfaces": ["https://www.eet-china.com/mp"],
+        "latest_observed_title": "Tesla가 steering wheel과 pedal이 없는 Model Y 자율주행 version을 공개했음",
+        "publisher_datetime": "2026-11-19T12:23:00+08:00",
+        "reported_kst": "2026-11-19T13:23:00+09:00",
+        "canonical_url": "https://www.eet-china.com/news/202611197529.html",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": true,
+        "in_window_verified": 3,
+        "status": "PARTIAL",
+        "gap": "The listing did not expose a fully stable older-than-window boundary for every card; all retained bodies were independently verified."
+      },
+      {
+        "source": "Ijiwei",
+        "official_surfaces": [
+          "https://www.ijiwei.com/jwnews",
+          "https://www.ijiwei.com/jwnictation",
+          "https://www.laoyaoba.com/api/rss/hbb"
+        ],
+        "latest_observed_title": "魏少军：1.58万亿！中国芯片业暴增89.4%",
+        "publisher_datetime": "46分钟前",
+        "fetch_kst": "2026-11-19T14:11:34+09:00",
+        "estimated_kst": "2026-11-19T13:25:34+09:00",
+        "uncertainty_range_kst": "2026-11-19T12:25:34+09:00–2026-11-19T14:25:34+09:00",
+        "ambiguity": "TIME_WINDOW_AMBIGUOUS_HELD_OUT",
+        "canonical_url": "https://www.ijiwei.com/n/1143173",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 1,
+        "status": "PARTIAL",
+        "gap": "The newest relative-time item overlapped the 14:00 cutoff and the official RSS returned an internal error."
+      },
+      {
+        "source": "Tom's Hardware",
+        "official_surfaces": ["https://www.tomshardware.com/news/archive"],
+        "latest_observed_title": "AMD says it loves gamers after Radeon pricing questions",
+        "publisher_datetime": "2026-11-18 (date only)",
+        "canonical_url": "https://www.tomshardware.com/pc-components/gpus/amd-says-it-loves-gamers-after-radeon-pricing-questions",
+        "canonical_body_opened": true,
+        "publisher_date_and_body_verified": true,
+        "in_window_verified": 0,
+        "status": "COVERAGE_OK_0",
+        "gap": null
+      },
+      {
+        "source": "DigiTimes",
+        "official_surfaces": ["https://www.digitimes.com/calendar.php?d=7d"],
+        "latest_observed_title": "확인 불가",
+        "publisher_datetime": "확인 불가",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "BLOCKED",
+        "gap": "The required calendar surface returned the publisher's unusual-traffic HTTP 403 response."
+      },
+      {
+        "source": "EETimes Taiwan",
+        "official_surfaces": ["https://www.eettaiwan.com/news/"],
+        "latest_observed_title": "Nvidia押注量子運算的「傳統端」技術",
+        "publisher_datetime": "2026-11-18 (date only)",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 0,
+        "status": "PARTIAL",
+        "gap": "The official listing exposed the date-only latest card, but its canonical body and exact article URL could not be established."
+      },
+      {
+        "source": "TechNews Taiwan",
+        "official_surfaces": ["https://cdn.technews.tw/"],
+        "latest_observed_title": "新晶片拓展為 2027 年成長動能，大摩給信驊 14,417 元目標價",
+        "publisher_datetime": "2026-11-19T09:45:00+08:00",
+        "reported_kst": "2026-11-19T10:45:00+09:00",
+        "canonical_url": null,
+        "canonical_body_opened": false,
+        "publisher_date_and_body_verified": false,
+        "in_window_verified": 3,
+        "status": "PARTIAL",
+        "gap": "The required CDN listing exposed newer cards whose canonical article bodies could not all be resolved; three independently body-verified items were retained."
+      }
+    ],
+    "tech_blog": [
+      {"source":"AWS","official_surfaces":["https://aws.amazon.com/blogs/"],"latest_observed_title":"AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":21,"published_after_dedup":21,"status":"PARTIAL","gap":"The raw all-blogs root was shell-like; official category and canonical bodies established the retained set, while two additional candidate bodies remained unavailable."},
+      {"source":"Google","official_surfaces":["https://blog.google/feed/"],"latest_observed_title":"Introducing Gemini 4 Neon","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":4,"published_after_dedup":4,"status":"COVERAGE_OK"},
+      {"source":"Meta","official_surfaces":["https://ai.meta.com/blog/"],"latest_observed_title":"Reimagining Independence: How AI Can Help People Navigate the Physical World","publisher_datetime":"2026-07-27 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"Microsoft","official_surfaces":["https://blogs.microsoft.com/"],"latest_observed_title":"Microsoft Ignite 2026: AI transformation for every organization","publisher_datetime":"2026-11-17 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"AMD","official_surfaces":["https://newsroom.amd.com/news-types/news-blogs/"],"latest_observed_title":"Building the enterprise data infrastructure for agentic AI","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":1,"published_after_dedup":1,"status":"COVERAGE_OK"},
+      {"source":"NVIDIA","official_surfaces":["https://blogs.nvidia.com/","https://developer.nvidia.com/blog/recent-posts/"],"latest_observed_title":"RTX Spark desktop for local AI is available now","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":4,"published_after_dedup":4,"status":"COVERAGE_OK"},
+      {"source":"Huawei","official_surfaces":["https://www.huawei.com/en/news/","https://www.huawei.com/en/media-center"],"latest_observed_title":"Huawei Retains Top Spot in Telecom Energy Market","publisher_datetime":"2026-11-13 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"The required newsroom returned transient 503 responses and the fallback media-center card order could not establish a consistent newest-item date."},
+      {"source":"Anthropic","official_surfaces":["https://www.anthropic.com/news"],"latest_observed_title":"Anthropic prices initial public offering","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":1,"published_after_dedup":1,"status":"COVERAGE_OK"},
+      {"source":"OpenAI","official_surfaces":["https://openai.com/news/"],"latest_observed_title":"The Silent Consensus","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":6,"published_after_dedup":6,"status":"COVERAGE_OK"},
+      {"source":"Gemini","official_surfaces":["https://blog.google/feed/"],"latest_observed_title":"Introducing Gemini 4 Neon","publisher_datetime":"2026-11-18 (date only)","verified_in_scope":1,"published_after_dedup":1,"status":"COVERAGE_OK"},
+      {"source":"Samsung Semiconductor","official_surfaces":["https://semiconductor.samsung.com/news-events/tech-blog/"],"latest_observed_title":"Defect Agent: AI로 진화하는 반도체 결함 제어","publisher_datetime":"2026-11-16 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"SK hynix","official_surfaces":["https://news.skhynix.com/en/category/tech-and-ai/"],"latest_observed_title":"[AI Ecosystem] Completing AI: Physical intelligence and the role of memory","publisher_datetime":"2026-11-17 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"Micron","official_surfaces":["https://www.micron.com/about/blog"],"latest_observed_title":"확인 불가","publisher_datetime":"확인 불가","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"The official listing remained a sign-in or client shell and no publisher-dated older boundary could be established from approved fallback surfaces."},
+      {"source":"CXMT","official_surfaces":["https://www.cxmt.com/en/news.html"],"latest_observed_title":"CXMT technology update","publisher_datetime":"2026-09-20 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"Kioxia","official_surfaces":["https://www.kioxia.com/en-jp/news.html"],"latest_observed_title":"Kioxia sustainability newsroom update","publisher_datetime":"2026-11-19 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"A Japanese official card dated Nov. 19 was visible, but a canonical English body and a verified publication body/date could not be established."},
+      {"source":"Sandisk","official_surfaces":["https://www.sandisk.com/company/newsroom"],"latest_observed_title":"확인 불가","publisher_datetime":"확인 불가","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"The newsroom remained a client-rendered shell and approved first-party fallbacks did not establish a canonical dated boundary."}
+    ],
+    "global_research": [
+      {"source":"TrendForce","official_surfaces":["https://www.trendforce.com/news/","https://www.trendforce.com/news/page/2/","https://www.trendforce.com/news/page/3/"],"latest_observed_title":"Anthropic IPO pricing report","publisher_datetime":"2026-11-19 (date only)","verified_in_scope":6,"published_after_dedup":4,"status":"COVERAGE_OK"},
+      {"source":"Omdia","official_surfaces":["https://omdia.tech.informa.com/pr","https://omdia.tech.informa.com/blogs"],"latest_observed_title":"Netflix beats YouTube in daily viewing time across four Latin American markets","publisher_datetime":"2026-11-17 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"COVERAGE_OK_0"},
+      {"source":"SemiAnalysis","official_surfaces":["https://newsletter.semianalysis.com/archive"],"latest_observed_title":"확인 불가","publisher_datetime":"2026-11-12 (date only)","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"The publisher date established an older boundary, but the archive card title was not reliably extractable."},
+      {"source":"TechInsights","official_surfaces":["https://www.techinsights.com/about-techinsights/overview/newsroom","https://www.techinsights.com/resources/blogs"],"latest_observed_title":"AI Infrastructure: Outlook for 2027","publisher_datetime":"확인 불가","verified_in_scope":0,"published_after_dedup":0,"status":"PARTIAL","gap":"The official surface exposed an event date but no publisher-owned article publication date."}
+    ]
+  },
+  "ranking": {
+    "일반": [
+      {"rank":1,"headline":"Microsoft가 Azure 자체 silicon에 Intel EMIB·CXL을 도입했음","source":"ESM China","publisher_time":"2026-11-19 11:02 KST","score":88,"reason":"CXL memory architecture와 advanced packaging이 Azure 배치에 직접 적용됨","published_top5":true},
+      {"rank":2,"headline":"Google이 50MW급 magma geothermal 전력을 Oregon data center에 공급하기로 했음","source":"TechNews Taiwan","publisher_time":"2026-11-19 10:14 KST","score":78,"reason":"50MW 전력계약이 AI data-center energy capacity에 직접 연결됨","published_top5":true},
+      {"rank":3,"headline":"Singapore가 미국의 advanced AI chip 현장검사를 지원하기로 했음","source":"TechNews Taiwan","publisher_time":"2026-11-19 10:28 KST","score":76,"reason":"AI chip export-control의 deployment verification 범위를 확대함","published_top5":true},
+      {"rank":4,"headline":"Texas가 data center 환경허가 심사를 재개했음","source":"WTOP News","publisher_time":"2026-11-19 09:08 KST","score":72,"reason":"대규모 data-center deployment의 permit·power pipeline에 직접 영향이 있음","published_top5":true},
+      {"rank":5,"headline":"HBM4 가격상승과 wafer 투입확대가 conventional DRAM 공급을 압박할 전망임","source":"BusinessKorea","publisher_time":"2026-11-19 10:05 KST","score":70,"reason":"HBM wafer mix와 DRAM 공급연계가 확인됐으나 가격전망 중심이라 우선순위를 낮춤","published_top5":true},
+      {"rank":6,"headline":"AI 기반 ECG 분석이 심장질환 위험검출을 개선했음","source":"업계동향","publisher_time":"2026-11-19 09:55 KST","score":61,"reason":"AI centrality는 높지만 infrastructure·memory relevance가 낮음","published_top5":false}
+    ],
+    "China": [
+      {"rank":1,"headline":"중국 chiplet 논의에서 multi-chip 통신손실과 AI 설계자동화 과제가 제시됐음","source":"Ijiwei","publisher_time":"2026-11-19 12:10 KST","score":76,"reason":"advanced packaging·interconnect·AI EDA의 system impact가 구체적임","published_top5":true},
+      {"rank":2,"headline":"Tencent XiaoWei의 일간 활성사용자가 3천만명을 넘어섰음","source":"Tencent","publisher_time":"2026-11-19 13:42 KST","score":67,"reason":"large-scale assistant deployment reach는 크나 technical detail이 제한적임","published_top5":true}
+    ],
+    "Physical AI/Automotive": [
+      {"rank":1,"headline":"California가 Waymo의 freeway 자율주행을 금지했고 미국 전역 운행도 중단됐음","source":"DigitalToday","publisher_time":"2026-11-19 09:41 KST","score":78,"reason":"robotaxi deployment와 regulatory correction에 직접적이고 전국적 영향이 있음","published_top5":true},
+      {"rank":2,"headline":"Hyundai가 Waymo용 Ioniq 5 공급을 다음 달 시작할 계획임","source":"Newsis","publisher_time":"2026-11-19 09:36 KST","score":75,"reason":"robotaxi fleet용 차량 양산·공급계획이 구체화됨","published_top5":true},
+      {"rank":3,"headline":"Momenta와 Uber가 Munich에서 robotaxi pilot을 시작했음","source":"CnEVPost","publisher_time":"2026-11-19 08:49 KST","score":73,"reason":"KBA 허가를 받은 실제 robotaxi pilot deployment임","published_top5":true},
+      {"rank":4,"headline":"Tesla가 steering wheel과 pedal이 없는 Model Y 자율주행 version을 공개했음","source":"EET China","publisher_time":"2026-11-19 13:23 KST","score":69,"reason":"vehicle control architecture 변화는 크지만 양산시점·hardware detail이 미확정임","published_top5":true},
+      {"rank":5,"headline":"Hyundai가 China robotics 법인을 통해 부품·학습 data 생태계 구축에 나섰음","source":"Newsis","publisher_time":"2026-11-19 09:45 KST","score":68,"reason":"robotics supply chain과 training-data deployment를 함께 다룸","published_top5":true},
+      {"rank":6,"headline":"Zoox와 Uber가 Las Vegas robotaxi 서비스를 확대했음","source":"업계동향","publisher_time":"2026-11-19 10:11 KST","score":66,"reason":"commercial deployment reach는 있으나 compute·memory detail이 제한적임","published_top5":false},
+      {"rank":7,"headline":"Samsung이 HR·HE 업무에 humanoid robot 도입을 검토했음","source":"업계동향","publisher_time":"2026-11-19 10:33 KST","score":64,"reason":"enterprise robotics use case이나 deployment scope가 초기단계임","published_top5":false},
+      {"rank":8,"headline":"Tesla Optimus가 heavy-industry 작업시연을 공개했음","source":"업계동향","publisher_time":"2026-11-19 09:17 KST","score":55,"reason":"demonstration 중심이며 verified deployment·hardware change가 제한적임","published_top5":false}
+    ]
+  },
+  "dedup_exclusions": [
+    {"event":"Anthropic IPO pricing","reason":"First-party Anthropic Tech Blog body retained; TrendForce representation was the same event."},
+    {"event":"Intel EMIB agreement with Microsoft","reason":"Main ESM China body retained; TrendForce representation was the same event."},
+    {"event":"US chip export-control rule","reason":"Exact rolling-history duplicate from the 2026-11-18 snapshots."},
+    {"event":"NVIDIA earnings","reason":"Exact rolling-history duplicate from the 2026-11-18 snapshots."},
+    {"event":"China AI projects exceeding US$3 billion","reason":"Exact rolling-history duplicate from the 2026-11-18 snapshots."},
+    {"event":"Samsung–Apple DRAM LTA","reason":"Exact rolling-history duplicate from the 2026-11-18 snapshots."}
+  ],
+  "public_payload": {
+    "slot": "2026-11-19-1400",
+    "executive_summary_bullets": 3,
+    "main_news": {"일반":5,"China":2,"Physical AI/Automotive":5},
+    "tech_blog": {"total":38,"source_rows":16,"nonzero":{"AWS":21,"Google":4,"AMD":1,"NVIDIA":4,"Anthropic":1,"OpenAI":6,"Gemini":1}},
+    "global_research": {"total":4,"source_rows":4,"nonzero":{"TrendForce":4}},
+    "forbidden_primary_subjects": [],
+    "public_telegram_identifier_hits": [],
+    "status": "CONTENT_READY"
+  },
+  "attempt_log": [
+    {"attempt":1,"timestamp_kst":"2026-11-19T13:49:20+09:00","endpoint":"Sites helper 1.1.6 source acquisition","result":"NON_RETRYABLE_NOT_FOUND; switched to the current registered helper"},
+    {"attempt":1,"timestamp_kst":"2026-11-19T13:50:02+09:00","endpoint":"Sites helper 1.1.7 source acquisition","result":"OK; current project/version/archive acquired"},
+    {"attempt":1,"timestamp_kst":"2026-11-19T14:09:11+09:00","endpoint":"https://www.digitimes.com/calendar.php?d=7d","result":"HTTP 403 unusual-traffic response; non-retryable BLOCKED"},
+    {"attempt":1,"timestamp_kst":"2026-11-19T14:12:18+09:00","endpoint":"https://www.huawei.com/en/news/","result":"HTTP 503"},
+    {"attempt":2,"timestamp_kst":"2026-11-19T14:12:22+09:00","endpoint":"https://www.huawei.com/en/news/","result":"HTTP 503"},
+    {"attempt":3,"timestamp_kst":"2026-11-19T14:12:26+09:00","endpoint":"https://www.huawei.com/en/news/","result":"HTTP 503"},
+    {"attempt":4,"timestamp_kst":"2026-11-19T14:12:30+09:00","endpoint":"https://www.huawei.com/en/news/","result":"HTTP 503"},
+    {"attempt":5,"timestamp_kst":"2026-11-19T14:12:34+09:00","endpoint":"https://www.huawei.com/en/news/","result":"HTTP 503; retry budget exhausted, switched to official media-center fallback"},
+    {"attempt":1,"timestamp_kst":"2026-11-19T14:11:41+09:00","endpoint":"https://www.laoyaoba.com/api/rss/hbb","result":"Publisher internal error; PARTIAL"}
+    ,{"attempt":1,"timestamp_kst":"2026-11-19T14:41:12+09:00","endpoint":"Site source push from d89a287 base","result":"LOCAL_REMOTE_HISTORY_DIVERGED; no history overwritten"}
+    ,{"attempt":1,"timestamp_kst":"2026-11-19T14:41:55+09:00","endpoint":"Current Site source reacquisition","result":"OK; version 255 / bd174a2 acquired and target-slot-only reconciliation completed"}
+  ]
+}

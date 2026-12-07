@@ -1,0 +1,57 @@
+{
+  "handle": "KISemicon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/KISemicon",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4701,
+      "published": "2026-09-28T06:10:26+00:00",
+      "text": "[한투증권 김정찬] RF머트리얼즈 루멘텀향 펌프레이저 패키지 공급계약 코멘트 - RF머트리얼즈는 9/28 루멘텀향 펌프레이저 패키지 132억원 규모의 공급계약을 공시. 계약 기간은 2026년 9월부터 2027년 5월까지 약 8개월 - 앞서 4월과 6월 공시한 루멘텀향 공급계약이 각각 73억원(6개월), 75억원(7개월)이었던 점을 감안하면, 이번 계약을 통해 단일 수주 규모가 한 단계 확대됨 - 루멘텀이 전방 수요 증가에 따라 펌프레이저 생산량을 지속 확대할 계획임에 따라 RF머트리얼즈의 패키지 PO 물량도 예상보다 빠르게 증가하는 중 - 이번 공급계약에 따라 루멘텀향 라만용 패키지 주당 생산량이 11월부터 증가할 전망. EDFA용 패키지 물량도 2027년 1월부터 확대할 계획 - 고객사 수요에 대응해 2교대 체제를 통해 공급 물량을 확대할 계획이며, 패키지 단가는 연초 대비 약 30% 인상된 수준 유지 중 - 루멘텀향 매출액은 2025년 128억원, 2026년 320억원, 2027년 641억원, 2028년 1,085억원으로 증가할 것으로 추정 - 별도 기준 영업이익은 2025년 35억원(OPM 13.4%), 2026년 122억원(OPM 23.7%), 2027년 246억원(OPM 28.1%)으로 증가할 것으로 예상",
+      "external_links": []
+    },
+    {
+      "post_id": 4702,
+      "published": "2026-09-28T21:55:32+00:00",
+      "text": "[한투증권 Tech Team] Tech Daily (Sep 29 2026) ● Daily News Clipping ▶️  삼성전자, P5 첫 양산라인 구축 속도…장비 도입 내년 2분기로 앞당겨 (Zdnet) <  https://vo.la/5MUvipR  > ▶️  SK하이닉스, TSMC와 HBM5 검증...2년 연속 올해 파트너 수상 (디일렉) <  https://vo.la/R7zBJ2c  > ▶️  엔비디아가 자사주 매입 한도를 증액, FY2028까지 남은 자사주 매입 여력은 2,350억 달러 규모 (Reuters) <  https://vo.la/pymQuxQ  > ▶️  TSMC, 대만 남부에 최첨단 패키징 공장 5개 더 짓는다 (서울경제) <  https://vo.la/LxO7jUB  > ▶️  디인포메이션 \"中, 엔비디아 신형칩 구매 허용 검토\" (전자신문) <  https://vo.la/KTzjfTm  > ▶️  삼성전기, 국내외 FC-BGA 팹 증설에 6.8조 투자…엔비디아 등 선수금 기반 (Zdnet) <  https://vo.la/LNUwfLd  > 텔레그램 채널:  https://t.me/KISemicon",
+      "external_links": [
+        "https://vo.la/5MUvipR",
+        "https://vo.la/R7zBJ2c",
+        "https://vo.la/pymQuxQ",
+        "https://vo.la/LxO7jUB",
+        "https://vo.la/KTzjfTm",
+        "https://vo.la/LNUwfLd"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4682,
+    "published": "2026-09-08T23:55:02+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4687,
+      4687
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4702,
+  "last_processed_timestamp": "2026-09-28T21:55:32+00:00",
+  "latest_in_window_id": 4702,
+  "latest_in_window_timestamp": "2026-09-28T21:55:32+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4702,
+    "published": "2026-09-28T21:55:32+00:00"
+  },
+  "latest_confirmed_id": 4702,
+  "latest_confirmed_timestamp": "2026-09-28T21:55:32+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

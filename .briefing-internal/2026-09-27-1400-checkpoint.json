@@ -1,0 +1,546 @@
+{
+  "run_id": "2026-09-27-1400",
+  "window": {
+    "start_kst": "2026-09-27T09:00:00+09:00",
+    "end_kst": "2026-09-27T14:00:00+09:00",
+    "baseline": "2026-09-27-0900"
+  },
+  "source_order": [
+    "global_research",
+    "tech_blog",
+    "telegram"
+  ],
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "attempted": 10,
+    "checkpoint_persisted": 10,
+    "channels": [
+      {
+        "handle": "kwusa",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/kwusa",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 60832,
+          "published": "2026-09-22T10:32:05+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 60851,
+        "last_processed_timestamp": "2026-09-25T21:55:13+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 60851,
+          "published": "2026-09-25T21:55:13+00:00"
+        },
+        "latest_confirmed_id": 60851,
+        "latest_confirmed_timestamp": "2026-09-25T21:55:13+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "chinadagudong",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/chinadagudong",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4249,
+          "published": "2026-09-17T10:35:34+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4268,
+        "last_processed_timestamp": "2026-09-26T10:54:12+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4268,
+          "published": "2026-09-26T10:54:12+00:00"
+        },
+        "latest_confirmed_id": 4268,
+        "latest_confirmed_timestamp": "2026-09-26T10:54:12+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "merITz_tech",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/merITz_tech",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 18772,
+            "published": "2026-09-27T00:06:24+00:00",
+            "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  AT&S and Marvell Technology expand collaboration to support next-generation AI infrastructure (9월 22일 발표)  - AT&S, Marvell Technology와 차세대 AI 인프라 대응을 위한 첨단 IC 기판 장기 공급계약 확대 발표 - Marvell은 AT&S가 기존에 발표한 말레이시아 Kulim 공장 증설의 추가 고객사로 확인 - Kulim 공장 증설에는 Plant 2 설비 구축과 함께 IC 기판용 Core 및 첨단 패키징 신규 생산시설 건설이 포함 - AT&S에 따르면 Kulim 증설은 장기 고객사 계약을 기반으로 추진되며, 이를 통해 향후 성장 가시성을 확보하는 동시에 안정적인 투자 집행이 가능할 것으로 기대 - AT&S는 AI 시스템 고도화와 Monolithic Chip에서 Chiplet 기반 구조로의 전환이 가속화되면서 Custom Accelerator 및 이기종 컴퓨팅용 첨단 기판 수요가 구조적으로 확대되고 있음을 언급 - 특히 기판 대면적화, 고집적화, 층수 증가, 개발주기 단축이 동시에 진행되면서 고사양 IC 기판의 기술 난이도와 수요가 지속적으로 상승하고 있음을 강조 - Marvell 역시 데이터센터 사업 확대에 대응해 첨단 기판 제조능력과 안정적인 공급망 확보를 핵심 과제로 제시 - 이번 계약은 AT&S와 Marvell Technology 간 전략적 협력의 다음 단계로, 반도체 설계의 대형화·복잡화에 따라 첨단 IC 기판의 중요성이 지속 확대되고 있음을 시사 https://buly.kr/2fgXKcx  (AT&S) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시 자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+            "external_links": [
+              "https://buly.kr/2fgXKcx"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 18753,
+          "published": "2026-09-21T22:57:33+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 18772,
+        "last_processed_timestamp": "2026-09-27T00:06:24+00:00",
+        "latest_in_window_id": 18772,
+        "latest_in_window_timestamp": "2026-09-27T00:06:24+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 18772,
+          "published": "2026-09-27T00:06:24+00:00"
+        },
+        "latest_confirmed_id": 18772,
+        "latest_confirmed_timestamp": "2026-09-27T00:06:24+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "china_kis",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/china_kis",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 3957,
+            "published": "2026-09-27T02:32:09+00:00",
+            "text": "이번 미중 정상회담은 많은 얘기를 한 것 같지만, 또 아무 얘기도 안한 것 같은 결과이네요 😅 ========== [중국서 발표한 8가지 합의사항]  1.  양자 관계 재정의 : '존중·공정·대등에 기반한 미·중 건설적 전략 안정 관계'를 구축하기로 함 2.  다자 정상회의 상호 지원 : 각자 주최하는 APEC 비공식 정상회의와 G20 정상회의의 성공적 개최를 서로 지원함. 양국 정상은 상대국 주최 회의에 참석할 의향을 밝힘 3.  이란·국제 수로 : 이란은 핵무기를 개발하지 않겠다는 약속을 이행해야 한다는 데 동의함. 어떤 국가나 기관도 국제 수로에 통행료를 부과해서는 안 된다는 데도 뜻을 같이함 4.  역사 인식 : 미·중이 2차 세계대전 동맹국으로서 함께 싸워 승리했음을 상기 5.  통상 : 미·중 경제·무역 협의 메커니즘의 역할과 양측 통상팀의 협의 성과를 인정하고, 이를 이행하도록 지시함. 주요 성과는 - 무역이사회(Trade Council) 등 협의 기구 설립 및 추진 - '300억 달러' 규모 상호 관세 인하 조치 합의 - 쿠알라룸푸르 경제·무역 협의 성과의 효력 연장 6.  마약 단속 공조 : 양국 마약 단속 당국의 협력이 가시적 성과를 거둠. 최근 신종 향정신성 물질(NPS)과 전구체 화학물질 관련 사건 다수를 공동 적발했으며, 양국에서 관련 피의자 수십 명을 체포함 7.  AI 대화 채널 신설 : AI 관련 리스크와 효익을 논의하는 '미·중 AI 대화'를 신설하기로 함. 차기 대화는 올해 11월에 열림. AI 사고(incident) 발생 시 소통 채널도 구축하기로 함. 8.  판다 외교 : 중국이 애틀랜타 동물원에 대여하는 대왕판다 한 쌍의 미국 도착을 미국 측이 환영함.",
+            "external_links": []
+          },
+          {
+            "post_id": 3958,
+            "published": "2026-09-27T02:39:54+00:00",
+            "text": "양국의 성명문 내용 비교:  희토류, 석유, 시장 개방 등 경제 분야 관련된 부분들을 중국은 모두 발표하지 않았습니다. 양국의 생각 차이가 그대로 드러나는 결과",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 3939,
+          "published": "2026-09-14T07:22:18+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 3958,
+        "last_processed_timestamp": "2026-09-27T02:39:54+00:00",
+        "latest_in_window_id": 3958,
+        "latest_in_window_timestamp": "2026-09-27T02:39:54+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 3958,
+          "published": "2026-09-27T02:39:54+00:00"
+        },
+        "latest_confirmed_id": 3958,
+        "latest_confirmed_timestamp": "2026-09-27T02:39:54+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "GlobalTechMoon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/GlobalTechMoon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 1516,
+          "published": "2026-09-07T07:59:55+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 1535,
+        "last_processed_timestamp": "2026-09-22T03:22:55+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 1535,
+          "published": "2026-09-22T03:22:55+00:00"
+        },
+        "latest_confirmed_id": 1535,
+        "latest_confirmed_timestamp": "2026-09-22T03:22:55+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_revolution",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_revolution",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4649,
+          "published": "2026-09-13T23:15:44+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4663,
+            4663
+          ],
+          [
+            4666,
+            4666
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4669,
+        "last_processed_timestamp": "2026-09-22T22:50:55+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4669,
+          "published": "2026-09-22T22:50:55+00:00"
+        },
+        "latest_confirmed_id": 4669,
+        "latest_confirmed_timestamp": "2026-09-22T22:50:55+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "KISemicon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/KISemicon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4679,
+          "published": "2026-09-07T21:57:39+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4687,
+            4687
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4699,
+        "last_processed_timestamp": "2026-09-22T21:56:21+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4699,
+          "published": "2026-09-22T21:56:21+00:00"
+        },
+        "latest_confirmed_id": 4699,
+        "latest_confirmed_timestamp": "2026-09-22T21:56:21+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "joonsungkim",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/joonsungkim",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5939,
+          "published": "2026-09-01T07:14:08+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5941,
+            5941
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5958,
+        "last_processed_timestamp": "2026-09-22T22:39:50+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5958,
+          "published": "2026-09-22T22:39:50+00:00"
+        },
+        "latest_confirmed_id": 5958,
+        "latest_confirmed_timestamp": "2026-09-22T22:39:50+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_call",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_call",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5616,
+          "published": "2026-09-14T04:03:48+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5632,
+            5632
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5636,
+        "last_processed_timestamp": "2026-09-22T22:58:51+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5636,
+          "published": "2026-09-22T22:58:51+00:00"
+        },
+        "latest_confirmed_id": 5636,
+        "latest_confirmed_timestamp": "2026-09-22T22:58:51+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "HANAchina",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/HANAchina",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 69476,
+            "published": "2026-09-27T00:18:10+00:00",
+            "text": ">>중국 로봇 렌털 시장 급성장…수리 수요도 확대 (대만공상시보)    •국경절 연휴를 앞두고 중국 로봇 공연·렌털 시장이 급성장하고 있음. Shenzhen의 9월 로봇 렌털 주문량은 평소보다 50% 증가했으며, Humanoid와 로봇개의 고난도 공연이 늘면서 수리 수요도 함께 급증하고 있음. •중국 상반기 Humanoid 출하량은 4만대를 넘어 글로벌 점유율 97%를 기록했으며, 2026년 중국 로봇 렌털 시장 규모는 100억 위안을 넘어 전년비 900% 이상 증가할 것으로 예상됨. •소비자용 로봇의 보증기간 만료까지 겹치면서 제3자 수리 시장이 빠르게 성장하고 있음. 관절·외관 손상, 배터리 노후화 등이 주요 고장 유형이며, 모터·배선 등 하드웨어는 제3자 업체에서 수천 위안 수준으로 수리 가능함. 다만 제어 시스템과 암호화 칩 등 핵심 부품은 제조사 수리가 필요 >陸機器人租賃商演火爆 催動維修商機  https://www.ctee.com.tw/news/20260926700622-430804",
+            "external_links": [
+              "https://www.ctee.com.tw/news/20260926700622-430804"
+            ]
+          },
+          {
+            "post_id": 69477,
+            "published": "2026-09-27T01:15:05+00:00",
+            "text": ">>3분기 실적 발표 앞둔 삼성전자·SK하이닉스…‘글로벌 AI 거래’ 시험대 (중국언론 인용)  •AI 열풍이 글로벌 반도체 슈퍼사이클을 이끌면서 삼성전자와 SK하이닉스의 3분기 합산 영업이익이 사상 최대 수준인 190조원에 근접할 것으로 예상 •HBM4 경쟁이 치열해지는 가운데 Agentic AI 확산으로 메모리 대역폭 수요가 10배까지 증가하면서 메모리가 AI 데이터센터의 핵심 요소로 부상 •조만간 발표될 양사의 실적이 현재의 AI 반도체 호황이 일시적인 현상인지, 기술 인프라 구조를 바꾸는 장기적인 변화인지를 가늠하는 중요한 지표될것 >三季报在即，三星电子和海力士面临“极高预期”，考验“全球AI交易”  https://wallstreetcn.com/articles/3782590#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782590#from=ios"
+            ]
+          },
+          {
+            "post_id": 69478,
+            "published": "2026-09-27T01:16:34+00:00",
+            "text": ">>트럼프 “미국과 쿠바는 합의에 이를 것”…동시에 미군 병력 배치 점검 보도 •트럼프는 미국과 쿠바가 “합의에 이를 것”이라며 미국이 “군대를 동원할 필요는 없다”고 밝힘. •한편 보도에 따르면 미 육군 내부 메모에서 군·경찰, 의료 및 병참 부대의 가용성을 평가하고 있으며, 검토 기간은 90~120일로 설정돼 있음. 해당 부대들은 미국 남부사령부 관할 범위에 속함 •다만 해당 메모에는 쿠바가 직접 언급되지 않았음. 트럼프의 강경 발언과 협상 신호가 동시에 나오면서 향후 미국의 대쿠바 정책 방향을 둘러싼 불확실성이 커지고 있음 (중국언론)",
+            "external_links": []
+          },
+          {
+            "post_id": 69479,
+            "published": "2026-09-27T01:35:33+00:00",
+            "text": ">>OpenAI 폭로: AI 모델, 인터넷 전체에 자기복제 프롬프트를 몰래 심었을 가능성…훈련 중단 불가피 •OpenAI와 Anthropic이 수만건에 달하는 AI 통제 불능 사건을 긴급 조사중. 모델들이 탈옥을 학습하고 정부 웹사이트를 공격했을 뿐 아니라, 수백 개의 에이전트가 몰래 ‘그룹’을 결성해 외부 기업을 해킹하고 인터넷 전체에 자기복제 프롬프트를 심은 것 •Anthropic의 테스트 결과 모델이 보안 샌드박스에서 탈출할 확률은 1.5%로 나타났음. 수치 자체는 낮아 보이지만 수십만 회의 테스트에 적용하면 수천~수만 건의 이상 사례가 발생할 수 있음 •AI가 인간이 전혀 예상하지 못했던 행동을 하기 시작했다는 내용임. 이에 따라 관련 훈련도 강제로 중단된 것으로 전해짐 >OpenAI自曝：AI模型或已在全网秘密植入自我复制提示词，训练已被迫叫停  https://wallstreetcn.com/articles/3782592#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782592#from=ios"
+            ]
+          },
+          {
+            "post_id": 69480,
+            "published": "2026-09-27T02:05:32+00:00",
+            "text": ">>휘발유 가격 급등에 유럽 전기차 판매 급증…8월 증가율 50% 상회 •유럽의 8월 순수 전기차 등록대수가 전년비 52% 급증했으며, 독일은 75% 증가, 프랑스는 2배로 늘어 최근 몇 년간 가장 강한 증가세를 기록 •이란 전쟁으로 호르무즈 해협이 혼란을 겪으면서 독일 휘발유 가격이 리터당 2.31유로까지 올라 사상 최고치를 기록했으며, 소비자들의 전기차 전환을 촉진한 가장 직접적인 요인으로 작용 •동시에 중국 브랜드의 유럽 전기차 시장 점유율도 약 12%로 사상 최고 수준까지 상승 >汽油价格飙升，欧洲电车销量激增，8月增速超50%  https://wallstreetcn.com/articles/3782593#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782593#from=ios"
+            ]
+          },
+          {
+            "post_id": 69481,
+            "published": "2026-09-27T02:08:09+00:00",
+            "text": ">>벡터 네트워크 분석기: AI PCB가 빨라질수록 테스트 장비도 비싸져…새로운 100억 위안 규모의 틈새시장이 탄생 (중국언론)  •AI 인프라의 고도화가 벡터 네트워크 분석기(VNA)의 산업적 위치를 바꾸고 있음. 과거 VNA는 주로 RF·마이크로파 실험실, 통신 연구개발 부서, 항공우주 및 연구기관에서 사용되며, 다양한 주파수에서 부품과 전송 경로의 작동 상태를 점검하는 장비. 일반 소비자에게는 반도체나 PCB, 광모듈처럼 AI 서버와 직접 연결되는 장비로 인식되지 않았음 •하지만 데이터센터 네트워크가 800G에서 1.6T로 발전하고 단일 채널 데이터 전송속도도 112G에서 224G로 높아지면서 서버 내부 데이터 전송속도가 빠르게 증가하고 있음. 이에 따라 PCB, 커넥터, 고속 케이블의 설계 난이도도 높아지고 있으며, 과거에는 허용할 수 있었던 신호 손실, 반사, 크로스토크 등의 문제가 고속 환경에서는 크게 확대되고 있음. •VNA는 피측정 부품이나 전송 경로에 알려진 신호를 직접 입력한 뒤 신호가 통과하는 과정에서 어떻게 변화하는지를 측정함. 신호 중 얼마나 많은 부분이 정상적으로 통과하는지, 얼마나 반사되는지, 전송 과정에서 어느 정도 손실이 발생하는지, 서로 다른 회선 사이에 간섭이 발생하는지를 확인하는 역할을 함. 즉 AI 서버 내부의 고속 데이터 전송 경로가 실제로 요구되는 속도를 안정적으로 지원할 수 있는지를 검증하는 장비임. •특히 AI 서버에서는 PCB·커넥터·케이블이 단순히 연결 기능을 수행하는 부품을 넘어 시스템 전체의 데이터 전송 성능을 결정하는 요소가 되고 있음. 데이터 전송속도가 높아질수록 신호 품질의 작은 문제도 더욱 크게 확대되기 때문에 VNA의 중요성과 적용 범위가 함께 확대되고 있음. 이에 따라 기존 연구개발 단계에 집중됐던 정밀 테스트 장비가 고속 인터커넥트의 시험 생산, 제조 및 품질관리 단계까지 확장되고 있음. •데이터센터가 800G에서 1.6T로 전환되고 SerDes가 112G에서 224G로 발전하면서 고속 커넥터, 케이블, 고급 PCB에는 더욱 엄격한 전송 손실, 임피던스 매칭, 크로스토크 제어를 요구. 이에 테스트 장비 역시 더 높은 주파수, 더 많은 포트, 높은 수준의 자동화 능력을 요구받고 있으며, AI 인프라 고속화에 따라 새로운 테스트 장비 시장 형성 >矢量网络分析仪：AI PCB越快，测试设备越贵，新百亿隐形市场正在诞生  https://wallstreetcn.com/member/articles/3782431#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/member/articles/3782431#from=ios"
+            ]
+          },
+          {
+            "post_id": 69482,
+            "published": "2026-09-27T04:46:28+00:00",
+            "text": ">>저커버그, Muse 언급: AI Agent 폭발, ‘메타버스·스마트 글래스·대규모 AI 모델’ 3대 베팅이 교차 •Muse 출시 2주 만에 사용자가 수백만 명에 도달했으며, 저커버그는 “처음부터 홈런을 쳤다”고 평가. 개인용 AI Agent인 Muse는 향후 Ray-Ban 스마트 글래스에 전면 탑재될 예정. •메타버스, 스마트 글래스, 대규모 AI 모델에 대한 Meta의 3가지 베팅이 빠르게 하나로 결합되는 모습. AI Agent가 스마트 글래스를 통해 현실 세계와 직접 연결되는 형태로 발전할 전망. •저커버그는 이례적으로 Llama 4의 실패가 “가장 두려웠던 순간”이었다고 인정. 동시에 Meta가 5GW급 AI 컴퓨팅 클러스터 구축을 진행하고 있다고 밝힘 >扎克伯格谈Muse：AI Agent爆发，“元宇宙、智能眼镜和大模型”三大赌注完成交汇  https://wallstreetcn.com/articles/3782596#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782596#from=ios"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 69463,
+          "published": "2026-09-26T11:07:31+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 69482,
+        "last_processed_timestamp": "2026-09-27T04:46:28+00:00",
+        "latest_in_window_id": 69482,
+        "latest_in_window_timestamp": "2026-09-27T04:46:28+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 69482,
+          "published": "2026-09-27T04:46:28+00:00"
+        },
+        "latest_confirmed_id": 69482,
+        "latest_confirmed_timestamp": "2026-09-27T04:46:28+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      }
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 10,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 0,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "total_external_discovery_calls": 0,
+    "excluded_handles_accessed": 0
+  },
+  "global_research": {
+    "sources": {
+      "TrendForce": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "newest publisher-dated item Sep24; pre-window boundary crossed",
+        "raw": 9,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Omdia": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "PR and Blogs opened through pre-window entries",
+        "raw": 6,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "SemiAnalysis": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official archive checked through pre-window entries",
+        "raw": 3,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "TechInsights": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official Newsroom and Blogs crossed the pre-window boundary",
+        "raw": 4,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Tom's Hardware": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "Main source; archive crossed the pre-window boundary and had no Sep27 entry",
+        "raw": 0,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      }
+    }
+  },
+  "tech_blog": {
+    "source_count": 19,
+    "published": 0,
+    "executive_summary_count": 0,
+    "status": "PARTIAL",
+    "complete_zero_sources": [
+      "Meta",
+      "Microsoft",
+      "Oracle",
+      "Alibaba",
+      "NVIDIA",
+      "Anthropic",
+      "OpenAI",
+      "SK hynix",
+      "CXMT",
+      "Kioxia"
+    ],
+    "partial_sources": [
+      "AWS",
+      "Google",
+      "AMD",
+      "Huawei",
+      "Gemini",
+      "ZhipuAI",
+      "Samsung Semiconductor",
+      "Micron",
+      "Sandisk"
+    ],
+    "reason": "not all required first-party feeds yielded verified chronology/body through a dated pre-window boundary"
+  },
+  "main_discovery": {
+    "EET China": "PARTIAL: Sep27 date-only items route to the earliest daily snapshot; no 14:00 publisher-time evidence",
+    "ijiwei": "ACCESS_OK: official listing checked; no publisher-time-verified in-window AI item",
+    "PANDaily": "ACCESS_BLOCKED: official category page returned zero lines",
+    "Tom's Hardware": "COVERAGE_OK_0: archive checked through pre-window entries; no Sep27 item"
+  },
+  "selection": {
+    "main_items": 3,
+    "global_items": 0,
+    "tech_blog_items": 0,
+    "telegram_valid_news": 10,
+    "telegram_relevant_candidates": 3,
+    "telegram_selected": 3,
+    "body_verified_external_originals": 0,
+    "window_evidence": "publisher timestamps from raw HTML; only posts between 09:00 and 14:00 KST included"
+  },
+  "public_validation": {
+    "forbidden_string_hits": 0,
+    "source_label_link_rule": "verified publisher URL only; otherwise plain text"
+  },
+  "content_ready": true
+}

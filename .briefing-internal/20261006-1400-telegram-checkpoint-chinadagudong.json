@@ -1,0 +1,49 @@
+{
+  "handle": "chinadagudong",
+  "current_run_attempts": 1,
+  "terminal_state": "DIRECT_LIVE",
+  "checkpoint_persisted": true,
+  "latest_confirmed": {
+    "owner": "chinadagudong",
+    "id": 4278,
+    "published_at": "2026-10-01T07:53:54+00:00",
+    "text": "안녕하세요. 이번 달부터 리서치센터 월간 자료 \"미래의 생각\"을 발간합니다. 매월 하우스 뷰와 Top Sectors, 국내·글로벌 Top Pick, 애널리스트 업종별 선호도를 한 권에 담아 전해드립니다.\n10월호 핵심은 \"금리에 맞서는 AI\"입니다. AI Capex 수혜는 유효하지만 추가 긴축 우려로 분산이 필요하다는 판단입니다.\n• Top Sectors:\n방산, 전기전자, 반도체, 중국 바이오\n• 국내 Top Pick:\n삼성전자, 삼성전기, 삼성에스디에스, HD현대중공업, LIG디펜스앤에어로스페이스, 셀트리온, 삼성SDI\n많은 관심 부탁드립니다.\n▶\n미래의 생각(2026년 10월호)\nhttps://han.gl/7tYg4\n*미래에셋증권 전략/퀀트\nt.me/eqmirae\n감사합니다.",
+    "links": [
+      "https://han.gl/7tYg4",
+      "http://t.me/eqmirae"
+    ]
+  },
+  "latest_in_window": null,
+  "pre_window_boundary": {
+    "owner": "chinadagudong",
+    "id": 4278,
+    "published_at": "2026-10-01T07:53:54+00:00",
+    "text": "안녕하세요. 이번 달부터 리서치센터 월간 자료 \"미래의 생각\"을 발간합니다. 매월 하우스 뷰와 Top Sectors, 국내·글로벌 Top Pick, 애널리스트 업종별 선호도를 한 권에 담아 전해드립니다.\n10월호 핵심은 \"금리에 맞서는 AI\"입니다. AI Capex 수혜는 유효하지만 추가 긴축 우려로 분산이 필요하다는 판단입니다.\n• Top Sectors:\n방산, 전기전자, 반도체, 중국 바이오\n• 국내 Top Pick:\n삼성전자, 삼성전기, 삼성에스디에스, HD현대중공업, LIG디펜스앤에어로스페이스, 셀트리온, 삼성SDI\n많은 관심 부탁드립니다.\n▶\n미래의 생각(2026년 10월호)\nhttps://han.gl/7tYg4\n*미래에셋증권 전략/퀀트\nt.me/eqmirae\n감사합니다.",
+    "links": [
+      "https://han.gl/7tYg4",
+      "http://t.me/eqmirae"
+    ]
+  },
+  "in_window_posts": [],
+  "pending_after_cutoff": [],
+  "pages": [
+    {
+      "url": "https://telegram.me/s/chinadagudong",
+      "parsed": 20
+    }
+  ],
+  "attempt_log": [
+    {
+      "url": "https://telegram.me/s/chinadagudong",
+      "attempt": 1,
+      "started_at": "2026-10-06T14:09:10.045602+09:00",
+      "status": 200
+    }
+  ],
+  "gaps": [
+    [
+      4271,
+      4271
+    ]
+  ]
+}

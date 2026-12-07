@@ -1,0 +1,17 @@
+{
+  "run_id": "20261006-1400",
+  "completed_handles": [
+    "kwusa",
+    "chinadagudong",
+    "merITz_tech",
+    "china_kis"
+  ],
+  "completed": 4,
+  "terminal_totals": {
+    "DIRECT_LIVE": 4
+  },
+  "all_channel_checkpoints_persisted": true,
+  "state_revision": "20261006-1400-r2",
+  "retry_count": 0,
+  "next_action": "assert 9/9 project persistence then CONTENT_READY"
+}

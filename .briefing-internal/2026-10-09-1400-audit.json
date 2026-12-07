@@ -1,0 +1,68 @@
+{
+  "run_id": "2026-10-09-1400",
+  "window_kst": {
+    "start": "2026-10-09T09:00:00+09:00",
+    "end": "2026-10-09T14:00:00+09:00",
+    "anchor": "same-day published 09:00 snapshot"
+  },
+  "checkpoints": {
+    "A_TRIGGER_CONTEXT": "OK",
+    "B_SOURCE_AVAILABILITY": "OK",
+    "C_CANDIDATE_COLLECTION": "OK",
+    "D_TIME_FILTER": "OK",
+    "E_GLOBAL_RESEARCH_DEDUP": "OK",
+    "F_TECH_BLOG_COVERAGE_SELECTION": "OK",
+    "G_CONTENT_ASSEMBLY": "OK",
+    "H_SITE_WRITE_DEPLOY": "OK",
+    "I_LIVE_READ": "OK"
+  },
+  "telegram_coverage": {
+    "required": 9,
+    "completed": 9,
+    "current_run_endpoint_attempts": 10,
+    "checkpoint_files_persisted": 9,
+    "terminal_totals": {"FALLBACK_LIVE": 9},
+    "batches": [
+      ["kwusa", "chinadagudong", "merITz_tech", "china_kis"],
+      ["GlobalTechMoon", "KISemicon", "joonsungkim"],
+      ["HANAchina", "autoteamkorea"]
+    ]
+  },
+  "source_counts": {
+    "main_news": {"일반": 3, "China": 5, "Physical AI/Automotive": 0},
+    "tech_blog": {
+      "AWS": 0, "Google": 0, "Meta": 0, "Microsoft": 0, "Oracle": 0,
+      "Alibaba": 0, "AMD": 0, "NVIDIA": 0, "Huawei": 0, "Anthropic": 0,
+      "OpenAI": 0, "Gemini": 0, "ZhipuAI": 0, "Samsung Semiconductor": 0,
+      "SK hynix": 0, "Micron": 0, "CXMT": 0, "Kioxia": 0, "Sandisk": 0
+    },
+    "global_market_research": {"TrendForce": 1, "Omdia": 0, "SemiAnalysis": 0, "TechInsights": 0}
+  },
+  "main_debug_ranking": {
+    "일반": [
+      {"rank": 1, "score": 84, "published": true, "published_kst": "2026-10-09T13:07:18+09:00", "source": "WallstreetCN", "headline": "Anthropic, 반복적 AI 학대에 대화 종료·계정 제재 도입"},
+      {"rank": 2, "score": 82, "published": true, "published_kst": "2026-10-09T12:10:22+09:00", "source": "WallstreetCN", "headline": "ASML, AI 인프라 투자 확대로 주문 정체 전망에서 급증 국면 전환"},
+      {"rank": 3, "score": 65, "published": true, "published_kst": "2026-10-09T10:21:05+09:00", "source": "WallstreetCN", "headline": "AI 인프라 기업의 대규모 채권 발행으로 자금조달 집중도 상승"},
+      {"rank": 4, "score": 48, "published": false, "published_kst": "2026-10-09T10:48:38+09:00", "source": "Bloomberg 인용", "headline": "OpenAI 2026년 말 연환산 매출 전망"}
+    ],
+    "China": [
+      {"rank": 1, "score": 90, "published": true, "published_kst": "2026-10-09T10:18:57+09:00", "source": "SDI Corporation", "headline": "SDI, AI 서버용 Heat Spreader·800V HVDC 전력관리 사업 확대"},
+      {"rank": 2, "score": 88, "published": true, "published_kst": "2026-10-09T11:32:22+09:00", "source": "MPI Corporation", "headline": "MPI, AI 반도체 Probe Card 증설·CPO 검사장비 출하 확대"},
+      {"rank": 3, "score": 84, "published": true, "published_kst": "2026-10-09T09:55:48+09:00", "source": "Fulltech Fiber Glass", "headline": "Fulltech, 저유전 유리섬유 생산 전환·태국 증설 물량 예약 완료"},
+      {"rank": 4, "score": 82, "published": true, "published_kst": "2026-10-09T10:40:33+09:00", "source": "MediaTek", "headline": "MediaTek, 첫 AI ASIC 양산 돌입·2세대 제품 2028년 양산 유지"},
+      {"rank": 5, "score": 75, "published": true, "published_kst": "2026-10-09T10:59:36+09:00", "source": "Zhen Ding Tech", "headline": "Zhen Ding, AI 서버·광모듈·IC 기판 매출 3배 증가"},
+      {"rank": 6, "score": 67, "published": false, "published_kst": "2026-10-09T12:41:38+09:00", "source": "MOPS", "headline": "대만 ABF 기판 3사 9월 매출 최고치"}
+    ],
+    "Physical AI/Automotive": []
+  },
+  "routing": {
+    "trendforce_samsung_exynos_auto": "DATE_ONLY_FIRST_SEEN_AFTER_0900_ROUTE_1400"
+  },
+  "integrity": {
+    "all_history_exact_dedup": "PASS",
+    "rolling_72h_semantic_dedup": "PASS",
+    "public_telegram_sanitization": "PASS",
+    "implication_fields_absent": "PASS",
+    "korean_eum_seum_style": "PASS"
+  }
+}

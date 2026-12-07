@@ -1,0 +1,51 @@
+{
+  "run_id": "2026-09-24-0900",
+  "window": {
+    "start_kst": "2026-09-23T14:00:00+09:00",
+    "end_kst": "2026-09-24T08:40:00+09:00",
+    "baseline": "2026-09-23-1400"
+  },
+  "source_order": ["global_research", "tech_blog", "telegram"],
+  "global_research": {
+    "today_published": 0,
+    "date_only_routed_to_2026_09_23": ["SemiAnalysis", "TechInsights"],
+    "statuses": {
+      "TrendForce": "COVERAGE_OK_0",
+      "Omdia": "TIMELINE_PARTIAL",
+      "SemiAnalysis": "COVERAGE_OK_0",
+      "TechInsights": "COVERAGE_OK_0"
+    }
+  },
+  "tech_blog": {
+    "today_published": 0,
+    "date_only_routed_to_2026_09_23": ["NVIDIA", "Microsoft", "Anthropic", "Alibaba"],
+    "timeline_partial": ["AWS", "Google", "Meta", "Oracle", "AMD", "Huawei", "ZhipuAI", "Samsung Semiconductor", "Micron", "Sandisk"]
+  },
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "attempted": 10,
+    "checkpoint_persisted": 10,
+    "terminal_totals": {"FALLBACK_LIVE": 10},
+    "no_new_item": 5,
+    "pending_after_cutoff": 1,
+    "selected_published": {
+      "kwusa": 1,
+      "chinadagudong": 0,
+      "merITz_tech": 1,
+      "china_kis": 0,
+      "GlobalTechMoon": 0,
+      "auto_revolution": 0,
+      "KISemicon": 0,
+      "joonsungkim": 0,
+      "auto_call": 0,
+      "HANAchina": 6
+    }
+  },
+  "public_payload": {
+    "main": 8,
+    "global_research": 0,
+    "tech_blog": 0,
+    "forbidden_string_hits": 0
+  },
+  "content_ready": true
+}

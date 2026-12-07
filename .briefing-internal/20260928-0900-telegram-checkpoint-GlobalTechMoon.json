@@ -1,0 +1,38 @@
+{
+  "handle": "GlobalTechMoon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/GlobalTechMoon",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 1536,
+      "published": "2026-09-27T22:32:42+00:00",
+      "text": "[삼성 문준호의 반.전] 2026년 9월 28일 주요 테크 뉴스 ■ 미·중 정상회담에서 AI 대화 채널 구축에 합의. 미국은 AI 대신 Super Intelligence(SI)이란 표현을 사용하기로 합의했다고 발표 ■ 중국 정부, ByteDance와 Alibaba의 엔비디아 RTX Pro 5500 구매를 허용하는 방안을 검토 ■ Meta Muse가 AMD EPYC Turin 호스트에서 CPU 코어 2개, 메모리 8GB의 Ubuntu 샌드박스를 에이전트별로 제공한다는 보도 ■ Microsoft, 자연어로 앱·대시보드를 만드는 Copilot Code와 별도 신원·권한을 갖는 상시형 AI 에이전트 Autopilot 공개 ■ SpaceXAI, 연말까지 GB300 GPU 66만개를 추가 배치해 전체 AI GPU를 약 144만개로 확대할 계획. 9월, 11월, 12월 각각 22만개를 도입 예정 ■ 2027년 12인치 웨이퍼 장기계약 가격으로 에피택셜 제품 15~25%, 폴리시드 제품 40% 이상의 인상안이 제시됐다는 보도 감사합니다.",
+      "external_links": []
+    }
+  ],
+  "boundary": {
+    "post_id": 1517,
+    "published": "2026-09-07T22:45:33+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 1536,
+  "last_processed_timestamp": "2026-09-27T22:32:42+00:00",
+  "latest_in_window_id": 1536,
+  "latest_in_window_timestamp": "2026-09-27T22:32:42+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 1536,
+    "published": "2026-09-27T22:32:42+00:00"
+  },
+  "latest_confirmed_id": 1536,
+  "latest_confirmed_timestamp": "2026-09-27T22:32:42+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

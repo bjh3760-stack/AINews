@@ -1,0 +1,2126 @@
+{
+  "format": "ainnews-operational-state-manifest-v1",
+  "sourceCommitSha": "6c118036f0bb4c77979eacd291d974ffcb570918",
+  "sourceDirectory": ".briefing-internal/",
+  "rawArchive": "operational-state.tar.gz",
+  "fileCount": 423,
+  "bytes": 24200862,
+  "files": [
+    {
+      "path": ".briefing-internal/2026-09-14-1400-audit.json",
+      "bytes": 19419,
+      "sha256": "25edcc643f9fb38c2b112e280e68786ed9ae3b8d16deaf8ec1a51eb7fd919396"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-GlobalTechMoon.json",
+      "bytes": 5345,
+      "sha256": "dbf80060df7329a1e4f1754b08938ac0d0013c79374923853c45506f3af9d550"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-HANAchina.json",
+      "bytes": 110810,
+      "sha256": "90b584f57849527dce783f750f9a41a634b2ef0c5f187945e598f640a4719437"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-KISemicon.json",
+      "bytes": 4140,
+      "sha256": "8dcc2052949cde797e386d3c0710a5786e6ce4a735a48c4e3797748349930dd9"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-auto_call.json",
+      "bytes": 27069,
+      "sha256": "79e4c20c0a01af01c7d16118662742a8cddb1476abd001ee97ec7f4293b3b98d"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-auto_revolution.json",
+      "bytes": 10381,
+      "sha256": "3e6bd74428dd3b41b54bad8bb1a96af8f85cb6b1e3be74a0d704256e30a749f8"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-china_kis.json",
+      "bytes": 5569,
+      "sha256": "608f67b11f646ca60548129ccc4d3c3f63c43272560f70cfb5cbac0dc57bfb87"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-chinadagudong.json",
+      "bytes": 14911,
+      "sha256": "eb733595aa4bf8a91be5e80ccaae779fa569ee626c02c035c5e14e9a84c6ae8b"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-joonsungkim.json",
+      "bytes": 12335,
+      "sha256": "e3a3ddcc38ec88579e826a39fa427b55fbd815af1c7d5e78af1c4f42c23b5942"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-kwusa.json",
+      "bytes": 34217,
+      "sha256": "314bac261703ddb54e59e6545afeb7694f065db8476d6954de193cda1b0cb944"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery-checkpoint-merITz_tech.json",
+      "bytes": 41625,
+      "sha256": "cba6dc0622522b22ae79532975a119f0ae68af6662bb4f8e202c01949d811321"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0840-to-23-0840-telegram-recovery.json",
+      "bytes": 274956,
+      "sha256": "8a38bf3b9eb96756a2c5c8a5b6d9a6102ed2944542f62fcfecd5f6bc0a22a8a8"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-0900-checkpoint.json",
+      "bytes": 1493,
+      "sha256": "feb0e6e099c3b388ed51be1a3de3faf32f50e4206512779037d1493f9a27e7d3"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-GlobalTechMoon.json",
+      "bytes": 5041,
+      "sha256": "63b9835ab6b7c8b2f69e8bc476887bb6b3f0e4b081c2044cbdc97acb1eb87dbe"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-HANAchina.json",
+      "bytes": 108070,
+      "sha256": "d30856d55a9909bede26f09b4e958b31c079ec2e7a7fff7ad5f20b5919af0bf2"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-KISemicon.json",
+      "bytes": 3814,
+      "sha256": "e8ec58d897d0934d91b02df0fd78382e9e9e92aa8067414e94d5490a481e394a"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-auto_call.json",
+      "bytes": 25227,
+      "sha256": "53cc6ced0b44e40a81086dad7afe53935ed357b791776bd186ad124f5a5c15e2"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-auto_revolution.json",
+      "bytes": 10055,
+      "sha256": "f61f841de152d69d09348aa3c8ec9b094a4b450a92d16d3b33c9366492c3fd3a"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-china_kis.json",
+      "bytes": 5158,
+      "sha256": "11ea769cf8c58160cf1ec3e5cef47786622d9f36e497211f55e3f9180bf9a6d5"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-chinadagudong.json",
+      "bytes": 14334,
+      "sha256": "f478202ee6d648ab226d52c19aa0b02c269856b28012dd12479a0bf77235da06"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-joonsungkim.json",
+      "bytes": 12009,
+      "sha256": "118ac382801aed1c9b9c61d2358fc05fcaf8892e05a13885e73a3a76c469318a"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-kwusa.json",
+      "bytes": 35258,
+      "sha256": "a74ff682e59bd17fed8b697c0ee5d16c5d6f7e3f4f76db5e38539ac02b0fc8d7"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery-checkpoint-merITz_tech.json",
+      "bytes": 41126,
+      "sha256": "2cb42db6e44be0f5256326342d28d0e9475c9c2d8b23f8810a644cacda86ed35"
+    },
+    {
+      "path": ".briefing-internal/2026-09-21-to-23-telegram-recovery.json",
+      "bytes": 267706,
+      "sha256": "9c227bfda0cfe5f2a318ebd1ae2518faa44d16f5d661046aa6abfed497185714"
+    },
+    {
+      "path": ".briefing-internal/2026-09-22-0900-checkpoint.json",
+      "bytes": 5288,
+      "sha256": "921d35b1a8565dbb0ecded03ed6358929bbe635ab55a76463b87e676223c5bc9"
+    },
+    {
+      "path": ".briefing-internal/2026-09-23-0900-checkpoint.json",
+      "bytes": 2718,
+      "sha256": "26dc10b654fc763681d0949e8b95ef8111842f443ed16e08daf78486782843c3"
+    },
+    {
+      "path": ".briefing-internal/2026-09-23-1400-checkpoint.json",
+      "bytes": 28110,
+      "sha256": "18d1db77c7a2dab34024464ccdc21317115bc316964ba469f9fa1a703ba7c128"
+    },
+    {
+      "path": ".briefing-internal/2026-09-24-0900-checkpoint.json",
+      "bytes": 1451,
+      "sha256": "781759a56efe5c45ed9fdd644e301947dba3b86b532436a8f87c7576279492b9"
+    },
+    {
+      "path": ".briefing-internal/2026-09-25-0900-checkpoint.json",
+      "bytes": 940,
+      "sha256": "0222973232d6ba717025bc15868031c20292201f71a4e4a40eb7d93ab84d594d"
+    },
+    {
+      "path": ".briefing-internal/2026-09-25-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "860ad032b567e3d8d14e98e0710eb9036216b56398dab9222be5b747f9288b77"
+    },
+    {
+      "path": ".briefing-internal/2026-09-25-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "14774cbc8fe05066d04e18fd721a53ecc5232d041144ef9525b6478b1698df87"
+    },
+    {
+      "path": ".briefing-internal/2026-09-25-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "c92cc6c50edd2f9eddde5ad63c23edad1c1611c2ec699db0ed132cd74ddfd664"
+    },
+    {
+      "path": ".briefing-internal/2026-09-25-1400-checkpoint.json",
+      "bytes": 34224,
+      "sha256": "4b9b3486d27131a57ff14d28c266e0ad2d5f9c7b02be02684b22bbf5706eac6a"
+    },
+    {
+      "path": ".briefing-internal/2026-09-26-0900-checkpoint.json",
+      "bytes": 1405,
+      "sha256": "ceff87e6da28d26e3c089b5cfd6417521b9de25fce017b4a5c2f61e62352bc4b"
+    },
+    {
+      "path": ".briefing-internal/2026-09-26-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "ae462872e2b767cca42d89813737ea59aee194137865015aed04d8f5eb5b0123"
+    },
+    {
+      "path": ".briefing-internal/2026-09-26-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "d4980a3a19aa27bbab5888654b7bf9c4cd28ff110b5b2245bf397e29f1cce6ad"
+    },
+    {
+      "path": ".briefing-internal/2026-09-26-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "4de3b04a6777638a15811aa2f82f5ccf90edee20037cb5e7a9f5c3015c47252f"
+    },
+    {
+      "path": ".briefing-internal/2026-09-26-1400-checkpoint.json",
+      "bytes": 31130,
+      "sha256": "b718170883822a848f564af3ce07600ab9b6ee95894cf12fbfbd54f761b145cd"
+    },
+    {
+      "path": ".briefing-internal/2026-09-27-0900-checkpoint.json",
+      "bytes": 6051,
+      "sha256": "c329fb79b1e5f05934c00d7ccadba0273ef5d736337e3035dffdc4a41a18e889"
+    },
+    {
+      "path": ".briefing-internal/2026-09-27-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "f41a276479ae1f8c5474fd964de231262592726164b158a84140d94c29178364"
+    },
+    {
+      "path": ".briefing-internal/2026-09-27-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "da12f12edf024d88ae25188d7091c3db8bbe2cde6797da7faefe6f93790132b5"
+    },
+    {
+      "path": ".briefing-internal/2026-09-27-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "7b694db41f424d705eef927299dc22e09eaf9a2c1d3f1e15bd602fc0b9fd9526"
+    },
+    {
+      "path": ".briefing-internal/2026-09-27-1400-checkpoint.json",
+      "bytes": 27626,
+      "sha256": "cc2a79b3b2c85ef93c15465d729acd7bd798f5f8e5cd6f33ef4f893297dcaa87"
+    },
+    {
+      "path": ".briefing-internal/2026-09-28-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "a5e963a264846a031e4e1fede3412d923103a668bbdf5feb62cbde0dff65078c"
+    },
+    {
+      "path": ".briefing-internal/2026-09-28-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "dad733f698f786ef550fb45bf4c36a035c1f5558c90d71e4e3c101b3c8fce3fe"
+    },
+    {
+      "path": ".briefing-internal/2026-09-28-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "b8c88ea58a3e33e3233c8b4de2bb099e78452a30c5d25415f40996a1616fb683"
+    },
+    {
+      "path": ".briefing-internal/2026-09-28-1400-checkpoint.json",
+      "bytes": 46952,
+      "sha256": "757cab00fb106c87f312d8568e11ca64983015fc37cb0a445968617c4023339c"
+    },
+    {
+      "path": ".briefing-internal/2026-09-29-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "6e9ca9382c2692b271247f8ef00e0bf145094dce0c2a2892b0ea20e9dc6e85d8"
+    },
+    {
+      "path": ".briefing-internal/2026-09-29-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "b0dc823e24ebf610b456908fd660b9911488f900ef1a34ba2e4ec96e79030da3"
+    },
+    {
+      "path": ".briefing-internal/2026-09-29-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "85d5e6b5d20659226b838b33a9a11292b402c1f18b1190b5d65cdfd028239fb9"
+    },
+    {
+      "path": ".briefing-internal/2026-09-29-1400-checkpoint.json",
+      "bytes": 44571,
+      "sha256": "0d70a4e29615e4977bed7c78c046eccaa804366ccc15545a2f2938453465f663"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "211c7ef1e2c060727370825194edf1bb74933d6c2804fb8cab3d137264874941"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "4b8fb16aec33ec8cc0c606ef7652d7cfddf4e6fdc9e0977e10ca3b2421f61d85"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "b60675970523d1a96ef768eb5ef61eecad5c567421ff9816fd01e04cdee859ab"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-checkpoint.json",
+      "bytes": 118908,
+      "sha256": "312e5fb3767cc39fbe8717f54e7909f0e820fc53efc2c64100ba4a0f43f4ad64"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 3974,
+      "sha256": "31b3c2e893bc9ded351c7116087da289ca50fbc903f3ffb16d13eeb1aac4a1ee"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 37603,
+      "sha256": "c398c2bb3f1679eb6420eb816e5aaebd5c7c11fce0b6fc5708d73d23cfaed2b3"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 2530,
+      "sha256": "cba79f28d8aac2fda3948c7893095d9959c9d2978210b6db359794132eac70c9"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 3962,
+      "sha256": "1c6ab18f72a612e64bbab2f0adf97d03d346e6e7979acdf0c3e9f99efafea75e"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 4871,
+      "sha256": "60438dd69ef5ed8d1733e6eb1dbf11760944fff72688eeab91b0429f7181fbbd"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 4465,
+      "sha256": "f1805bbbca0d8a351814db52797fcf1fc6c1e79ecef4a2492d9c97d561835426"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 4882,
+      "sha256": "35de0cd95500e8327ea09202b6f3e2de1906288b5072d592b3577880cca24d00"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 6029,
+      "sha256": "64d6787c5db856b5ce021b260a4d5c13311643697b2e4d8844ef059baa09e8ee"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 24878,
+      "sha256": "f21df6cde502a243c7548ce0e88ce451eaea5239c05052bfce947a42921fb576"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 16183,
+      "sha256": "b2aad7437c191d50ee4993921fdc493561c70b83d4fe4f2fc349bfa88184ac18"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-0900-telegram.json",
+      "bytes": 113499,
+      "sha256": "49931627ff5b3d9e4fa17f9ba07722f3a77713950b9a04fd37bc7955f92fc4e2"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-1400-batch-1-barrier.json",
+      "bytes": 405,
+      "sha256": "ff4141e3570e88040b65cd560fb8018c854ef6987de9c44016f933469c9e6a62"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-1400-batch-2-barrier.json",
+      "bytes": 397,
+      "sha256": "44019f85f74d4ce5befb5de6d3649b229f52fd40cc16b2788d3217040d87a057"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-1400-batch-3-barrier.json",
+      "bytes": 388,
+      "sha256": "f865416b06d5ce7fdaaf94d8c3ed8f2db2cf6cfc9cd2210fd6d43bc47ac1ef59"
+    },
+    {
+      "path": ".briefing-internal/2026-09-30-1400-checkpoint.json",
+      "bytes": 57107,
+      "sha256": "3737290fa8e518e39bbf883b2cf54b8690846f401c316983c4b6c4fb4c120526"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-checkpoint.json",
+      "bytes": 11108,
+      "sha256": "429242610dce43b24c92f0e1039060d56b23afb475752d69f65b6fb75862de03"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 2832,
+      "sha256": "bfd0999c41b16304257b98876d37f0db8b9f6fa52a07d3bc2fdb093547ff45de"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 13140,
+      "sha256": "080094e88de74f22dd533120bfa15ae074462e618b78d452ecb5d816fcc74ff7"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 1829,
+      "sha256": "98c992dd968fc7a40acb8e8598e2b1cb8731c7fb426763ddb5f439115e5feb8b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 2250,
+      "sha256": "f60a5151635a60fe8a810bd49e31c1c5146d71e2d168dd79f33ee9bd6d2f6c97"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "40fa2d3d1d3aaf6a3cca2ee97e3373f32658d084c3d876392adead699860ed0b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "184adf5dc2292fb39ecdfec3201fdb45f4f074469bb5901cde49bf0a9cf37c6d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 22165,
+      "sha256": "24d60773e4495aebd150ad3325e201d2352db17e29cfbaa492d28ed6fc004962"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 4308,
+      "sha256": "4a37fe81cab09bbf745e5c2f162b42602d1ea2730c9c329c5012ef3f276cdba8"
+    },
+    {
+      "path": ".briefing-internal/2026-10-07-1400-telegram.json",
+      "bytes": 51418,
+      "sha256": "0bcd22e9bd37fe20e79a8ffc50e2e5c844bdccdcf67fc8ca3791b9396b95c311"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-audit.json",
+      "bytes": 2816,
+      "sha256": "1e44acb3c649338eed5f3479a3fa8d267bdd48596057bc08c026bc5d7e379890"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "d74f475ccda8b8a39248d37cfeb62c4ce8141e016a801c99f8e4a8b677c08427"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 13824,
+      "sha256": "b9d861cb674f7efc0e439abe1f8b48f9c86db393494da1b48b11414572016647"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "f432275d0886ef10003af6073e7a2a4f48461d2a6976166f658b818446e25b4a"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 776,
+      "sha256": "0bc9b3e1b58cfe2add8f29e3c0c67d854afac923f2d3ea483f080e36b6736d30"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "40fa2d3d1d3aaf6a3cca2ee97e3373f32658d084c3d876392adead699860ed0b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 808,
+      "sha256": "c7fa80e1a3743a4965f3b786d92da4cf5cdb66bc9ec0909887e8c1c0d2e0f834"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 19123,
+      "sha256": "7a74382cf211292a0bd821b8e788f60e2b0e7c9ce5ff05366524befbbb10f4a5"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 8832,
+      "sha256": "c68527aef6525acec3859cf852fc0c59ea42da89ecd3b96ee93b65ac3b2b3672"
+    },
+    {
+      "path": ".briefing-internal/2026-10-08-1400-telegram.json",
+      "bytes": 48637,
+      "sha256": "5fd59dc6e1c4c19c142cc6142d0310903c27051a380a37add1d98e4d8d66f08c"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-audit.json",
+      "bytes": 3895,
+      "sha256": "f0a0c0e517a6738644bfd28d7bd20c7cdbe1ec93f4454a0545a0e9164e0a9b6b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "ac48754b2e738b6963930114472e7694514b9b1a6a6ba5a4c3d186d3905bb03d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 16973,
+      "sha256": "ecd00bc79ab6b1a55c7c9d9dc15c6ac88bbb4ac558b357906f44e8e096ab48c9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "79dda9ca4bba80b6a21e5cb1882e60cf2d5e4b610e638141444cb8b43cc767f9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 776,
+      "sha256": "0bc9b3e1b58cfe2add8f29e3c0c67d854afac923f2d3ea483f080e36b6736d30"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "7cd56d17d5cc9b19bf9d7c2e5d5b17a1e7843f57fa998948cd5a50a5f5bd0918"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 808,
+      "sha256": "c7fa80e1a3743a4965f3b786d92da4cf5cdb66bc9ec0909887e8c1c0d2e0f834"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 726,
+      "sha256": "bbac9e256d9c52d158ffbcbff2a14d124cfa1040d1e149005f08010d749f04d9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 9762,
+      "sha256": "e6aed168b06f61fdb50349b16216e07d54f35a675b65b7d04a4e5d441cb4090c"
+    },
+    {
+      "path": ".briefing-internal/2026-10-09-1400-telegram.json",
+      "bytes": 34331,
+      "sha256": "28bef898ea1d8b4454e3c9a09e40fb9cb54ed772ca05913e10720a6662ab25ad"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-audit.json",
+      "bytes": 1566,
+      "sha256": "467cd289d521ec4400dae6707819dc3fd69d96222f831f8ead811421524d2b34"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-batch-1-barrier.json",
+      "bytes": 200,
+      "sha256": "07e8630c9d5f1bf4f28f226ceabe3f31ddf8f414eb30271d588c445339aa64b5"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-batch-2-barrier.json",
+      "bytes": 194,
+      "sha256": "82675099eba00b20818f8f6743d3b203f42cd4012dc9befb1aa7cd1f654ea0ed"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-batch-3-barrier.json",
+      "bytes": 174,
+      "sha256": "63e4df60f2ec68d5ac259bde41866c2d0969d016358f9579b435176eb1a46f91"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "ac48754b2e738b6963930114472e7694514b9b1a6a6ba5a4c3d186d3905bb03d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 15368,
+      "sha256": "16dc67129c88d862140faf65d5e369a2ed7e64a8df89dfce383dd05ce3d0361f"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "79dda9ca4bba80b6a21e5cb1882e60cf2d5e4b610e638141444cb8b43cc767f9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 776,
+      "sha256": "0bc9b3e1b58cfe2add8f29e3c0c67d854afac923f2d3ea483f080e36b6736d30"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "7cd56d17d5cc9b19bf9d7c2e5d5b17a1e7843f57fa998948cd5a50a5f5bd0918"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 808,
+      "sha256": "c7fa80e1a3743a4965f3b786d92da4cf5cdb66bc9ec0909887e8c1c0d2e0f834"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 726,
+      "sha256": "b178168207172253c7c60ec86bb06b742f81419228a469cc10c417ccc902393c"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 968,
+      "sha256": "9549090d647b28e6b495704c1670487d47d98097f3b1b45a7de7827510b2e3f4"
+    },
+    {
+      "path": ".briefing-internal/2026-10-10-1400-telegram.json",
+      "bytes": 23488,
+      "sha256": "feb7dabfee017c3305c6ec1d31c9cd1ce8517b476d274b759c244945c54f90b9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-audit.json",
+      "bytes": 2051,
+      "sha256": "e16c22513f5a0463f79fd97dd73b438b3ff2fb9c0afa0c5b3fa68b00cdb7e89a"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-batch-1-barrier.json",
+      "bytes": 200,
+      "sha256": "123b9488654cbee7a70c473bf19cac01eb4d3a5bbebc1b2e47f38dcff736ce2d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-batch-2-barrier.json",
+      "bytes": 194,
+      "sha256": "0afe8c5b2045c452a36dc93e149f4f6f6625261c751babfe4127257ea20f70f0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-batch-3-barrier.json",
+      "bytes": 174,
+      "sha256": "f61aa6aecddba7ea02335c5b59bdc8d011f832d6837c4c4262776f915566a06c"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "ac48754b2e738b6963930114472e7694514b9b1a6a6ba5a4c3d186d3905bb03d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 11012,
+      "sha256": "f7e65a03b1e4e19e953ef1a98d37a84c01006ebf2c85f23a8348fe6221b27143"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "79dda9ca4bba80b6a21e5cb1882e60cf2d5e4b610e638141444cb8b43cc767f9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 776,
+      "sha256": "0bc9b3e1b58cfe2add8f29e3c0c67d854afac923f2d3ea483f080e36b6736d30"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "7cd56d17d5cc9b19bf9d7c2e5d5b17a1e7843f57fa998948cd5a50a5f5bd0918"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 808,
+      "sha256": "c7fa80e1a3743a4965f3b786d92da4cf5cdb66bc9ec0909887e8c1c0d2e0f834"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 726,
+      "sha256": "d5394f89eac29e91dac0dba0d5d89f42ff61a9f08ff0c09f508e97efabdfc6b5"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 3705,
+      "sha256": "82a603ccd4e971bdea4e212f01a5b48884efa05600cf410efd0a2e190318e7f3"
+    },
+    {
+      "path": ".briefing-internal/2026-10-11-1400-telegram.json",
+      "bytes": 21865,
+      "sha256": "9ffaf26ce28cbc7583db91cdab83cc594e7e401a6a25dc03a63c5eb4700ff6c3"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-audit.json",
+      "bytes": 2978,
+      "sha256": "152e7786c45c53d8b3a3ee9721f9c6ca6efeeca6e6ac407b42b12ed25a1fc431"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-batch-1-barrier.json",
+      "bytes": 99,
+      "sha256": "0ba3ef986254f3f30965b11e66a9ecc6b2ae454c27bfdd0408d9ca651ef77d09"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-batch-2-barrier.json",
+      "bytes": 99,
+      "sha256": "123ec1a360cd875a5adb2e52cd455b1af0e0750beed5716f3bb397328e6de26b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-batch-3-barrier.json",
+      "bytes": 105,
+      "sha256": "511acfe2f2ff8f79cfa0de517b607b2c4e9e3ff8c773f129343d67c7c41be08b"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-public-validation.json",
+      "bytes": 212,
+      "sha256": "01e799951de7934c148b59de3e8af7b91f0ccdae218c8357aa179ac40dd153a8"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 4619,
+      "sha256": "a20446bca0f7fea04f237d25b70014be04c107e265c3410d72b17d2f037aabe9"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 24390,
+      "sha256": "729c2db22056020bc53efde3b93c0cedd071872ff95aee389e63ea7fb251ac95"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "2b9825c6c4b3b7f046fd5a354d643b54db0a5e5ea1efc09a478039c3efac5293"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 776,
+      "sha256": "300a503a22ad172c2c9bfb577d38606f7d889d6aeeb99bae29093e33b5ca3168"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 953,
+      "sha256": "181b0020fa6f9862cd8bc7a73921ca9821732e7be6150ca9e0275355844c0375"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "733eea5f55c7c35a0ed0fd9e878bbaff93bb6ff3ea1344f5207a273ada2f15e0"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 808,
+      "sha256": "834049123e9c6c920e6323450e463e184dc79b1f9b2590f8b2831bd5319165fe"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 5411,
+      "sha256": "21f629edda6fe845d12b842ac32716bd062354e4ce02a6d10c672010a1f5befb"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 9435,
+      "sha256": "ee47dfb3eccf5e782fa07770d7ec07d972ddc381214d2165e6bf596da1d34f7d"
+    },
+    {
+      "path": ".briefing-internal/2026-10-12-1400-telegram.json",
+      "bytes": 50392,
+      "sha256": "58aefe77eb0f5a6274b0ee791a76ee2cb8bcb136510947bc6efdab01ebb43198"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-audit-supplement.json",
+      "bytes": 19599,
+      "sha256": "38073b1bce26827ca8c8cfcefef4069eb509e7328b56757c1e0a77913a76c79b"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-batch-1-barrier.json",
+      "bytes": 403,
+      "sha256": "f2bdb3541d3dae84938163dc8ef154338aaa8a8b7bdc334f98ac7d0b6fc858f6"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-batch-2-barrier.json",
+      "bytes": 391,
+      "sha256": "b9dcb9cdaf9d319a5baa12b35972694b9e6769340e74ffe86d41e6accfebee06"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-batch-3-barrier.json",
+      "bytes": 371,
+      "sha256": "173666db4a1a8c458e738072d43fac9d0c97e96365060635a7e00a1df0c1e205"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-checkpoint.json",
+      "bytes": 77628,
+      "sha256": "029b07570fc7aaa376d48331f245fe8b057ced25f76522b2422740246a81d755"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-public-validation.json",
+      "bytes": 3267,
+      "sha256": "812286e1995f77ba3181925e58126628489fe9f4f630e2136703f79b989ea46f"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-batch-1-barrier.json",
+      "bytes": 188,
+      "sha256": "5dcad67c546d2e0d99121c22a47086f9fd9cb12a24f0b28dd9becdfcda804281"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-batch-2-barrier.json",
+      "bytes": 176,
+      "sha256": "665a3571811aea7eb821c35f968504b58bd228aab85ad1d73d85691bcbfde7d0"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-batch-3-barrier.json",
+      "bytes": 156,
+      "sha256": "e24478bf092140acc2428a4127990da8aa9ff10968b8fb232006a4bcdc8073d8"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 766,
+      "sha256": "a498e835da61d3da9d023ec3f737439f4803c675eca2e37d00422735bcdc5624"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 19582,
+      "sha256": "533c5fbcdcbabf4b36ec18fe556f20b802438011b2864fedd121f717e02b7a6a"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 1560,
+      "sha256": "0859b12d7352840afe1483b90d9dc724c67081c26278b441fb053bb64afafe76"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 5124,
+      "sha256": "c79adf7496bc4786cfe9f8eb1e52e2a80f0298e1fadc7c3c3d205138654650fb"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 794,
+      "sha256": "0578d1c1047f7508dc86a07329dea70679d9573dd4483ab1b17456c2c5ff29f6"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 1069,
+      "sha256": "c7d8f03578c5e943bce176984752b5aa72e9564ac026ca652f63f582e901a7d9"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 7094,
+      "sha256": "9f2f33d28d2f0c68a8a64ddfdb7f6d473021a3fd3bc0d69f04aa50d2a6cf35bd"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 3103,
+      "sha256": "021f58e7bb2586902156e905c69ccefa99fbf6ed636047018e009f7e2091b112"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 10418,
+      "sha256": "0ee5a91746b858141cab3ef66d7225100c39e2eba2a73c38372d8c0fd47b5466"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-telegram.json",
+      "bytes": 51938,
+      "sha256": "42bfc1d0b31c2c4b50e6db07b596bb50de32965a59c7a3d0dea850c72828ebc9"
+    },
+    {
+      "path": ".briefing-internal/2026-11-19-1400-validate.mjs",
+      "bytes": 6897,
+      "sha256": "f3d22bdb5feb407baec88d363731595f2dca32b45c958cc0ac4bba0dc685109d"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-audit-supplement.json",
+      "bytes": 18449,
+      "sha256": "590551691a736384d9b776ec3984847af67f20f17e87351d8e4a8db9a508b92f"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-batch-1-barrier.json",
+      "bytes": 403,
+      "sha256": "9bf582fa8bde171440c4a12b7727710ebbed89a91c56889111114b69baf27312"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-batch-2-barrier.json",
+      "bytes": 391,
+      "sha256": "4c1511528933de878d9e00bb6d30f8bcd7aa45381ab0e2e8f29fcea75d1216e8"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-batch-3-barrier.json",
+      "bytes": 371,
+      "sha256": "15ae73d8458f6607b0241ca4387ff56cc088ad7f4f54e0fecf8e6ac3c00f5512"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-checkpoint.json",
+      "bytes": 103503,
+      "sha256": "98f9f6b0146814cbbfe21da23081e99c763471e76a2e05eab71881f053fe8fc0"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-public-validation.json",
+      "bytes": 3845,
+      "sha256": "b29ba75ddceb15496b7e26d28bfc82bd4e1b36d65a8a05a34146ff428c5c36ae"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-batch-1-barrier.json",
+      "bytes": 188,
+      "sha256": "ce007325352d6353bdf573779628d7081d3627d45d664f2eb7650705b8318fc2"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-batch-2-barrier.json",
+      "bytes": 176,
+      "sha256": "890c92228416bac6fabd6bbe6475dde298f4494c8a23a735d35897ccf33ac410"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-batch-3-barrier.json",
+      "bytes": 156,
+      "sha256": "73369684de479b24559d7bfe4e011065260c5581b6d33d6761f4bdfece4e840a"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 2183,
+      "sha256": "b6203f88c1732a085b701894d329e98587993a4ec347e50b951a68e8bc60eae7"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 39943,
+      "sha256": "b6f5ffb96ee311adfca235b4669cfda0f170bbac037ea1b610a895347de50472"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 2301,
+      "sha256": "663b05dbb7c414fe4c701a580da4147e1968206b2dbb2bab50947bcd9e765d27"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 5821,
+      "sha256": "20bc209ba0f83a7120f04f97bff61ef4a9bf4d27aacc1c91d532f6a48bd1e0e5"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 2092,
+      "sha256": "3e295ceb79f26756b3312587de6f783c13335df216d01f225b0eeb66a79453c5"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 2488,
+      "sha256": "ac328a5843ff0ee7f4a162a454687ae8b5b3f60961ee68bd1fc38d964e7b2a32"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 834,
+      "sha256": "87025b5af2a6359ee032a25597b1bb1499d09edd7dfecbd64538184958297800"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 8363,
+      "sha256": "46cb0122fdf7a59e10b804bf8a251b2ca5c570fee2461e1e8ab20b7d2fb3f2cc"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 15444,
+      "sha256": "d5c1514d2ca98be6f11405b41fbfdb25d0ad218ad4b20d3570c833522ec46794"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-telegram.json",
+      "bytes": 82485,
+      "sha256": "5d47166f3e7e348ed763c77ab9e6af778c925642d38483ca3d4c18f4340134f7"
+    },
+    {
+      "path": ".briefing-internal/2026-11-23-0900-validate.mjs",
+      "bytes": 8167,
+      "sha256": "73a6347c48c74db4f1921be7ef8e064bc2c1f1aec71adde9cff44e6652af3d5d"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-audit-supplement.json",
+      "bytes": 12008,
+      "sha256": "62e42c83f21fbbadee1b7f9d1b09e3b08512c457a226361f2590ec294a4086bb"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-batch-1-barrier.json",
+      "bytes": 403,
+      "sha256": "99f88e2e247cbcc0e48567e2f1431f4b2ce59bf30e03aa14c743de9de1224e78"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-batch-2-barrier.json",
+      "bytes": 391,
+      "sha256": "5ff0aff6db87416559ab22a43d8ab7be92be6ccec6d15e142eb5c20bcfd90cf5"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-batch-3-barrier.json",
+      "bytes": 371,
+      "sha256": "9d68cf881c13eef0ff2a8ae2fd0a5c8999554f138b7aa5143191f682516f5b24"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-checkpoint.json",
+      "bytes": 116643,
+      "sha256": "40f735c3957019b903f36ebe5bef736d3317945b6301ce833e13346750fb2468"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-public-validation.json",
+      "bytes": 3999,
+      "sha256": "2b09e602517c95c40da0662bd43567658b1ab07a8316d2f862ba982182d43342"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-batch-1-barrier.json",
+      "bytes": 188,
+      "sha256": "41c5374bb15b7f3f130560c3488e621e4c0a3900fc37224b299fb3d2a84cb7e1"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-batch-2-barrier.json",
+      "bytes": 176,
+      "sha256": "a1dedfe2cd818a84b3fbec1201a1a3d40e72fb420ed945dd1f180fdafd0ed781"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-batch-3-barrier.json",
+      "bytes": 156,
+      "sha256": "7f509056daa71b4b2ae7e17fe8b4e1898cacae959b39488edea06e77ba58d4a0"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 2001,
+      "sha256": "fbd11b32a89ba4058b178e53d2dbb1826827f3580de2378b56ca54be7c354eff"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 45048,
+      "sha256": "06c07c2059948f314c7413fb84a84f2c07221a68ae646f21953371a0f731d282"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 6635,
+      "sha256": "a5dcba980b01d60b168e61a1449cfe6cf5f343ec864077871ddbeadab4a09f3c"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 6835,
+      "sha256": "787aadf9ef1d1c9d234cdfd770b1a251777527b282dcadf34c74f65fc447c425"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 756,
+      "sha256": "96845e20aa5a569d7333300d569f66afdc5cbb5bc682ab1ced50d1a2bc6f9071"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 4472,
+      "sha256": "afb91f4f71a737dfa3cfed0b3c4265b51b86fcfad43fb57559d2b7f073bb64c2"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 7948,
+      "sha256": "b35f656b936afb70e5965c1745856aaa9502fb1b6b18e39cd0479a4998a59ee6"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 11795,
+      "sha256": "2cd537da10de33400c9084e6b7a3d72c55bbcebb4ed937e376986c68867afe8c"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 13039,
+      "sha256": "12e5f139b3a555b097851b430fcfcfdf6ec9363274af1401f27b374d6a51630e"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-telegram.json",
+      "bytes": 102165,
+      "sha256": "07882810ac132b00d00cda07ffc74c223c293047ad290777516987d2466895ca"
+    },
+    {
+      "path": ".briefing-internal/2026-11-24-0900-validate.mjs",
+      "bytes": 9185,
+      "sha256": "b61396fdb2fa37d31c44529979b291f9dabc24b5d13a2dc16fc78509975185e7"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 40236,
+      "sha256": "132459a9b51dd43eb632b00662ef91f4cbcf9ddfece804422f49a64879a35f08"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 768,
+      "sha256": "0544e80378cc247e189db74c17223c19a95a0395b127f86d305303f2379a1635"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 2682,
+      "sha256": "9a0f008a09b3736d74962c39521b8a8f69777e8a7923b2f5ffce9899f20b0aec"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 3766,
+      "sha256": "ee5fdbf7c288259b01b6c6060dc39f0a3c7556decea261a5df107d97c542882c"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 11027,
+      "sha256": "ec513d58bf7643c52e2a3dbc7f4f8c7fdc8eedcf69d22bc1988995c68518fc3e"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 5164,
+      "sha256": "282766f6b13f74899ade9292c72125b48ef3cc12316c2f2b7b415186d8c62580"
+    },
+    {
+      "path": ".briefing-internal/20260924-0900-telegram.json",
+      "bytes": 69585,
+      "sha256": "11fcb5261e8a58ec208b4c4eea624680b355341e4a10e3b1ff995e7925b7edd4"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 30781,
+      "sha256": "b21662b0393fde46d45fc6135365be172510507078d3d016a25f88230428390a"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 768,
+      "sha256": "0544e80378cc247e189db74c17223c19a95a0395b127f86d305303f2379a1635"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 752,
+      "sha256": "be83bd5fc731c33cb8b1dc6ae8c46f96c3fa225fc028154360188140158c149d"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 760,
+      "sha256": "1ce5725b959eff919a9a45af80cff47ed2a52100694d72164c54c888b0ce61ae"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 1127,
+      "sha256": "bf3b0e30a6141c552aae8e19c6b0665cbd8bd93917a3ca4e7c7616615cc3619a"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 3758,
+      "sha256": "525e1d936856da548fa4efcb3e57ae995c663a14534f1e9844f19de681179fd4"
+    },
+    {
+      "path": ".briefing-internal/20260925-0900-telegram.json",
+      "bytes": 43564,
+      "sha256": "117cdf51305d58a4a1a98c0adef198f53320313eeae034036d790bf9cc535173"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 20291,
+      "sha256": "13d8106cf476ab52eb1cc95ad58cf97e6683401f75ab9ab611abd054124fc53f"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 812,
+      "sha256": "752f97f1f7bc4f89aa646decb27e04145d32a4c3c1a73c62df80064933a94429"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 730,
+      "sha256": "51f4dc6a270410e5d40c0752d0a2625a7afc71acacc76d0f0960fe6373d685c9"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 1005,
+      "sha256": "3032427a51d5f1802899a0b80b161c41dd11670edc07eee9dc8c80d15d68fdbd"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 726,
+      "sha256": "fdb6547917c83d0ae1bb94cc7e1e9fbb818647ff9e03eaf33b254328eaf19143"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 738,
+      "sha256": "71c411fd772f3b31b195adcf9baafd7f5446dc227a46713f6b8df490b6569faa"
+    },
+    {
+      "path": ".briefing-internal/20260925-1400-telegram.json",
+      "bytes": 29628,
+      "sha256": "b818ad973692bf0c7d7e84034ebbb1e86f6a802019551b93799352627596a276"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 828,
+      "sha256": "464faf5cf45341e7c2376aa18959b36e57ef63303e88f0a02852d33fb67addec"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 20799,
+      "sha256": "d79136bb7601e7541ed79169195b58c3f39d6c552f84cba1f3aa3a21bb8f2f09"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 856,
+      "sha256": "e3454457ea1fa65608682da975425a8db81bcbf19e430daf059dc7e3334d5830"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 812,
+      "sha256": "752f97f1f7bc4f89aa646decb27e04145d32a4c3c1a73c62df80064933a94429"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 904,
+      "sha256": "8b4f92b758201ba8383b0ed0d945b049636d725473cd47eec6d7131db5e64d6d"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 752,
+      "sha256": "be83bd5fc731c33cb8b1dc6ae8c46f96c3fa225fc028154360188140158c149d"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 1402,
+      "sha256": "64e69f313fcb30d774ba350277998d18718decb3517764a201d0cc619eecca36"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 838,
+      "sha256": "51ad92bfcfd270e40ffcb5fbd0e655d3688950851544babb68f78208a8347fa7"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 1466,
+      "sha256": "e50f4b335a6b2ec5bf83b053ba1e2451188387aa33431b19b1a869f6a14b6bea"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 3218,
+      "sha256": "cdd9312def8f5240b70d8265733d74a34debc167f1a842592e24174a97395239"
+    },
+    {
+      "path": ".briefing-internal/20260926-0900-telegram.json",
+      "bytes": 34253,
+      "sha256": "3646a2e2eaf80da01e97ab3a218d66a7f02c6b5a8cfcfac8d7d7d29904c280b2"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 17357,
+      "sha256": "b4d12a4598819dab568dbe362d0650712720b23e47f72fde8658b5d5399034ea"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 768,
+      "sha256": "0544e80378cc247e189db74c17223c19a95a0395b127f86d305303f2379a1635"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 752,
+      "sha256": "be83bd5fc731c33cb8b1dc6ae8c46f96c3fa225fc028154360188140158c149d"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 1027,
+      "sha256": "c9a2d7c0529f8a3740a1a4544336346d736d4cf8f18096174cf9c3b39beeb7dd"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 748,
+      "sha256": "0f35d95b41e569dd508287420f3ab81b13936de884a332ad61085a8dce241dda"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 760,
+      "sha256": "2019b7e063b0b9ad3903419e3813d08b3ba6441cf314e2273f96fea0e0997884"
+    },
+    {
+      "path": ".briefing-internal/20260926-1400-telegram.json",
+      "bytes": 26594,
+      "sha256": "492825edc54142b354297cfe187e31fb06ab5637077115887e45137a30ec2112"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 17605,
+      "sha256": "af00548c1c8c3a8d3468daf5817874165408de8a1d9aadbbcd9a78c4554e1d2e"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 768,
+      "sha256": "0544e80378cc247e189db74c17223c19a95a0395b127f86d305303f2379a1635"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 752,
+      "sha256": "be83bd5fc731c33cb8b1dc6ae8c46f96c3fa225fc028154360188140158c149d"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 2306,
+      "sha256": "846eb222fbe34212669b5a283b7cdcb13e29f54c11d11590f6abdf3875dd19bd"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 748,
+      "sha256": "0f35d95b41e569dd508287420f3ab81b13936de884a332ad61085a8dce241dda"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 760,
+      "sha256": "2019b7e063b0b9ad3903419e3813d08b3ba6441cf314e2273f96fea0e0997884"
+    },
+    {
+      "path": ".briefing-internal/20260927-0900-telegram.json",
+      "bytes": 28065,
+      "sha256": "970ae085fef523685eeceb5c051636aed6fcc0122288941183e0a57e812c0dfe"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "3ce4d9c8420b60c2756f04c2de6e67847f0a0d60aec2b7ca2a62d47dbcce86c9"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 10309,
+      "sha256": "4e9f0ec98d190bf229f5180e39c2028fb0baecde53b7df5a1578f031bb4d2c74"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "98b90cb7e6c2232814c5551faa1bcb6ce53157143a505595de5ec6fc5f9c0cbc"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 768,
+      "sha256": "0544e80378cc247e189db74c17223c19a95a0395b127f86d305303f2379a1635"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "5b7d883874c4204b43df3244916882955c0b4e3d03ec72100536290581d81fe7"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 3119,
+      "sha256": "61066b10dc94bdc10c31b5a81eeae5da08dede167bfa554f6245019646f82225"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 760,
+      "sha256": "116ead301a773b9963f482267755cd4e24a6dd0b33b3cc018e5126fe07ce884f"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "f731674bdfc384b37254f170de4c0d21116d4c0d91a6248c16e89768c5b80d6a"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 748,
+      "sha256": "0f35d95b41e569dd508287420f3ab81b13936de884a332ad61085a8dce241dda"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 2696,
+      "sha256": "1cbaea8a5c27ef72377a7e5ecab8750e007ac9990653cce0b128ee4862a14f22"
+    },
+    {
+      "path": ".briefing-internal/20260927-1400-telegram.json",
+      "bytes": 23282,
+      "sha256": "d0c77b0ac3601a181283ebd79a48ccf92d7e91b633f1c518a670ee33f6180d5f"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 1877,
+      "sha256": "2f57382e7b1835551149404711cab8ef4e6038920bf00179812b777ebc59122d"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 32910,
+      "sha256": "fa99fad22139cedea795728f3024d1d523e8a23b6562aa1e66a7806aa0ac6509"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 2632,
+      "sha256": "05321e7936b6abe6159f19e3864cb98282b06781a91c50326ddce847ba5b213f"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 3956,
+      "sha256": "15d49e3cf42685d82921e62cabbd04e23dfe499f43644f7903b1e3f28e8ed54f"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 6933,
+      "sha256": "b4899b1db8609c4de01862fc47b6ad62692a3c4c531141f4ea533e3e79ba0804"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 1623,
+      "sha256": "b168444500c07581575d1394eda66e0f9766c0f36ae4faec9fa9a4afbb2fc40d"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 738,
+      "sha256": "6ff348c2fa0a83f3b703b8ef05a678e7680cfd8b0a37acd329e322c814afe9c2"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 6971,
+      "sha256": "31f6c8ca503107f88f3f0f74225d9930a09068d9cec12dabdf92d4a7352d60cd"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 11291,
+      "sha256": "392ace31da4e6dd13f7dc916f732bca7635c9a3d3706576337ed3d349e85fc73"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 13499,
+      "sha256": "f722fedce6b20ee24e7f300c7188179561627878a0c080ea7d88ba2dbccc34f1"
+    },
+    {
+      "path": ".briefing-internal/20260928-0900-telegram.json",
+      "bytes": 85668,
+      "sha256": "c2281bdb7c5ad18aea3d5affba258ba401d53dc7316de26ddabf97bb263405f6"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "b035e23df98789c69988591ccef873a32023b5a0cb983ad96cd29358085fa8a8"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 19251,
+      "sha256": "f99c8420732653ff62e4c3a96ee0e1ec8fd0911707c5f0c03522c857ac92fcfd"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "04b763eb788ae7de642df08c1da8665841704a2cf1cdb12ba2492d050a23440a"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 4726,
+      "sha256": "f1f1501bfa3e5b06a98148b7507c6010d9096cb5431014758583527d6a60fe20"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 1415,
+      "sha256": "86dce6f5db50af9595b7ee12aa5aab730bc82303da11675e53b7f48b581edca8"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 2198,
+      "sha256": "bd9941b9609dcfc9c5c8fe9747a2ee016d89a1c4dee4af6984fdb8353ff7d884"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 4058,
+      "sha256": "30aaf2e33f90b88e93ee81a102d1e9b52a7e638541473fc7e2efae9ea4e72576"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "5662df5e71b27f5b56153e4a0b604c79bc4151bfd70b04ff4f00c0b436a3d559"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 5052,
+      "sha256": "49294ef90a0f3f5a9e7d89653566334d7729bfddca499616eb420fe8bfbe96ae"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 824,
+      "sha256": "5c63b0c800b835f94cdc88015e0489214a9654afd6c5e555e8b466d4ac37b099"
+    },
+    {
+      "path": ".briefing-internal/20260928-1400-telegram.json",
+      "bytes": 42270,
+      "sha256": "e121eaf622745e5d82faaf51221e13ed9f569a411684f1ac1ddbf831625d17a6"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 4301,
+      "sha256": "0714e5a1adeb627b7459b6f6b3c4dba158dfcc42d7718f6fb6ae96fbccb8dda1"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-HANAchina.json",
+      "bytes": 36317,
+      "sha256": "863baf339a37b370712f9391784351e800115db84c1ef34008f33e4d927337ea"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-KISemicon.json",
+      "bytes": 3523,
+      "sha256": "03ccd375a1ec8b08b4756eb232f83101d67a9621f4b8de4b784bdbb5a2c41542"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-auto_call.json",
+      "bytes": 3842,
+      "sha256": "c4452ac5e8e23a6465b2a4bf4de23c46d895fcce8522841b5159bae0770199b2"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-auto_revolution.json",
+      "bytes": 3354,
+      "sha256": "49d018018b6ae98ba6a02dc0c5e1a15ff5403905d9e33520be6938dbb28b5527"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-china_kis.json",
+      "bytes": 2956,
+      "sha256": "4ac190d8b39f6f1481ad226842782b81810d4764d79ae897a70d1b782365b70e"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-chinadagudong.json",
+      "bytes": 5162,
+      "sha256": "a8cf9531e00e04a87a0172db24d17b25782bbe8ee8c79408c8890fdfd5366c48"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-joonsungkim.json",
+      "bytes": 6023,
+      "sha256": "97bcadaca33248693a349d51e08c6ca8499f04a75452a064e561ad93180bf761"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-kwusa.json",
+      "bytes": 11130,
+      "sha256": "038f00c188cab2cbefaeae89f7f4f184b8893f40f24ffacd5f9c9530dcbf0f45"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram-checkpoint-merITz_tech.json",
+      "bytes": 16420,
+      "sha256": "12892017cf8bd64f8f0eb675fb664e5cd44f90846026c64dbaab6f43c4b694f1"
+    },
+    {
+      "path": ".briefing-internal/20260929-0900-telegram.json",
+      "bytes": 96898,
+      "sha256": "87db28f0377b1f25b3c68bc5305abb7f29b82873098cef1f78b4ab966523f905"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 3110,
+      "sha256": "b0e89751e372b5d3a91ba596c512d80ca45a67d1b4bc12e48b4b3583a3b9e7d8"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 15751,
+      "sha256": "c82b56bbb3fa2dc8814e8c6009c201c7e55a70235a0c429ad495f8f23fdc80bb"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "f6d6bb535860fb4361b5beaca3b11a65677ddabbcb28191042e1cf2e0296a265"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 8019,
+      "sha256": "00e2680878c2e74d2a4d8976e90784b3e7f7100eb618b75e4294e65baded2300"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 816,
+      "sha256": "f492f9c9932a63aa02881d5f67977f646aec5edb3d243c6926da2f6af7ee76f8"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 1213,
+      "sha256": "526761f24186d613698c64aeb9e5ca9783cc770e2eeff59a11c9bee07ad57e4c"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 776,
+      "sha256": "91aec0f5ff87173f69e12deb22f70b014044ffc20ff28f9053501f0fcffa918c"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 772,
+      "sha256": "b47c08798bce087ea49bef44eff3daca030f7312ab82298544b50bb76b495c2d"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 5025,
+      "sha256": "a8e2d6ecae0fb562bfbf12dcd91699e2f1cb7470be2e8bcdac9258a79acbcac3"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 1516,
+      "sha256": "967fbd4c33587854b4f319bb81ca0fccfa36d7a9a0be8fa391d65b355a83cf2e"
+    },
+    {
+      "path": ".briefing-internal/20260929-1400-telegram.json",
+      "bytes": 39984,
+      "sha256": "3ac58f3f8e121b4d8a4aaf0890b78ad39fecc18f60710375edea6d1ac5f2cc6b"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 740,
+      "sha256": "9e51290cea9e7fc52284ac3db07816f84d9bbede404817f8f98507a0296fdec5"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 19664,
+      "sha256": "c1add1bdc99f76e12cfe3d39a748aaea95576a1791edef52466d0c2a7881c390"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 768,
+      "sha256": "4e3ec638c49195a0531d46acd3c868ffbd8829cfd53bb7171345e2b44cb1c592"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-auto_call.json",
+      "bytes": 8702,
+      "sha256": "b532fe0d96ac6b5176db905ceedf7144614e7df02a26b0ff986afd145d40049e"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-auto_revolution.json",
+      "bytes": 852,
+      "sha256": "9fc529a5cae8ceae480f6170bec9d37a9c5c91b4aef4aee73bce381ebb661af1"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 1529,
+      "sha256": "22ed660a082b03d738b56f5dd3d51b28247d326c3c19b4822f6e406446e46967"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 798,
+      "sha256": "6fe9ae1410a5613927a40da178d28a27a34b1b3eaff5c6d244f8c3c21b2c2fa3"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 734,
+      "sha256": "41042600d84194f25b80b3f2bd1b1cc8fe8a0989fc0c3a33ff5ce284d9aa99aa"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 10786,
+      "sha256": "b9645ce42eb621fe7fb3a7f7ff6b2505688c6f518f09f8202c741f80602f7606"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 5119,
+      "sha256": "239e7dec963d29b8130331afcd2ff89cf1ed804cbdb5982f1d57e7f7dc8350c5"
+    },
+    {
+      "path": ".briefing-internal/20260930-1400-telegram.json",
+      "bytes": 52314,
+      "sha256": "b9944046d337fa4c470b94a691b3d59a06fd56bdaa2dabcae97dbd24bf56e5d8"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-audit.json",
+      "bytes": 7578,
+      "sha256": "02d19028122aa1e82e47bd1f473f62c580ac313aa33a616f905bb07a9c7fe912"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-batch-1-barrier.json",
+      "bytes": 373,
+      "sha256": "a8f682c553c7122bc0b125ff5d4acdf5784b6214822e9392bdaef975eda1e480"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-batch-2-barrier.json",
+      "bytes": 363,
+      "sha256": "0e6e6cc4dd5cd6d4df860b52e7ac027e4abf11ac30e986cb2ddc09cd8958d904"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-batch-3-barrier.json",
+      "bytes": 339,
+      "sha256": "93b99345e0d462f917e11e0bba0cdcfb53c544254cf77b21c0151e79d8ad4092"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-audit.json",
+      "bytes": 6798,
+      "sha256": "fed85157d160329ac8f8371c4a37a881cfabd77a2a68652331d36d686101d373"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-eet-relevant.json",
+      "bytes": 39409,
+      "sha256": "b0b100263c0802962defab37186b8159b0ca09a4c6ffdd93b0743ff0785d7287"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-eet.json",
+      "bytes": 26396,
+      "sha256": "418b9a5e0637984c72bb01a4f0a3d6127d03197cf5c59cabeb961d403b8b63bf"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-ijiwei-fetch-log.json",
+      "bytes": 767,
+      "sha256": "b8d9a697e5bfaa98093836c8cf3a6dfc7f5284654e0b04194a19a3a95e6383a2"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-ijiwei.json",
+      "bytes": 69936,
+      "sha256": "8d6fb16f23cf6e0eaf6c4d069eccd873abb44c71e585651bc3fe797e9b967cd1"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-public-payload.json",
+      "bytes": 7926,
+      "sha256": "351546be68f1424dca0a78d6e7222f453f03b8ecf6d65b8ce3b53f707bf5aecd"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-public-validation.json",
+      "bytes": 279,
+      "sha256": "0a9869f7215698846275f0ad53f6e26d9f256e8de9e7114d0cf5885db9412393"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/20261006-1400-telegram.json",
+      "bytes": 89021,
+      "sha256": "299e3f7c842ef45ed3132c3d390f0aa0a325ad5c3c4074d0bfda8a7f07ee4641"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/eet-a528970.html",
+      "bytes": 173723,
+      "sha256": "4d4482abf56154d3bf5bb56eada3ff74b32f82e7e17bd592670eb66812bda36d"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/eet-mp-20261006.html",
+      "bytes": 155927,
+      "sha256": "4a117929179706a74140aa7c28539bd59d8b96aab670efeba2ddbff27762f781"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-list-manifest.json",
+      "bytes": 623,
+      "sha256": "99a7fe6ca18169328671ae1de35baeb0cfc73631bde3ba9272d1561e72702be3"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/fetch-log.json",
+      "bytes": 1177,
+      "sha256": "b24a2717980d0d777b8735ee2a1e8be78d7bbda88c3eeea32096a68506f93e75"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/omdia-blogs.html",
+      "bytes": 184482,
+      "sha256": "db643a0971d6805b0576ce226ac18599f60597cd58066e0a6083a11f3e4a2b43"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/omdia-pr.html",
+      "bytes": 188127,
+      "sha256": "c2e803fca2962fee4fbf99c26082115a7c37daf0a723b2c1ffccff5cda8a0986"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/semianalysis-archive.html",
+      "bytes": 304751,
+      "sha256": "a8bc848fd96507fae802ef9adcde87e1d40dce1a5c44db5168fb8c8b04070dbe"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/techinsights-blogs.html",
+      "bytes": 131024,
+      "sha256": "76071449a814f010347c5b2151e1f35bace4b905b2f00a5575c48e80209f4bc0"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/techinsights-newsroom.html",
+      "bytes": 91247,
+      "sha256": "3d69745439dc16600c2594981ff5e58ae4f2c76b01ef3ea9affb979e3c3d10ac"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/trendforce-news.html",
+      "bytes": 136624,
+      "sha256": "42a52a870b00c5936ba4f95c898c910df9bf146d6bf44c4d065d74386e3acfca"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/global-lists/trendforce-presscenter.html",
+      "bytes": 232039,
+      "sha256": "bf96a9ceaa6bbda177c12a8483643e29def72f80858901778a28332b12da5c9a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/ijiwei-1115507.html",
+      "bytes": 70818,
+      "sha256": "9da895108ae35c18ad2b9c89d0a3bb607794e53590086f98b958ab9c7db81d7c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/ijiwei-jwnews-20261006",
+      "bytes": 99544,
+      "sha256": "cd79ab672bb207e47621e638598a73df2d6782d6c5bfa8922100afd88813c50d"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/ijiwei-jwnictation-20261006",
+      "bytes": 97283,
+      "sha256": "f9b269d36409a1a0dac1d3fba49802d7c42b16ac44187567b532a1a70b50efce"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/ijiwei-rss-20261006",
+      "bytes": 76413,
+      "sha256": "9087d2251115e46845eabc5e7aa8c4c72bf6cc5888d97409a765bfa074798b62"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/site-live-manifest.json",
+      "bytes": 93,
+      "sha256": "0fef3972a833ea626733e66fb937778c4503b343b57a7cceb42ce8e2ef5e9b1d"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/site-live/fetch-log.json",
+      "bytes": 178,
+      "sha256": "f2256bc98537aeef305eec2220f7f82f4dcd8b8c49a4251769692d3bf6e43345"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/site-live/site-live.html",
+      "bytes": 86473,
+      "sha256": "d83944373e3baf4b945fd4c8f6363dafa7a5d6811a09678b2ec5db7bce43632b"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-list-manifest.json",
+      "bytes": 1321,
+      "sha256": "144e9909b87a990036c698d381d6ab30bfb4822f8db6d520fe7c47df1eb0c0da"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/alibaba.html",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/amd.html",
+      "bytes": 202319,
+      "sha256": "ef0ac2e51a6f6a3eff73b6d358c52a2069546efbd98638cf03718757680bbe1b"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/anthropic.html",
+      "bytes": 426085,
+      "sha256": "022e6f40b70fb59afc91a335532ba867ef73acdd0a6db62b0980160bf4ad390a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/aws.html",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/cxmt.html",
+      "bytes": 35260,
+      "sha256": "18f671ecf50f451bd54c5a208f1f8917675e6c10777c0624309ec2224cc79821"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/fetch-log.json",
+      "bytes": 3028,
+      "sha256": "2b8036d50118713fb2de511ba1ff025b0b13ff76c527dc4e08dd82e9b207217a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/gemini.html",
+      "bytes": 396309,
+      "sha256": "523fe118ad9fb54d7b6a951b20e0f0e420a7be814d4bd880c978ba0f9ce83e64"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/google.html",
+      "bytes": 404846,
+      "sha256": "80b18493125fb539dd877fcbf2219966ead6155936e2ab452e42e04b5f404ec7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/huawei.html",
+      "bytes": 105287,
+      "sha256": "7e90fdb9088522d80261a1b7ad3296fd5367279ae2c8f37bb121eda0af4aadf3"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/kioxia.html",
+      "bytes": 887502,
+      "sha256": "c8d986ae7b7b8a34566b1399ab8da739496ddd0cea851da03a61f3cf4fbf1e94"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/meta.html",
+      "bytes": 203708,
+      "sha256": "71dfd9b03db58e4b579285c61943eddbddb70cc9aeb9171805a40b3ba173460a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/micron.html",
+      "bytes": 273284,
+      "sha256": "0e89541ddbf2dec277a596c031815170289f252f6d6c7cd0592f8ecd6e49c416"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/microsoft.html",
+      "bytes": 264806,
+      "sha256": "bb81d71ac458282a9ab3acbd31195dfb3af6895815c9d2878b98488f53506456"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/nvidia.html",
+      "bytes": 147522,
+      "sha256": "fa9208242b80a9a0b02b389f7c4a349ffb3c3add1b2a883e0f275a3258edeaff"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/openai.html",
+      "bytes": 364357,
+      "sha256": "c61d4d333999e9b4473b8092bc094e89308c2d6a2473671bd4e239e54de9157a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/oracle.html",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/samsung.html",
+      "bytes": 392712,
+      "sha256": "80a4c655b62991488664138773e822a76792f1ab4294a02033dd4c8c36f95a3c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/sandisk.html",
+      "bytes": 9063,
+      "sha256": "686a6e0642416c48c59570776b4c1943b456bd0d811016f6d694ca141c9f23e6"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tech-lists/skhynix.html",
+      "bytes": 152419,
+      "sha256": "9b4b47d7554c2dcea36695856000723a9653ed951f43a6cff6e68d128b5f010c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/autoteamkorea.json",
+      "bytes": 8224,
+      "sha256": "206696807bb2ce6796831b005864f2341502019f943a75f0a5ffdb4f888e4fbc"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/china_kis.json",
+      "bytes": 1086,
+      "sha256": "78e0830750d9f90c8b46e8af6a1cc6d56b4755dcb84cf1370ea9776c4a65665b"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/chinadagudong.json",
+      "bytes": 2576,
+      "sha256": "4e170932dbc2407d1f0e7a0d3b20ef75c305528f216f3c7979f81f3a1331abdc"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/globaltechmoon.json",
+      "bytes": 2579,
+      "sha256": "37330f93290fb39b98bce6a5a4ab6b129463d7d8c9a9fa02196206b787ba1b36"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/hanachina.json",
+      "bytes": 13693,
+      "sha256": "98924ba3656087fcc11e6460bc5ce464b771f16461e4267296e9c4cb3929871a"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/joonsungkim.json",
+      "bytes": 13594,
+      "sha256": "5f4577df938d4b6d63b1d5422901aedf41dcc25763378cc36e824f7ad7a801b4"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/kisemicon.json",
+      "bytes": 3994,
+      "sha256": "77687308fe587178bd21351853347b388710e6af5a59e275745e7f59cc24be98"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/kwusa.json",
+      "bytes": 23144,
+      "sha256": "c46bea627dfe5fc875fcf9647ebbd1d546c5f9f26bf47e637b4b8c69dee031b1"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/telegram-checkpoints/meritz_tech.json",
+      "bytes": 16875,
+      "sha256": "03f6a678b6776f793322c4255a9cb874080d5a1de3eabe9f8007c79cb56fead5"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-archive-2026-10.html",
+      "bytes": 1480467,
+      "sha256": "abb4f945501e0bf4fc242f6eea5430d257d0e51eba8f5df74d6de47a9c10593c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-news-20261006.html",
+      "bytes": 1642400,
+      "sha256": "415062c1ee4fcd92595b37a7498bb07e27b45a3d127db024cb912217fde44737"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected-manifest.json",
+      "bytes": 1385,
+      "sha256": "f296876f504202c3fbf0d03113da8b1c543bc4b396a47a72f8154c165e2f0e5c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/fetch-log.json",
+      "bytes": 1699,
+      "sha256": "822291fffcfa69936b08628ffed35671cdc1295f96442b52dcaecee1f1e92d06"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/tom-amazon-68b.html",
+      "bytes": 2016270,
+      "sha256": "e110e76ad64eaafc481716ef9a28d4b63a0ba553ecefc1df63c793cfad64d82c"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/tom-amazon-secret-pacts.html",
+      "bytes": 1997367,
+      "sha256": "8a6a450e7a5008e6da0c97c74a16012b1b0c1b69fa133eeaad48fc2cc2ed1358"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/tom-anthropic-threat.html",
+      "bytes": 1999715,
+      "sha256": "bfc9742e90f0bf7bdecb255f12d6a110b4c62222a66be734ab431eeb0c1507a0"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/tom-google-finland.html",
+      "bytes": 2028618,
+      "sha256": "9afe3c641ee94257afdf971fd78dff21c8e5cb920e7af3edcd8a42ed531a5a85"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-evidence/tom-selected/tom-openai-safety.html",
+      "bytes": 1995714,
+      "sha256": "b8264ff08c7a374b8fa66c111deaa5a8329536288f273e71e9395adaf0f7a129"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-public-payload.json",
+      "bytes": 7926,
+      "sha256": "351546be68f1424dca0a78d6e7222f453f03b8ecf6d65b8ce3b53f707bf5aecd"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-public-validation.json",
+      "bytes": 279,
+      "sha256": "0a9869f7215698846275f0ad53f6e26d9f256e8de9e7114d0cf5885db9412393"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-GlobalTechMoon.json",
+      "bytes": 2580,
+      "sha256": "c6dd55ac47755354e4776609749b12fb9c8b1cc9dcecb64b25a6529215c174e6"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-HANAchina.json",
+      "bytes": 13694,
+      "sha256": "ecba8f179e682b26595c1a90336b926d59cd3915a4ab5637711a8e3c4bf1be2e"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-KISemicon.json",
+      "bytes": 3995,
+      "sha256": "ae82e0c2cd5004bb689858afee8034c6793c6752373dec71f08514a3f0c88cc9"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-autoteamkorea.json",
+      "bytes": 8225,
+      "sha256": "ee16a847371a47dadb70428f2f8d68ddf73d4d8fe80fb6430a826a23c694053f"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-china_kis.json",
+      "bytes": 1087,
+      "sha256": "bd622cedf3645b6d93827e4b97d48453edca95322c63fb9c0546d76e7146762e"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-chinadagudong.json",
+      "bytes": 2577,
+      "sha256": "36bc5ba67b20fe2b6b105867a212ea37e950e6d17ce2bf538994ab992d83aad1"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-globaltechmoon.json",
+      "bytes": 2580,
+      "sha256": "c6dd55ac47755354e4776609749b12fb9c8b1cc9dcecb64b25a6529215c174e6"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-hanachina.json",
+      "bytes": 13694,
+      "sha256": "ecba8f179e682b26595c1a90336b926d59cd3915a4ab5637711a8e3c4bf1be2e"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-joonsungkim.json",
+      "bytes": 13595,
+      "sha256": "db031dee14cbf69edd376c3ce2bb729c4e1f2a26a58b01945db05700e6d2c000"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-kisemicon.json",
+      "bytes": 3995,
+      "sha256": "ae82e0c2cd5004bb689858afee8034c6793c6752373dec71f08514a3f0c88cc9"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-kwusa.json",
+      "bytes": 23145,
+      "sha256": "a6a96ed7b3a3ca810af395528b600b081b7c895705b39450e32e390167f39b21"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-merITz_tech.json",
+      "bytes": 16876,
+      "sha256": "b4ec4681f4d9c354a2d5a6cb88e7e9015c67f236ca8d9f606a9f3c433704eec7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram-checkpoint-meritz_tech.json",
+      "bytes": 16876,
+      "sha256": "b4ec4681f4d9c354a2d5a6cb88e7e9015c67f236ca8d9f606a9f3c433704eec7"
+    },
+    {
+      "path": ".briefing-internal/20261006-1400-telegram.json",
+      "bytes": 89175,
+      "sha256": "89ddca3a3111e8d0f966741d64165199f29d2e5cfe02c2eba34ff2daa0a6cd51"
+    },
+    {
+      "path": ".briefing-internal/telegram-state.json",
+      "bytes": 13934,
+      "sha256": "a40d724af8d937588d04e2db57380ac9991685c2c2e7f7901d60794599e1e38d"
+    }
+  ],
+  "note": "The raw operational-state archive is a byte-for-byte copy of every tracked file under .briefing-internal/."
+}

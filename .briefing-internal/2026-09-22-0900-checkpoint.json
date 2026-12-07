@@ -1,0 +1,38 @@
+{
+  "snapshot": "2026-09-22-0900",
+  "window_kst": "2026-09-21 14:00~2026-09-22 08:40",
+  "collector_version": "4.4.2",
+  "telegram_total": 10,
+  "terminal_totals": {
+    "DIRECT_LIVE": 5,
+    "POST_LIVE": 0,
+    "FALLBACK_LIVE": 0,
+    "CORROBORATED_LIVE": 0,
+    "STALE_WARNING": 4,
+    "BLOCKED": 1
+  },
+  "assert_total": 10,
+  "external_discovery_calls": 0,
+  "channels": [
+    {"batch":1,"handle":"kwusa","preferred_path":"direct","direct_root":"fresh","preview":"not_needed","saved_cursor":"retained","tip_discovery":"direct chronology","newest_in_window":"confirmed","pre_window_boundary":"confirmed","unresolved_gaps":[],"attempts":{"direct":1},"external_calls":0,"terminal_state":"DIRECT_LIVE","no_new_item":false,"selected_published":0},
+    {"batch":1,"handle":"chinadagudong","preferred_path":"direct","direct_root":"stale chronology","preview":"no fresher tip","saved_cursor":"retained","tip_discovery":"root anchor","newest_in_window":null,"pre_window_boundary":"confirmed","unresolved_gaps":["current tip not proven"],"attempts":{"direct":1,"preview":1},"external_calls":0,"terminal_state":"STALE_WARNING","no_new_item":false,"selected_published":0},
+    {"batch":1,"handle":"merITz_tech","preferred_path":"direct","direct_root":"fresh","preview":"not_needed","saved_cursor":"advanced","tip_discovery":"direct chronology","newest_in_window":"confirmed","pre_window_boundary":"confirmed","unresolved_gaps":[],"attempts":{"direct":1},"external_calls":0,"terminal_state":"DIRECT_LIVE","no_new_item":false,"selected_published":1},
+    {"batch":1,"handle":"china_kis","preferred_path":"direct","direct_root":"fresh","preview":"not_needed","saved_cursor":"advanced","tip_discovery":"direct chronology","newest_in_window":"confirmed","pre_window_boundary":"confirmed","unresolved_gaps":[],"attempts":{"direct":1},"external_calls":0,"terminal_state":"DIRECT_LIVE","no_new_item":false,"selected_published":0},
+    {"batch":2,"handle":"GlobalTechMoon","preferred_path":"direct","direct_root":"stale at 2026-09-18","preview":"no fresher tip","saved_cursor":"retained","tip_discovery":"root anchor","newest_in_window":null,"pre_window_boundary":"confirmed","unresolved_gaps":["current tip not proven"],"attempts":{"direct":1,"preview":1},"external_calls":0,"terminal_state":"STALE_WARNING","no_new_item":false,"selected_published":0},
+    {"batch":2,"handle":"auto_revolution","preferred_path":"official_mirror","direct_root":"unavailable","preview":"unavailable","saved_cursor":"retained","tip_discovery":"original plus official mirror attempted","newest_in_window":null,"pre_window_boundary":null,"unresolved_gaps":["original and official-mirror chronology unavailable"],"attempts":{"direct":1,"preview":1,"official_mirror":1},"external_calls":0,"terminal_state":"BLOCKED","no_new_item":false,"selected_published":0},
+    {"batch":2,"handle":"KISemicon","preferred_path":"direct","direct_root":"stale at 2026-09-16","preview":"no fresher tip","saved_cursor":"retained","tip_discovery":"root anchor","newest_in_window":null,"pre_window_boundary":"confirmed","unresolved_gaps":["current tip not proven"],"attempts":{"direct":1,"preview":1},"external_calls":0,"terminal_state":"STALE_WARNING","no_new_item":false,"selected_published":0},
+    {"batch":3,"handle":"joonsungkim","preferred_path":"direct","direct_root":"fresh","preview":"not_needed","saved_cursor":"advanced","tip_discovery":"direct chronology","newest_in_window":"confirmed","pre_window_boundary":"confirmed","unresolved_gaps":[],"attempts":{"direct":1},"external_calls":0,"terminal_state":"DIRECT_LIVE","no_new_item":false,"selected_published":0},
+    {"batch":3,"handle":"auto_call","preferred_path":"landing_preview","direct_root":"unavailable","preview":"stale at 2026-09-11","saved_cursor":"retained","tip_discovery":"landing to preview","newest_in_window":null,"pre_window_boundary":"confirmed","unresolved_gaps":["current tip not proven"],"attempts":{"direct":1,"landing_preview":1},"external_calls":0,"terminal_state":"STALE_WARNING","no_new_item":false,"selected_published":0},
+    {"batch":3,"handle":"HANAchina","preferred_path":"direct","direct_root":"fresh","preview":"not_needed","saved_cursor":"advanced","tip_discovery":"direct chronology","newest_in_window":"confirmed","pre_window_boundary":"confirmed","unresolved_gaps":[],"attempts":{"direct":1},"external_calls":0,"terminal_state":"DIRECT_LIVE","no_new_item":false,"selected_published":0}
+  ],
+  "global_research": {
+    "TrendForce":{"raw":0,"in_window":0,"body_verified":0,"relevant":0,"selected":0,"status":"COVERAGE_OK_0"},
+    "Omdia":{"raw":0,"in_window":0,"body_verified":0,"relevant":0,"selected":0,"status":"COVERAGE_OK_0"},
+    "SemiAnalysis":{"raw":0,"in_window":0,"body_verified":0,"relevant":0,"selected":0,"status":"COVERAGE_OK_0"},
+    "TechInsights":{"raw":0,"in_window":0,"body_verified":0,"relevant":0,"selected":0,"status":"COVERAGE_OK_0"},
+    "Tom's Hardware":{"raw":0,"in_window":0,"body_verified":0,"relevant":0,"selected":0,"status":"COVERAGE_OK_0"}
+  },
+  "tech_blog": {"published":0,"status":"PARTIAL","reason":"No in-window first-party article with complete body/time proof; some dynamic timelines remained incomplete"},
+  "public_counts":{"main":3,"global":0,"tech_blog":0},
+  "public_sanitization":{"forbidden_hits":0}
+}

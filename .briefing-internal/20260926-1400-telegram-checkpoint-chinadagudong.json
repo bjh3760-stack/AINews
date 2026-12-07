@@ -1,0 +1,41 @@
+{
+  "handle": "chinadagudong",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/chinadagudong",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4267,
+      "published": "2026-09-26T02:03:32+00:00",
+      "text": "https://www.yna.co.kr/view/AKR20260926005800071",
+      "external_links": [
+        "https://www.yna.co.kr/view/AKR20260926005800071"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4248,
+    "published": "2026-09-17T10:34:57+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4267,
+  "last_processed_timestamp": "2026-09-26T02:03:32+00:00",
+  "latest_in_window_id": 4267,
+  "latest_in_window_timestamp": "2026-09-26T02:03:32+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4267,
+    "published": "2026-09-26T02:03:32+00:00"
+  },
+  "latest_confirmed_id": 4267,
+  "latest_confirmed_timestamp": "2026-09-26T02:03:32+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

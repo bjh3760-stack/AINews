@@ -1,0 +1,295 @@
+{
+  "content_ready": true,
+  "deduplication": {
+    "status": "72H_COMPARE_SKIPPED_NO_LEDGER",
+    "semantic_72h_comparison_passed": false,
+    "exact_archive_url_title_checked": true,
+    "accessible_archive_semantic_review": true,
+    "excluded_as_archive_semantic_duplicate": [
+      "Micron accelerates HBM expansion in Singapore and Taiwan"
+    ],
+    "material_update_retained": [
+      "Samsung to Quintuple AI Data Center NAND Output at Xi'an Plant"
+    ]
+  },
+  "main_news_source_audit": [
+    {
+      "source": "EET China",
+      "official_url": "https://www.eet-china.com/mp",
+      "latest_observed_item": "芯报丨AI抛售潮来袭，新兴市场股票势将抹去2026年全部涨幅",
+      "publisher_date_time": "2026-11-23 20:30 Asia/Shanghai / 2026-11-23 21:30 KST",
+      "canonical_body_opened": true,
+      "in_window_verified_count": 1,
+      "published_count": 0,
+      "status": "PARTIAL_LISTING_BOUNDARY_NOT_FULLY_ESTABLISHED"
+    },
+    {
+      "source": "Ijiwei",
+      "official_url": "https://www.ijiwei.com/jwnews ; https://www.ijiwei.com/jwnictation ; https://www.laoyaoba.com/api/rss/hbb",
+      "latest_observed_item": "集微咨询发布《AI产业系列报告之ASIC芯片（2026）》：出货增速近GPU三倍，ASIC掀起算力补位战",
+      "publisher_date_time": "확인 불가 (listing relative age was not accepted as publisher-time proof)",
+      "canonical_body_opened": false,
+      "in_window_verified_count": 0,
+      "published_count": 0,
+      "status": "PARTIAL_FRESH_PUBLISHER_TIME_NOT_ESTABLISHED"
+    },
+    {
+      "source": "Tom's Hardware",
+      "official_url": "https://www.tomshardware.com/news/archive",
+      "latest_observed_item": "Homelabber's $3,500 build straps four 32GB Nvidia V100s to a Lenovo mini PC for 128GB of VRAM",
+      "publisher_date_time": "2026-11-23 (date only)",
+      "canonical_body_opened": false,
+      "in_window_verified_count": 0,
+      "published_count": 0,
+      "status": "PARTIAL_TIME_WINDOW_AMBIGUOUS"
+    },
+    {
+      "source": "DigiTimes",
+      "official_url": "https://www.digitimes.com/calendar.php?d=7d",
+      "latest_observed_item": "Chip prices set to rise through 2027, driving semiconductor growth",
+      "publisher_date_time": "2026-11-23 16:59 Asia/Taipei / 2026-11-23 17:59 KST (publisher listing)",
+      "canonical_body_opened": false,
+      "in_window_verified_count": 0,
+      "published_count": 0,
+      "status": "BLOCKED_HTTP_403_UNUSUAL_TRAFFIC"
+    },
+    {
+      "source": "EETimes Taiwan",
+      "official_url": "https://www.eettaiwan.com/news/",
+      "latest_observed_item": "InstAI 亮相 Meet Taipei 2026 以 Studio 推進客製視覺 AI 開發平台化",
+      "publisher_date_time": "2026-11-23 (date only)",
+      "canonical_body_opened": true,
+      "in_window_verified_count": 0,
+      "published_count": 0,
+      "status": "PARTIAL_TIME_WINDOW_AMBIGUOUS"
+    },
+    {
+      "source": "TechNews Taiwan",
+      "official_url": "https://cdn.technews.tw/",
+      "latest_observed_item": "확인 불가",
+      "publisher_date_time": "확인 불가",
+      "canonical_body_opened": false,
+      "in_window_verified_count": 0,
+      "published_count": 0,
+      "status": "PARTIAL_STALE_REQUIRED_SURFACE"
+    }
+  ],
+  "tech_blog_source_audit": [
+    {
+      "source": "Samsung Semiconductor",
+      "official_url": "https://semiconductor.samsung.com/news-events/tech-blog/",
+      "latest_observed_item": "Rethinking System Memory for the Agentic AI Era with SOCAMM2",
+      "publisher_date_time": "2026-11-19 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "SK hynix",
+      "official_url": "https://news.skhynix.com/en/category/tech-and-ai/",
+      "latest_observed_item": "‘Building the Future AI Ecosystem Around Memory’: SK hynix Presents Its Technology Vision at Supercomputing 2026",
+      "publisher_date_time": "2026-11-20 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "Micron",
+      "official_url": "https://www.micron.com/about/blog",
+      "latest_observed_item": "AI keeps evolving. Can your laptop keep up?",
+      "publisher_date_time": "2026-11-17T23:43:00+05:30 / 2026-11-18 03:13 KST",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "CXMT",
+      "official_url": "https://www.cxmt.com/en/news.html",
+      "latest_observed_item": "CXMT Announces Mass Production of 5th-Generation DRAM Technology Platform",
+      "publisher_date_time": "2026-09-20 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "Kioxia",
+      "official_url": "https://www.kioxia.com/en-jp/news.html",
+      "latest_observed_item": "Updated overall Sustainability pages.",
+      "publisher_date_time": "2026-11-19 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "Sandisk",
+      "official_url": "https://www.sandisk.com/company/newsroom",
+      "latest_observed_item": "Sandisk Announces Participation in Investor Conferences",
+      "publisher_date_time": "2026-11-16T08:00:00Z / 2026-11-16 17:00 KST",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    }
+  ],
+  "global_research_source_audit": [
+    {
+      "source": "TrendForce",
+      "official_url": "https://www.trendforce.com/news/",
+      "latest_observed_item": "[News] Tesla Cuts AI4.5 Memory from 32GB to 24GB amid Soaring Costs; AI5 Reserved for Optimus",
+      "publisher_date_time": "2026-11-23 (date only)",
+      "verified_in_scope_count": 2,
+      "status": "COVERAGE_OK_2"
+    },
+    {
+      "source": "Omdia",
+      "official_url": "https://omdia.tech.informa.com/pr ; https://omdia.tech.informa.com/blogs",
+      "latest_observed_item": "Baidu World 2026 highlights the shift toward organization-level AI",
+      "publisher_date_time": "2026-11-20 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "SemiAnalysis",
+      "official_url": "https://newsletter.semianalysis.com/archive",
+      "latest_observed_item": "Nvidia and the World Without Jensen",
+      "publisher_date_time": "2026-11-12 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    },
+    {
+      "source": "TechInsights",
+      "official_url": "https://www.techinsights.com/about-techinsights/overview/newsroom ; https://www.techinsights.com/resources/blogs",
+      "latest_observed_item": "Meta’s Distributed AI Infrastructure: Connecting Data Center Fabrics for AI Training",
+      "publisher_date_time": "2026-11-17 (date only)",
+      "verified_in_scope_count": 0,
+      "status": "COVERAGE_OK_0"
+    }
+  ],
+  "main_news_top_candidates": {
+    "일반": [
+      {
+        "rank": 1,
+        "headline": "Microsoft가 Azure lab에서 첫 AMD Helios workload 검증을 시작했음",
+        "source": "AMD",
+        "publisher_time": "2026-11-23 (publisher date)",
+        "score": 90,
+        "reason": "rack-scale AI compute의 실제 workload 검증과 cloud 배포계획이 확인됐음",
+        "published_top5": true
+      },
+      {
+        "rank": 2,
+        "headline": "Applied Digital이 150MW·18년 규모 AI data-center 임대계약을 체결했음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-23 22:52 KST",
+        "score": 86,
+        "reason": "150MW capacity와 장기 hyperscaler deployment commitment가 구체화됐음",
+        "published_top5": true
+      },
+      {
+        "rank": 3,
+        "headline": "Amazon이 Decart의 AI chip 최적화 기술과 연구인력을 인수하기로 했음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-24 00:33 KST",
+        "score": 81,
+        "reason": "multi-chip inference optimization과 custom silicon deployment 역량을 직접 확보했음",
+        "published_top5": true
+      },
+      {
+        "rank": 4,
+        "headline": "Anthropic이 PR 수정·승인을 자동화하는 Claude Ship을 공개했음",
+        "source": "Claude by Anthropic",
+        "publisher_time": "2026-11-23 (publisher date)",
+        "score": 78,
+        "reason": "coding agent가 review·fix·approval까지 deployment workflow를 확장했음",
+        "published_top5": true
+      },
+      {
+        "rank": 5,
+        "headline": "NVIDIA 이사회가 Jensen Huang을 CEO로 복귀시켰음",
+        "source": "Reuters",
+        "publisher_time": "2026-11-23 (publisher date; Telegram-owned post confirmed 2026-11-24 08:00 KST)",
+        "score": 63,
+        "reason": "AI accelerator leader의 governance change지만 기술·배포정보는 제한적이어서 낮게 평가했음",
+        "published_top5": true
+      }
+    ],
+    "China": [
+      {
+        "rank": 1,
+        "headline": "Samsung이 Xi’an의 AI data-center용 V9 NAND 생산능력을 5배 이상 늘릴 계획임",
+        "source": "Seoul Economic Daily",
+        "publisher_time": "2026-11-23 17:11 KST",
+        "score": 96,
+        "reason": "286-layer V9·eSSD와 월 5만~6만장 ramp 수치가 확인된 storage material update임",
+        "published_top5": true
+      },
+      {
+        "rank": 2,
+        "headline": "일부 NVIDIA server 공급사가 신규 미국규제 뒤 Southeast Asia 출하를 중단한 것으로 전해졌음",
+        "source": "DigiTimes",
+        "publisher_time": "2026-11-23 09:50 Asia/Taipei / 2026-11-23 10:50 KST listing; Telegram-owned post confirmed 2026-11-24 06:54 KST",
+        "score": 87,
+        "reason": "export rule이 AI server 물류와 China의 제3국 compute access에 즉시 영향을 줬음",
+        "published_top5": true
+      },
+      {
+        "rank": 3,
+        "headline": "China AI 공급망이 supernode로 단일 chip 성능제약을 보완하려는 움직임을 확대하고 있음",
+        "source": "Shanghai Securities News",
+        "publisher_time": "Telegram-owned post confirmed 2026-11-24 07:32 KST",
+        "score": 78,
+        "reason": "foundry 규제와 domestic supernode architecture의 직접적 공급망 대응이 확인됐음",
+        "published_top5": true
+      }
+    ],
+    "Physical AI/Automotive": []
+  },
+  "candidate_counts": {
+    "일반": 5,
+    "China": 3,
+    "Physical AI/Automotive": 0
+  },
+  "retry_log": [
+    {
+      "timestamp_kst": "2026-11-24T08:40:17+09:00",
+      "endpoint": "scripts/telegram-public-collector.py",
+      "attempt": 1,
+      "result": "SUCCESS_9_OF_9_TERMINAL_COVERAGE"
+    },
+    {
+      "timestamp_kst": "2026-11-24T08:49:48+09:00",
+      "endpoint": "https://www.digitimes.com/calendar.php?d=7d",
+      "attempt": 1,
+      "result": "NON_RETRYABLE_HTTP_403_BLOCKED"
+    },
+    {
+      "timestamp_kst": "exact second unavailable; before 2026-11-24T08:54:04+09:00",
+      "endpoint": "node .briefing-internal/2026-11-24-0900-validate.mjs",
+      "attempt": 1,
+      "result": "DEPENDENCY_MISSING_VITE"
+    },
+    {
+      "timestamp_kst": "exact second unavailable; before 2026-11-24T08:54:04+09:00",
+      "endpoint": "npm run install:ci",
+      "attempt": 1,
+      "result": "SUCCESS"
+    },
+    {
+      "timestamp_kst": "2026-11-24T08:54:18+09:00",
+      "endpoint": "node .briefing-internal/2026-11-24-0900-validate.mjs",
+      "attempt": 2,
+      "result": "SUCCESS_READY_TO_BUILD"
+    },
+    {
+      "timestamp_kst": "2026-11-24T08:54:31+09:00",
+      "endpoint": "npm test",
+      "attempt": 1,
+      "result": "SUCCESS_BUILD_AND_40_TESTS"
+    },
+    {
+      "timestamp_kst": "exact second unavailable; before 2026-11-24T08:57:03+09:00",
+      "endpoint": "git fetch origin main",
+      "attempt": 1,
+      "result": "AUTH_TOKEN_EXPIRED_HTTP_403"
+    },
+    {
+      "timestamp_kst": "2026-11-24T08:57:03+09:00",
+      "endpoint": "git fetch origin main after same-Site credential reacquisition",
+      "attempt": 2,
+      "result": "SUCCESS_REMOTE_HEAD_MATCH_D16840544E668CB499B16E51177D8716A3D7F33B"
+    }
+  ]
+}

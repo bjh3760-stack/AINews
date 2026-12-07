@@ -1,0 +1,54 @@
+{
+  "handle": "auto_call",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_call",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 5643,
+      "published": "2026-09-29T22:27:02+00:00",
+      "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] HMC Auto News (26.09.30) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call 1. 국내뉴스 ▶️ \"\"광주 다음은 우리\"\"…제2 자율주행 실증도시 노리는 지자체들(지디넷코리아) -  울산·부산·대구 적극 준비…인천·세종·서울시도 참여 검토 -   https://buly.kr/A48NQqE ▶️ 현대차그룹, 실리콘밸리서 '테크 인재 포럼' 성료…총 380명 참가(지디넷코리아) -  AI·로보틱스·자율주행 6개 분야 세션…현장 면접·커리어 상담 운영 -   https://buly.kr/5qABtGd ▶️ 기아, 유럽서 현대차보다 많은 '판매 질주'…미국선 역대 최다 기록(뉴시스) -  유럽 EV2·EV3 엔트리 전기차 전략 효과 -   https://buly.kr/6ijynLn ▶️ LG이노텍, 자율차 직접 운행…센싱 솔루션 고도화 전략(지디넷코리아) -  美어플라이드 인튜이션과 한국서 플릿 운영...2028년까지 20대 운영 -   https://buly.kr/1n6lKVq ▶️ 한국타이어, 북미 레이싱 무대 넓힌다…레이싱 아메리카에 5년 독점 공급(지디넷코리아) -  2027년부터 트랜스 암·인터내셔널 GT 등 주요 시리즈 타이어·기술 지원 -   https://buly.kr/1n6lKWL ▶️ 뉴빌리티, 하이브리드 휴머노이드 '빌리' 공개…\"\"현장 투입해 데이터 쌓는다\"\"(지디넷코리아) -  식품·정밀제조·물류·교통복합단지 4개 분야 PoC 추진…CJ제일제당과 연내 실증 -   https://buly.kr/HHfReJp 2.해외뉴스 ▶️ 전기차 대신 휘발유차 사라…트럼프 행정부, 연비규제 대폭 완화(연합뉴스) -  '갤런당 50.4마일→34.9마일' 새 기준 확정…\"\"신차비용 1천300달러 절감\"\" -   https://buly.kr/58V9y20 ▶️ 동남아 3국, 전기차 자국생산 비중 높인다(한국경제) -  배터리 등 공급망 규제 강화 -   https://buly.kr/G3G8mcZ ▶️ 테슬라, 전기트럭 세미 '생산라인' 완전 자동화 추진(더구루) -  제로 휴먼 터치 포인트 구현 목표 제시 -   https://buly.kr/GkvAhuN ▶️ 美 타이어 관세 장벽 낮아지나…한국·금호·넥센타이어 3사, 가격 경쟁력 '반전 기회'(더구루) -  美 상무부·ITC, 韓 승용차·경트럭용 타이어 관세 존폐 병행 심사 -   https://buly.kr/74ZUl39 ▶️ 중국 지방정부, 자동차 구매보조금 재도입(KAMA) ▶️ Honda, 오하이오 주정부와 하이브리드차 공장 건설 협의 중(KAMA) ▶️ Renault, 스페인에 6억유로 투자 계획(KAMA) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call   *컴플라이언스 검 필",
+      "external_links": [
+        "https://buly.kr/A48NQqE",
+        "https://buly.kr/5qABtGd",
+        "https://buly.kr/6ijynLn",
+        "https://buly.kr/1n6lKVq",
+        "https://buly.kr/1n6lKWL",
+        "https://buly.kr/HHfReJp",
+        "https://buly.kr/58V9y20",
+        "https://buly.kr/G3G8mcZ",
+        "https://buly.kr/GkvAhuN",
+        "https://buly.kr/74ZUl39"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 5623,
+    "published": "2026-09-16T23:52:44+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      5632,
+      5632
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 5643,
+  "last_processed_timestamp": "2026-09-29T22:27:02+00:00",
+  "latest_in_window_id": 5643,
+  "latest_in_window_timestamp": "2026-09-29T22:27:02+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 5643,
+    "published": "2026-09-29T22:27:02+00:00"
+  },
+  "latest_confirmed_id": 5643,
+  "latest_confirmed_timestamp": "2026-09-29T22:27:02+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

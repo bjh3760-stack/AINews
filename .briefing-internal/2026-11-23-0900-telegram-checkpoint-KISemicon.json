@@ -1,0 +1,45 @@
+{
+  "handle": "KISemicon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/KISemicon",
+      "attempts": [
+        "1:2026-11-23T08:40:40+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4830,
+      "published": "2026-11-22T21:50:40+00:00",
+      "text": "[한투증권 Tech Team] Tech Daily (Nov 23 2026) ● Daily News Clipping ▶️  삼성전자, 2027~2029년 메모리 Capa 대부분을 계약 물량에 배정해 사실상 완판. 일부 고객은 2031년까지 공급 계약 요청 (WCCF Tech) <  https://vo.la/vGvONuu  > ▶️  SK하이닉스, 키옥시아 투자법인 전환사채 주식 전환…지분 14.1% 간접 보유 (전자신문) <  https://vo.la/VzFwG8R  > ▶️  엔비디아 Vera Rubin NVL72 시스템, 마이크로소프트 애저 데이터센터에서 가동 시작 (WCCF Tech) <  https://vo.la/5MRrcCG  > ▶️  대만 노사갈등 겪는 마이크론…싱가포르 HBM 공장은 '순항' (Zdnet) <  https://vo.la/P0Cqtcm  > ▶️  FT “TSMC, 中 첨단 칩 출하 중단 통보”…美 '우회 수출 원천 봉쇄' 여파 (전자신문) <  https://vo.la/F9Ypw4F  > ▶️  중국 CSP의 2027년 eSSD 주문 축소가 북미향 수요 증가분을 웃돌며 1분기 NAND 계약 가격이 전분기 대비 0~5% 하락 전망. 2분기부터 전 제품군이 하락 사이클에 진입하고 연중 낙폭이 커질 가능성 (Trendforce) <  https://vo.la/h82yCkI  > 텔레그램 채널:  https://t.me/KISemicon",
+      "external_links": [
+        "https://vo.la/vGvONuu",
+        "https://vo.la/VzFwG8R",
+        "https://vo.la/5MRrcCG",
+        "https://vo.la/P0Cqtcm",
+        "https://vo.la/F9Ypw4F",
+        "https://vo.la/h82yCkI"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4811,
+    "published": "2026-11-15T21:58:00+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4830,
+  "last_processed_timestamp": "2026-11-22T21:50:40+00:00",
+  "latest_in_window_id": 4830,
+  "latest_in_window_timestamp": "2026-11-22T21:50:40+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4830,
+    "published": "2026-11-22T21:50:40+00:00"
+  },
+  "latest_confirmed_id": 4830,
+  "latest_confirmed_timestamp": "2026-11-22T21:50:40+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

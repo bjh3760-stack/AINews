@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amazon-ends-secret-data-center-pacts-and-pledges-usd1-billion-to-host-towns-aws-promises-30-000-home-efficiency-retrofits-amid-100-proposed-bans",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 1997367,
+    "elapsed_s": 0.29
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/google-ai-data-center-project-investigated-after-420-football-fields-of-finnish-forest-razed-trees-were-removed-before-a-mandatory-environmental-impact-assessment-say-reports",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 2028618,
+    "elapsed_s": 0.938
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/former-openai-safety-employee-says-companys-safety-culture-is-broken-exits-company-after-failed-kill-switch-and-july-huggingface-hack",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 1995714,
+    "elapsed_s": 0.3
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-reports-florida-womans-claude-diary-threat-to-shoot-up-sheriffs-office-felony-charge-follows-its-at-least-the-third-such-conversation-to-reach-police-since-august",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 1999715,
+    "elapsed_s": 0.301
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-warns-usd68-billion-in-blocked-data-centers-threatens-us-ai-lead-aws-ceo-decries-100-proposed-bans-pledges-usd1b-community-fund",
+    "attempt": 1,
+    "result": "OK",
+    "status": 200,
+    "bytes": 2016270,
+    "elapsed_s": 0.204
+  }
+]

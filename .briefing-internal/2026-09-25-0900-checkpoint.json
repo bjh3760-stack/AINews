@@ -1,0 +1,37 @@
+{
+  "run_id": "2026-09-25-0900",
+  "window": {
+    "start": "2026-09-24T14:00:00+09:00",
+    "end": "2026-09-25T08:40:00+09:00"
+  },
+  "source_order": ["GLOBAL_RESEARCH", "TECH_BLOG", "TELEGRAM"],
+  "global_research": {
+    "TrendForce": "COVERAGE_OK_0",
+    "Omdia": "TIMELINE_PARTIAL_0",
+    "SemiAnalysis": "COVERAGE_OK_0",
+    "TechInsights": "COVERAGE_OK_0"
+  },
+  "tech_blog": {
+    "sources_checked": 19,
+    "published": 0,
+    "result": "DATE_ROUTED_0"
+  },
+  "telegram": {
+    "collector_output": ".briefing-internal/20260925-0900-telegram.json",
+    "current_run_attempted": 10,
+    "terminal_totals": {"FALLBACK_LIVE": 10},
+    "total": 10,
+    "raw_in_window_posts": 31,
+    "selected": 5,
+    "published": 5,
+    "per_channel_checkpoints": 10,
+    "coverage_assert": true,
+    "excluded_sources_accessed": 0
+  },
+  "main": {
+    "web_selected": 1,
+    "telegram_selected": 5,
+    "published": 6
+  },
+  "content_ready": true
+}

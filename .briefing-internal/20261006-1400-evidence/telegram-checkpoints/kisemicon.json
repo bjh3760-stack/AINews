@@ -1,0 +1,61 @@
+{
+  "handle": "kisemicon",
+  "current_run_attempts": 1,
+  "terminal_state": "DIRECT_LIVE",
+  "checkpoint_persisted": true,
+  "latest_confirmed": {
+    "owner": "KISemicon",
+    "id": 4712,
+    "published_at": "2026-10-06T04:03:53+00:00",
+    "text": "[한투증권 전기전자/반도체 소재, 부품 황준태]\n삼성전기 MLCC 수주 공시 요약\n• 2026.06.30: 4,540억원\n• 2026.07.23: 2,951억원\n• 2026.09.01: 1조 722억원\n• 2026.09.29: 2,850억원\n• 2026.10.06: 2,856억원\n누적 공시금액: 5건, 약 2조 3,919억원\n- MLCC 단독: 4건, 약 2조 1,069억원\n- MLCC·인덕터: 1건, 2,850억원\n공급기간: 5건 모두 2027년 1월 1일~12월 31일",
+    "links": []
+  },
+  "latest_in_window": {
+    "owner": "KISemicon",
+    "id": 4712,
+    "published_at": "2026-10-06T04:03:53+00:00",
+    "text": "[한투증권 전기전자/반도체 소재, 부품 황준태]\n삼성전기 MLCC 수주 공시 요약\n• 2026.06.30: 4,540억원\n• 2026.07.23: 2,951억원\n• 2026.09.01: 1조 722억원\n• 2026.09.29: 2,850억원\n• 2026.10.06: 2,856억원\n누적 공시금액: 5건, 약 2조 3,919억원\n- MLCC 단독: 4건, 약 2조 1,069억원\n- MLCC·인덕터: 1건, 2,850억원\n공급기간: 5건 모두 2027년 1월 1일~12월 31일",
+    "links": []
+  },
+  "pre_window_boundary": {
+    "owner": "KISemicon",
+    "id": 4711,
+    "published_at": "2026-10-05T21:54:45+00:00",
+    "text": "[한투증권 Tech Team] Tech Daily (Oct 6 2026)\n● Daily News Clipping\n▶️\n삼성전자, 2027년 공급분 HBM4 가격을 Gb당 4달러 중후반으로 제시해 HBM3E(1.5달러) 대비 약 3배 수준으로 협상 중 (WCCF Tech) <\nhttps://vo.la/jwqIsdx\n>\n▶️\n마이크론, 대만 누적 투자 1.6조 대만달러 돌파. 타이중의 두 번째 HBM 패키징 공장 10월 중순 가동 예정 (Trendforce) <\nhttps://vo.la/sNDSmHZ\n>\n▶️\n머스크가 TSMC와 Terafab 관련 협력 논의 중임을 밝힘. TSMC 참여 시 기존 14A 공급사로 발표된 인텔이 대체될 가능성 제기 (Tom's Hardware) <\nhttps://vo.la/1xTKGNw\n>\n▶️\n코어위브, 엔비디아 Vera Rubin NVL72 클라우드 최초 상용화. GB200 NVL72 대비 토큰 처리량 최대 4.8배 (WCCF Tech) <\nhttps://vo.la/Z9tFFIZ\n>\n▶️\nAI 서버향 LPDDR5X 공급 쏠림으로 PC·스마트폰용 수급 2027년까지 압박 전망 (Digitimes) <\nhttps://vo.la/xkSDIlN\n>\n▶️\n아마존, 약 80억 달러 규모 엔비디아 GPU를 SPV에 매각해 재무제표에서 분리하고 리스백으로 사용하는 방안 추진 (WCCF Tech) <\nhttps://vo.la/7xl2Ciu\n>\n▶️\nJEDEC, 첫 '실리콘 포토닉스' 신뢰성 표준 발표…AI인프라 변혁 예고 (Zdnet) <\nhttps://vo.la/4Hb7Fri\n>\n텔레그램 채널:\nhttps://t.me/KISemicon",
+    "links": [
+      "https://vo.la/jwqIsdx",
+      "https://vo.la/sNDSmHZ",
+      "https://vo.la/1xTKGNw",
+      "https://vo.la/Z9tFFIZ",
+      "https://vo.la/xkSDIlN",
+      "https://vo.la/7xl2Ciu",
+      "https://vo.la/4Hb7Fri",
+      "https://t.me/KISemicon"
+    ]
+  },
+  "in_window_posts": [
+    {
+      "owner": "KISemicon",
+      "id": 4712,
+      "published_at": "2026-10-06T04:03:53+00:00",
+      "text": "[한투증권 전기전자/반도체 소재, 부품 황준태]\n삼성전기 MLCC 수주 공시 요약\n• 2026.06.30: 4,540억원\n• 2026.07.23: 2,951억원\n• 2026.09.01: 1조 722억원\n• 2026.09.29: 2,850억원\n• 2026.10.06: 2,856억원\n누적 공시금액: 5건, 약 2조 3,919억원\n- MLCC 단독: 4건, 약 2조 1,069억원\n- MLCC·인덕터: 1건, 2,850억원\n공급기간: 5건 모두 2027년 1월 1일~12월 31일",
+      "links": []
+    }
+  ],
+  "pending_after_cutoff": [],
+  "pages": [
+    {
+      "url": "https://telegram.me/s/kisemicon",
+      "parsed": 20
+    }
+  ],
+  "attempt_log": [
+    {
+      "url": "https://telegram.me/s/kisemicon",
+      "attempt": 1,
+      "started_at": "2026-10-06T14:09:13.999205+09:00",
+      "status": 200
+    }
+  ],
+  "gaps": []
+}

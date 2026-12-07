@@ -1,0 +1,40 @@
+{
+  "handle": "china_kis",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/china_kis",
+      "attempts": [
+        "1:2026-11-23T08:40:31+09:00:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4026,
+      "published": "2026-11-22T10:48:20+00:00",
+      "text": "[중국도 증시 안정화 3대 조치 발표 | 11/22] 중국 금융당국, 증시 안정 및 투자심리 회복을 위한 3대 조치 발표. 1️⃣   융자증거금 비율 인하 : 100% → 80%(11/30 시행). 약 4,000억 위안의 추가 자금 유입 효과 기대. 2️⃣   창업판 시장조성자 제도 도입 : 유동성 확대, 호가 차이 축소 및 시장 변동성 완화 추진. 3️⃣   거래 수수료 인하 : 상하이·선전거래소 2026년 감면 규모 각각 24억 위안, 22억 위안 초과 전망. 기존 감면 조치도 2028년까지 연장. → 레버리지 확대와 거래비용 절감을 통한 증시 유동성 개선 및 시장 안정화 추진 출처:  https://t.wind.com.cn/mobwftweb/M/news.html?show=wft&shareCode=0421669a3b3d18f3150efdc27af19813&newsopenstyle=wind&lan=cn&device=ios&fontsize=max&related=true&version=26.10.2&code=F7C8851DA281&skin=#/E8A52698C75BA498AFC66336D47CF0C1",
+      "external_links": [
+        "https://t.wind.com.cn/mobwftweb/M/news.html?show=wft&shareCode=0421669a3b3d18f3150efdc27af19813&newsopenstyle=wind&lan=cn&device=ios&fontsize=max&related=true&version=26.10.2&code=F7C8851DA281&skin=#/E8A52698C75BA498AFC66336D47CF0C1"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4007,
+    "published": "2026-11-03T00:49:24+00:00"
+  },
+  "unresolved_id_gaps": [],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4026,
+  "last_processed_timestamp": "2026-11-22T10:48:20+00:00",
+  "latest_in_window_id": 4026,
+  "latest_in_window_timestamp": "2026-11-22T10:48:20+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4026,
+    "published": "2026-11-22T10:48:20+00:00"
+  },
+  "latest_confirmed_id": 4026,
+  "latest_confirmed_timestamp": "2026-11-22T10:48:20+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

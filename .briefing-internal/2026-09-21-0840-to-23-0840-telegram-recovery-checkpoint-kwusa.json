@@ -1,0 +1,218 @@
+{
+  "handle": "kwusa",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/kwusa",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    },
+    {
+      "url": "https://telegram.me/s/kwusa?before=60824",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 60818,
+      "published": "2026-09-21T07:02:08+00:00",
+      "text": "[키움 글로벌 ETF 김진영]  🌏 KIWOOM ETF Weekly (9/21) ▶ 주간 ETF 수익률 상위 *주식: MSTY +14.1%, ARKG +13.3%, WCBR +11.1%, BUG +10.7%, CONY +9.1% *채권: GOVZ +1.2%, ZROZ +1.1%, EDV +1.0%, IGBH +0.8%, SPLB +0.8% *대체: ZCSH+24.7%, BWET +20.0%, BHYP +14.6%, HYPG +14.5, LTCN +12.9% ▶ 주간 ETF 자금유입 상위 자금유입($mln): IVV(20,624), SPYM(4,637), VTI(4,102), COWZ(3,446), VUG(3,223) ▶  KEY ISSUE 1)주 초반 증시는 AI 속도조절 우려와 국제유가 및 금리 상승으로 약세 이어갔으나 FOMC 이후 기술주·성장주 중심 회복세 시현. 9 월 FOMC 에서 연준은 25bp 기준금리 인상을 단행함과 동시 연내 1 차례 추가 인상을 시사하는 등 예상 대비 매파적인 행보를 보임. 다만, 시장금리는 금리 경로에 대한 불확실성 해소와 연준의 물가 통제에 대한 의지에 긍정적으로 반응하며 안정세. 이번 주에도 유가 및 금리 방향에 대한 경계심이 높아지는 가운데, 미중 정상회담과 연준 의원들 발언, 경제지표 발표 등을 소화할 예정. 유가 및 금리 진정세가 이어진다면 AI·성장주 중심으로 반등 탄력이 높을 것으로 예상되며 신규주택판매, 내구재 주문 등 경제지표와 코스트코 실적 등을 통해서는 경기·소비 흐름을 확인할 필요. 미-중 정상회담은 AI 와 관세, 무역 등이 주된 의제로 무역휴전 연장 여부, AI 반도체 수출 허용 범위, AI 관련 공동위험 논의 등이 관전 포인트. 스몰딜 정도로 마무리된다면 반도체 포함 AI 인프라 전반의 투자심리 개선 예상 2)업종별로 GICS 분류 기준 헬스케어(XLV +1.8%), IT(XLK +1.0%) 등 강세 마감한 반면, 유틸리티(XLU -3.0%), 금융(XLF -2.4%), 리츠(XLRE +2.0%), 원자재(XLB -1.9%) 등은 약세 마감. 이 외 해상운임 선물(BWET +20.0%), 바이오테크(ARKG +13.4%, GNOM +6.7%, IDNA +4.7%), 사이버보안(WCBR +11.1%, BUG +10.7%, HACK +8.0%), 중국 Star50(KSTR +7.4%), 블록체인/디지털경제(CRPT +7.3%, SATO +7.2%, BKCH +5.8%), AI 인프라(LRNZ +6.7%, XDAT +3.4%, DAT +3.1%), 중국 AI 모델(TGRZ +6.2%), 클라우드 컴퓨팅(WCLD +3.8%, CLOU +2.5%), 소프트웨어(IGV +2.8%, AKRW +2.2%) 등 테마 강세 3)신규 상장 ETF -Exchange Traded Concepts 와 키움증권(USA), 15 일(현지시간) 한국 반도체 기업 20 개에 투자하는 KICK Korea Semiconductor Index ETF(KCHP) 출시. 삼성전자·SK 하이닉스를 중심으로 메모리·파운드리·장비·소재·패키징·설계 등 한국 반도체 밸류체인 전반에 투자하며, 수정 시가총액 가중 방식으로 단일종목 비중 제한 -River1 Asset Management, 16 일(현지시간) 미국 전력·전력망·제조업·건설·소재·데이터센터 인프라 확충 수혜주에 집중 투자하는 액티브 ETF 'Rebuild America ETF(BUIL)' 출시. 약 15~25 개 종목의 집중 포트폴리오로 구성하며, 발전·송전·장비·소재 등 인프라 밸류체인 내 병목과 가격결정력 변화에 따라 적극적으로 비중 조정 -EMQQ Global 산하 EMXETF, 16 일(현지시간) 중국 반도체·GPU·메모리·광통신·AI 모델·로보틱스·애플리케이션·인프라 등 AI 전 밸류체인에 투자하는 액티브 ETF 'China AI ETF(AICH)' 출시. 기존 중국 기술 ETF 나 AI ETF 가 대형 기술주 또는 AI 모델 계층에 집중한 것과 달리, AI 인프라부터 모델·로보틱스·애플리케이션까지 중국 AI 생태계 전반에 직접적인 익스포저 제공 -Westwood Holdings Group, 17 일(현지시간) 전력 생태계 전반에 투자하는 액티브 ETF 'Westwood Salient Enhanced Power & Infrastructure ETF(PWRX)' 출시. AI·데이터센터·리쇼어링에 따른 전력 수요 증가에 대응해 전통 에너지·유틸리티부터 전력망·데이터센터 인프라·차세대 에너지 기술까지 전력 생태계 전반에 투자 ▶  보고서:  https://bbn.kiwoom.com/rfTP788 감사합니다. *컴플라이언스 검 필 더 많은 해외주식 리서치 자료를 보고싶으신 분은 키움증권 앱 영웅문S#에 접속하셔서 해외주식/리서치 메뉴에서 확인하세요! (참고: 영웅문S#이 설치된 단말기에서만 확인이 가능 합니다.  https://invest.kiwoom.com/inv/no/3176 )",
+      "external_links": [
+        "https://bbn.kiwoom.com/rfTP788",
+        "https://invest.kiwoom.com/inv/no/3176"
+      ]
+    },
+    {
+      "post_id": 60819,
+      "published": "2026-09-21T08:14:03+00:00",
+      "text": "[키움증권 미국 전략/주식 김승혁] 미국 주식 Weekly: 큠틴 아메리카  ▶  09월 14일 ~ 09월 18일 Review -S&P500 -0.1%로 보합인 가운데 나스닥·SOX는 상승한 반면 다우·러셀2000은 하락하며 금리 민감도에 따른 차별화 전개 -연준의 25bp 금리 인상 및 추가 인상 시사로 단기금리는 급등했으나, 물가 안정 기대와 유가 하락에 장기금리는 안정되며 AI·반도체 중심 성장주 반등 -반면 장단기 금리차 축소와 높은 단기금리 부담으로 은행·통신·유틸리티·소형주는 약세를 보였으며, 주 후반 10년물 금리 재상승에 시장 전반의 부담 재확대 ▶ 09월 21일 ~ 09월 25일 Preview -금주 증시는 미 국채 입찰, 연준 위원 발언, 이란 외교 및 미·중 정상회담 등을 소화하며 금리 부담 속 상단이 제한된 박스권 흐름 전망 -대규모 2·5·7년물 국채 입찰과 부정적 계절성을 감안하면 지수의 추세적 상승은 제한적이나, 기대인플레이션 하락으로 금리 급등 및 지수 하락 가능성도 제한적 -이란·중국과의 협상에서 유가 및 관세 완화 신호가 나타날 경우 금리 부담 완화가 예상되며, 증시 약세는 은행·소형주·배당주 등 금리 민감 업종에 집중될 전망 ▶  금주 주목할 이벤트 9/21 - 8월 시카고 연준 국가활동지수 / 프랭클린 와이어리스 9/22 - ADP 주간고용, 9월 리치몬드 제조업·서비스지수 / 오토존, 소어 인더스트리스  9/23 - 9월 잠정 제조·서비스·종합 PMI / 신타스, 페이첵스, 제너럴 밀스, 맨체스터 유나이티드 9/24 - 8월 건축승인·허가건수, 2분기 경상수지, 8월 신규 주택판매, 9월 캔자스시티 연준 제조업·종합지수 / 코스트코 홀세일, 다든 레스토랑, 블랙베리 9/25 - 8월 잠정 내구재수주, 9월 미시간대 소비자기대 ·심리·평가지수, 9월 미시간대 기대 인플레이션 / 우라늄 에너지, 탬보란 리소시스, 테일러 디바이시스 ▶  자료 링크:  https://bbn.kiwoom.com/rfCC1679 더 많은 해외주식 리서치 자료를 보고싶으신 분은 키움증권 앱 영웅문S#에 접속하셔서 해외주식/리서치 메뉴에서 확인하세요! (참고: 영웅문S#이 설치된 단말기에서만 확인이 가능 합니다.  https://invest.kiwoom.com/inv/no/3176 )",
+      "external_links": [
+        "https://bbn.kiwoom.com/rfCC1679",
+        "https://invest.kiwoom.com/inv/no/3176"
+      ]
+    },
+    {
+      "post_id": 60820,
+      "published": "2026-09-21T20:58:59+00:00",
+      "text": "2026년 9월 21일(월)  #뉴욕증시   #마감시황 https://naver.me/FRoljwfL #시장동향   #BIG7   #유가   #금리   #GPU   #CPU   #META   #뮤즈",
+      "external_links": [
+        "https://naver.me/FRoljwfL"
+      ]
+    },
+    {
+      "post_id": 60821,
+      "published": "2026-09-21T22:00:16+00:00",
+      "text": "2026년 9월 21일(월)  #뉴욕증시   #마감시황 https://naver.me/xNpeGART #SP500   #이슈종목   #주요ETF   #AI모멘텀   #GPU   #CPU  META  #COIN   #EWY",
+      "external_links": [
+        "https://naver.me/xNpeGART"
+      ]
+    },
+    {
+      "post_id": 60822,
+      "published": "2026-09-21T22:20:52+00:00",
+      "text": "https://www.youtube.com/live/iqJTkANt8Xg?si=YEo0mknkrM9wUfbh",
+      "external_links": [
+        "https://www.youtube.com/live/iqJTkANt8Xg?si=YEo0mknkrM9wUfbh"
+      ]
+    },
+    {
+      "post_id": 60823,
+      "published": "2026-09-21T22:33:29+00:00",
+      "text": "[키움 글로벌 ETF 김진영] 🌏 글로벌 ETF Daily (9/22) (9/21 종가기준) (Daily Return) 📈  주요 ETF 수익률 (전일대비) *시장 대표 ETF QQQ 2.77% SPY 1.55% DIA 0.76% IWM 0.52%  *미국 상승 업종 XLC (통신서비스) 3.56% XLK (기술) 2.77% XLY (경기 소비재) 1.08% XLV (헬스케어) 0.37% *미국 하락 업종 XLE (에너지) -2.88% XLU (유틸리티) -1.07% XLP (필수 소비재) -1.06% XLB (원자재) -0.56% 🔥  주목할 만한 ETF 움직임 *1M Highs GAVA 33.85% (AVAX 현물+스테이킹) VAVX 33.50% (AVAX 현물+스테이킹) TSUI 28.14% (SUI 현물+스테이킹) GSUI 27.76% (SUI 현물+스테이킹) *1M Lows NVOH -7.53% (NVO ADR 헷지) WNTR -7.15% (MSTR 숏 인컴) OILT -2.94% (원유·가스 탐사·생산) PSCE -2.14% (美 에너지 스몰캡) (Daily News) ▶ Yorkville America Launches 2X Inverse MANGOS Plus Daily Target ETF (MNGB) -Yorkville America, 21일(현지시간) MANGOS Plus ETF FRUT의 일일 수익률 -200% 추구하는 'Yorkville America 2X Inverse MANGOS Plus Daily Target ETF(MNGB)' 출시 -주로 스왑을 활용하며 풋옵션·FRUT 공매도·FLEX 옵션도 활용 가능, 익스포저를 매일 리셋해 단기 약세 베팅 및 FRUT 보유자의 단기 헤지 수단으로 설계 https://buly.kr/EzlY9ny ▶ Calamos Brings Award Winning SMID Cap PM Brandon Nelson to ETF Investors, Launches Calamos Timpani SMID Active Growth ETF (CTAG) -Calamos, 21일(현지시간) 중소형 성장주 액티브 ETF ‘Calamos Timpani Active SMID Growth ETF(CTAG)’출시 -30년 이상 축적된 ‘fundamental momentum’ 종목선정 전략을 활용해 실적·성장 모멘텀이 강한 미국 중소형 성장주에 투자, 총보수 0.79% -CTAG는 TXSE 최초의 액티브 뮤추얼펀드→ETF 전환 사례로, 기존 Timpani SMID Growth Fund의 장기 운용전략과 Brandon Nelson의 액티브 운용을 ETF 형태로 제공 https://buly.kr/DPWjKSr ▶ Taking Fan Passion to the Market: Amplify Files for Sports Ownership ETF -Amplify ETFs, 17일(현지시간) 프로 스포츠 구단·리그·경기장 소유 기업에 투자하는 ‘Amplify Pro Sports Private & Public Ownership ETF’ 출시를 위해 SEC에 등록서 제출 -포트폴리오 대부분은 VettaFi Sports Index 편입 상장사에 투자하며, 최대 15%까지 비상장 스포츠 구단·지분 등 Private Sports Ownership 자산에 투자 가능 -프로 스포츠 팀·리그·경기장을 직접 소유·운영하거나 일정 규모 이상의 스포츠 자산을 보유한 기업을 주요 투자 대상으로 하며, 현재 티커는 미정 https://buly.kr/HHfOuQT",
+      "external_links": [
+        "https://buly.kr/EzlY9ny",
+        "https://buly.kr/DPWjKSr",
+        "https://buly.kr/HHfOuQT"
+      ]
+    },
+    {
+      "post_id": 60824,
+      "published": "2026-09-21T22:36:04+00:00",
+      "text": "[키움 미국전략/주식 김승혁] 🌏 US Daily (9/22) (9/21 종가기준) - 주요 지수 수익률 S&P500 7,764.70 / 1.49% NASDAQ 종합 27,122.09 / 2.26% 다우산업 52,048.83 / 0.71% 러셀2000 2,875.36 / 0.52% 필라델피아 반도체 12,433.17 / 4.29%  - 섹터별 수익률 High 3: 엔터/미디어 (4.25%), 반도체 및 장비 (3.60%), 자동차 및 부품 (2.80%) Low 3: 에너지 (-2.57%), 보험 (-1.09%), 운송 (-1.09%) - 세부 업종별 수익률 엔터/미디어 4.25% 반도체 및 장비 3.60% 자동차 및 부품 2.80% 소프트웨어 1.81% 유통 1.38% 내구소비재/의류 1.31% 하드웨어 1.23% 부동산 1.01% 제약 0.92% 자본재 0.78% 은행 0.75% 금융 0.40% 호텔/레저 0.36% 식료품 0.31% 헬스케어 0.17% 가정용품 -0.17% 소재 -0.19% 통신 -0.39% 유틸리티 -0.43% 상업 및 전문서비스 -0.79% 음식료 및 담배 -1.01% 운송 -1.09% 보험 -1.09% - 종목별 수익률 High 3: AKAM (12.33%), MRNA (12.27%), INTC (12.14%) Low 3: MPC (-5.30%), VLO (-4.84%), UPS (-4.35%) - 팩터별 수익률 Momentum 2.11% Growth 2.22% Quality 1.22% High Dividend -0.18% Low Votality -0.40%  Enhanced value -0.45% Value 0.61% High Beta 2.87%  - 주요 뉴스 ▶  AMD joins $1 trillion club as chipmakers rally on AI-driven demand https://www.reuters.com/business/amd-becomes-latest-chipmaker-reach-1-trillion-valuation-ai-demand-2026-09-21/ ▶  Rare earths force Trump to be less hostile before Xi summit https://www.reuters.com/world/china/rare-earths-force-trump-be-less-hostile-before-xi-summit-2026-09-21/ ▶  Nvidia, QIA-backed Iambic Therapeutics files for US IPO as biotech boom rolls on https://www.reuters.com/legal/litigation/nvidia-qia-backed-iambic-therapeutics-files-us-ipo-biotech-boom-rolls-2026-09-21/ ▶  Scott Bessent, He Lifeng launch talks on AI, trade and critical minerals https://www.reuters.com/business/finance/us-treasurys-bessent-chinas-he-launch-talks-ai-trade-critical-minerals-2026-09-20/ ▶  Google opens pre-orders for $899 Googlebook laptops built around Gemini AI https://www.reuters.com/business/retail-consumer/google-opens-pre-orders-899-googlebook-laptops-built-around-gemini-ai-2026-09-21/ ▶  Aerospace suppliers test rare-earth alternatives to ease reliance on China https://www.reuters.com/business/aerospace-defense/aerospace-suppliers-test-rare-earth-alternatives-ease-reliance-china-2026-09-21/ ▶  Novo says CagriSema shows greater weight loss than Lilly rival in diabetes patients https://www.reuters.com/business/healthcare-pharmaceuticals/novo-says-its-next-gen-obesity-drug-tops-lilly-rival-late-stage-study-2026-09-21/ ▶  Smart ring maker Oura eyes $15.6 billion IPO valuation in fall listings demand test https://www.reuters.com/legal/transactional/smart-ring-maker-oura-shareholders-look-raise-up-22-billion-us-ipo-2026-09-21/",
+      "external_links": [
+        "https://www.reuters.com/business/amd-becomes-latest-chipmaker-reach-1-trillion-valuation-ai-demand-2026-09-21/",
+        "https://www.reuters.com/world/china/rare-earths-force-trump-be-less-hostile-before-xi-summit-2026-09-21/",
+        "https://www.reuters.com/legal/litigation/nvidia-qia-backed-iambic-therapeutics-files-us-ipo-biotech-boom-rolls-2026-09-21/",
+        "https://www.reuters.com/business/finance/us-treasurys-bessent-chinas-he-launch-talks-ai-trade-critical-minerals-2026-09-20/",
+        "https://www.reuters.com/business/retail-consumer/google-opens-pre-orders-899-googlebook-laptops-built-around-gemini-ai-2026-09-21/",
+        "https://www.reuters.com/business/aerospace-defense/aerospace-suppliers-test-rare-earth-alternatives-ease-reliance-china-2026-09-21/",
+        "https://www.reuters.com/business/healthcare-pharmaceuticals/novo-says-its-next-gen-obesity-drug-tops-lilly-rival-late-stage-study-2026-09-21/",
+        "https://www.reuters.com/legal/transactional/smart-ring-maker-oura-shareholders-look-raise-up-22-billion-us-ipo-2026-09-21/"
+      ]
+    },
+    {
+      "post_id": 60825,
+      "published": "2026-09-22T00:16:17+00:00",
+      "text": "제목 : 에어로바이런먼트, 주가배수 축소될 전망 - BofA                                                                                        *연합인포맥스* 뱅크오브아메리카의 애널리스트는 에어로바이런먼트(NAS: AVAV) 투자자들이 주가배수 축소를 예상해야 한다고 판단했다.   “에어로바이런먼트의 주가 상승여력은 크지 않은 것으로 보인다. 우수한 실적 성장세에도 불구하고, ‘27년 드론 관련 예산이 시장 기대에미치지 못했기 때문이다”고 언급했다.   “드론 생산능력을 확대하기 위해 현금소진이 확대될 것으로 예상되는 점, 단기적으로 분명한 성장촉매제가 나타나기 어려운 점 등도 주가 상승을 제한한다”고 분석했다.   “이러한 요인을 종합했을 때, 투자자들은 에어로바이런먼트의 주가배수가 축소되는 상황을 예상해야 한다”고 전했다.   투자의견 매수를 유지하면서 목표주가를 225달러에서 185달러로 하향 조정했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60826,
+      "published": "2026-09-22T04:06:18+00:00",
+      "text": "제목 : 일라이릴리, ‘파운다요’ 생산 확대…경구용 GLP-1 점유율 상승                                                                         *연합인포맥스* CNBC는 \"일라이릴리(NYS:LLY)가 경구용 GLP-1 치료제 파운다요의 생산 확대에 나서고 있다\"고 보도했다.   “일라이릴리는 미국 휴스턴에 65억 달러를 투자해 새로운 의약품 생산시설을 건설하기 시작했으며, 이 시설에서 파운다요의 원료의약품(API)을 생산할 예정이다”고 설명했다.   이어 “파운다요는 일라이릴리의 첫 합성 경구용 GLP-1 치료제로, 동사는 증가하는 수요에 대응하기 위해 미국 내 생산능력을 확대하고 있다. 휴스턴 시설은 약 ‘30년 가동을 목표로 하고 있다”고 밝혔다.   이와 관련해 릭스 CEO는 “파운다요가 경구용 비만 치료제 시장에서 신규 처방의 약 3분의 1을 차지하고 있다”고 언급했다.   이어 매체는 “일라이릴리가 ‘20년 이후 미국 내 생산시설 10곳에 총 500억 달러를 투자하는 계획을 추진하고 있으며, 휴스턴 시설은 이 가운데 다섯 번째 원료의약품 생산 거점이다”고 전했다.   한편 “휴스턴 시설은 약 600개의 정규직 일자리를 창출할 예정이며 파운다요 외에도 다른 합성의약품과 첨단 치료제 생산에 활용될 예정이다”고 덧붙였다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60827,
+      "published": "2026-09-22T04:49:14+00:00",
+      "text": "제목 : 로켓랩, 뉴트론·이리디움 인수 기대에 8% 급등                                                                                         *연합인포맥스* 바론스는 \"로켓랩(NAS:RKLB)이 대형 로켓 뉴트론과 이리디움 커뮤니케이션스(NAS:IRDM) 인수를 앞두고 주가가 상승했다\"고 보도했다.   “로켓랩은 캔터 피츠제럴드의 긍정적인 분석이 나오면서 주가가 상승했으며, 동사는 이리디움 인수를 추진하고 있다”고 설명했다.   이어 “로켓랩은 지난 15일 약 19억4000만 달러 규모의 주식 매각을 완료해 이리디움 인수에 필요한 현금 재원을 확보했다. 인수는 규제 승인을 거쳐 ‘27년 중반 완료될 예정이다”고 밝혔다.   이어 매체는 “이리디움 인수가 완료되면 로켓랩이 발사체뿐 아니라 위성 통신 분야에서도 사업 영역을 확대하게 된다”고 전했다.   한편 “로켓랩은 소형 발사체 일렉트론과 극초음속 시험용 헤이스티를 운영하고 있으며, 재사용 가능한 중형 발사체 뉴트론의 개발도 진행하고 있다”고 덧붙였다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60828,
+      "published": "2026-09-22T05:23:17+00:00",
+      "text": "제목 : UPS, 아마존 배송 물량 급감 우려에 4% 하락 - BofA                                                                                     *연합인포맥스* 뱅크오브아메리카는 UPS(NYS:UPS)에 대한 투자의견을 중립으로 유지하고, 목표주가는 115달러에서 108달러로 하향 조정했다.   켄 홱스터 애널리스트는 “UPS 주가가 아마존닷컴(NAS:AMZN) 배송 물량 감소 우려로 4% 넘게 하락했다\"고 언급했다.   “아마존의 UPS 이용 물량이 예상보다 빠르게 감소하면서 ‘26년 UPS 매출 전망을 925억 달러에서 913억 달러로 하향했다”고 밝혔다.   이어 “올해 하반기 미국 국내 배송 물량이 중간 한 자릿수 비율로 감소할 것으로 예상하며 ‘26년 주당순이익 전망도 7.25달러에서 7.10달러로 낮췄다”고 발언했다.   “UPS가 수익성이 낮은 아마존 물량에 대한 의존도를 줄이는 동시에 비용 절감과 수익성 개선을 추진하고 있다”고 전했다.   한편 바론스는 “UPS는 ‘26년 매출 가이던스로 약 912억 달러를 제시하고 있으며, 아마존 물량 감소 이후 국내 배송 사업의 조정이 진행되고 있다”고 덧붙였다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60829,
+      "published": "2026-09-22T06:46:15+00:00",
+      "text": "제목 : 테슬라, 프리몬트 공장 인종차별 소송 재판 돌입                                                                                        *연합인포맥스* 씨킹알파는 “테슬라(NAS: TSLA)는 프리몬트 조립공장의 흑인 노동자들이 광범위한 인종차별적 괴롭힘과 불평등한 대우를 받았다는 의혹과 관련해 캘리포니아 법정에 서게 됐다. 이는 전기차 업체인 테슬라를 둘러싼 일련의 차별 소송 가운데 하나다”고 보도했다.   “캘리포니아 시민권부가 ‘22년 제기한 소송은 근로자들이 인종차별적 비하 표현과 낙서를 접했으며, 테슬라가 이에 적절히 대응하지 않았다고 주장하고 있다. 당국은 또한 테슬라가 흑인 직원들에게 더 낮은 임금을 지급하고 승진 기회를 제한했다고 지적했다”고 밝혔다.   “이번 사건은 21일(월)부터 오클랜드 소재 캘리포니아주 상급법원의 피터 보르콘 판사 심리로 진행되며, 재판은 10월 30일까지 이어질 예정이다. 배심원 재판이 아닌 판사 단독심으로 진행돼 보르콘 판사가 직접 판결을 내리게 된다”고 설명했다.   이어 “테슬라는 잘못이 없다는 입장을 밝혔으며 차별을 용인하지 않는다고 반박했다. 또한 부적절한 행위에 가담한 것으로 확인된 직원들은해고했다고 밝혔다. 캘리포니아법은 직장 내 차별에 대한 손해배상액에 상한을 두고 있지 않아, 테슬라의 책임이 인정될 경우 수백만 달러 규모의 배상금을 부담할 수 있다”고 덧붙였다.   한편 “당국의 주장은 괴롭힘 문제에 그치지 않는다. 프리몬트 공장이 인종에 따라 분리돼 있었으며, 흑인 근로자들이 상대적으로 임금이 낮고 선호도가 떨어지는 업무에 집중 배치됐다고 지적했다”고 언급했다.   “테슬라는 미국 평등고용기회위원회(EEOC)가 제기한 인종차별적 괴롭힘 소송과 수십 건의 개별 소송에도 직면해 있다. 이 가운데 한 사건에서는 전 프리몬트 공장 근로자가 배심원단으로부터 1억 3,700만 달러의 배상 평결을 받았으나, 이후 판사가 배상액을 감액했다”고 전했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60830,
+      "published": "2026-09-22T08:03:11+00:00",
+      "text": "제목 : 메타 뮤즈, 클로드나 그록 크게 앞서는 다운로드 기록                                                                                   *연합인포맥스* CNBC는 메타 플랫폼스(NAS: META)의 개인용 인공지능 에이전트 뮤즈(Muse)가 다운로드 건수에서 다른 인공지능 앱들을 누르고 1위로 상승했다고 보도했다.   \"지난 18일, 메타의 뮤즈가 미국 iOS 무료 앱 다운로드 1위를 기록했다. Sensor Tower 자료에 따르면 출시 이후 5일간 뮤즈 다운로드 건수는73만 건을 기록했으며, 출시 이후 13일차인 9월 21일에는 누적 250만 건 이상을 돌파했다\"고 전했다.   \"다른 인공지능 앱과 다운로드 추이를 비교해보면, 출시 이후 13일차에 ▲ 앤트로픽의 클로드(Claude)는 40만 건, ▲ 스페이스X(NAS: SPCX)의 그록(Grok)은 20만 건을 기록하며 뮤즈에 크게 뒤떨어졌다. 한편 ▲ 오픈AI의 챗GPT는 310만 건으로 뮤즈를 앞섰다\"고 설명했다.   번스타인의 Stacy Rasgon 애널리스트는 \"지금까지는 인공지능 에이전트 사용이 일반적인 소비자에게는 큰 반향을 이끌어내지 못했다. 하지만메타의 뮤즈를 비롯한 개인용 인공지능 에이전트가 출시되면서 인공지능 에이전트의 이용이 빠르게 확대될 것이다\"고 예상했다.   한편 메타 주가는 21일 장중 11.4% 급등했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60831,
+      "published": "2026-09-22T08:42:16+00:00",
+      "text": "제목 : AMD, 10% 상승하며 시총 1조 달러 달성                                                                                                 *연합인포맥스* AMD, 10% 상승하며 시총 1조 달러 달성",
+      "external_links": []
+    },
+    {
+      "post_id": 60832,
+      "published": "2026-09-22T10:32:05+00:00",
+      "text": "제목 : 스타벅스, 일본 지분 매각 검토 등 효율성 강조 - TD 코웬                                                                               *연합인포맥스* TD 코웬의 애널리스트는 스타벅스(NAS: SBUX)의 일본 지분 매각이 EPS를 희석하겠지만, 효율성 개선으로 연결될 것이라고 예상했다.   \"스타벅스가 일본 사업부의 지분 매각을 검토하고 있는 것으로 알려졌다. 스타벅스 일본 사업부의 가치는 약 30억 달러로 추산되고 있으며,이 중 과반에 해당하는 지분이 매각 논의 대상이다\"고 전했다.   \"공식적인 지분 거래 절차는 ‘26년 4분기 중 시작될 것으로 보인다\"고 언급했다.   \"당사는 일본 사업부 지분 매각이 스타벅스 EPS를 0.10달러 희석시킬 것으로 예상하고 있다. 다만 지분 매각 이후, 스타벅스는 경영 구조를최적화하고 미국 사업에 더 집중할 수 있을 것이다\"고 전망했다.   투자의견 매수와 목표주가 120달러를 유지했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60833,
+      "published": "2026-09-22T11:09:12+00:00",
+      "text": "제목 : 테슬라와 스페이스X 밀접해지며 합병 가능성도 높아져 - MS                                                                              *연합인포맥스* 모간스탠리의 Adam Jonas 애널리스트는 테슬라와 스페이스X의 관계가 더 밀접해지면서 합병 가능성도 높아지고 있다고 분석했다.   “일론 머스크 CEO가 소유한 ▲ 테슬라(NAS: TSLA) ▲ 스페이스X(NAS: SPCX)의 기술 및 인프라 협력이 확대되고 있다. 양사는 에너지의 인공지능 전환이라는 목표를 중심으로 기술, 인력, 인프라 등을 공유하고 있다”고 전했다.   “스페이스X의 S-1 자료에서는 테슬라가 71차례 언급되었다. 34%는 직접적인 협력을, 41%는 지배구조 및 관계자 거래와 관련된 언급이었다”고 정리했다.   “양사는 또한 1,190억 달러 이상의 반도체 설비를 공동건설하고 있으며, 인공지능 플랫폼 Macrohard를 공동개발하고 있다. 양사의 협력 관계가 더 밀접해지면서 합병으로 이어질 가능성이 있다”고 설명했다.   “스페이스X는 테슬라로부터 Megapack과 Cybertruck 등을 구매하고 있고, 테슬라는 스페이스X의 컴퓨팅 자원을 사용하고 있다. 테슬라는 Starlink 네트워크도 사용하게 될 전망이다”고 언급했다.   한편 “머스크 CEO도 테슬라와 스페이스X의 긴밀한 관계를 강조하면서, 협력이 더 확대될 것임을 시사했다”고 전했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60834,
+      "published": "2026-09-22T22:20:58+00:00",
+      "text": "https://www.youtube.com/live/qtc7XNugz5g?si=qANTHbEmCJ43KVfb",
+      "external_links": [
+        "https://www.youtube.com/live/qtc7XNugz5g?si=qANTHbEmCJ43KVfb"
+      ]
+    },
+    {
+      "post_id": 60835,
+      "published": "2026-09-22T22:41:10+00:00",
+      "text": "제목 : 마이크로소프트, 인공지능 전략이 Azure 성장 견인  오펜하이머                                                                          *연합인포맥스* 오펜하이머의 Brian Schwartz 애널리스트는 마이크로소프트(NAS: MSFT)의 인공지능 전략이 Azure의 FY27 성장세 가속 전망을 지지한다고 분석했다.   “마이크로소프트 Azure와 Microsoft 365 상업적 서비스가 견고한 성장세를 보이고 있으며, 이러한 성장세는 FY27(‘27년 6월 결산)에도 추가로 가속될 전망이다. Copilot 구독 증가, 서버 용량 확보, 기업 고객들의 마이크로소프트 인공지능 솔루션 이용 등이 성장세 가속을 가리키고 있다”고 언급했다.   “경영진과의 회담에서는 구체적인 자료를 확인할 수 없었지만, 신규 인공지능 에이전트 기능과 함께 컴퓨팅 용량 제한을 완화하기 위한 모델 개선이 이루어지고 있다는 점, 고객들의 인공지능 수요가 견조하게 유지되고 있다는 점이 강조되었다”고 평가했다.   “기존에는 고객들의 인공지능 수요가 프런티어 모델에 집중되었지만, 이제는 다양한 범위로 수요가 확대되는 현상이 확인되고 있다. 그리고이러한 수요 다양화와 함께 인공지능 컴퓨팅 용량 공급부족이 이어질 전망이다”고 분석했다.   이에 따라 “마이크로소프트는 효과적인 자본전략을 유지하면서 우수한 성장세를 이어갈 것이다”고 예상했다.   투자의견을 outperform으로 유지하면서, 목표주가를 515달러에서 570달러로 상향 조정했다.",
+      "external_links": []
+    },
+    {
+      "post_id": 60836,
+      "published": "2026-09-22T22:56:49+00:00",
+      "text": "[키움 글로벌 ETF 김진영] 🌏 글로벌 ETF Daily (9/23) (9/22 종가기준) (Daily Return) 📈  주요 ETF 수익률 (전일대비) *시장 대표 ETF QQQ 0.81% SPY -0.02% DIA -0.34% IWM 0.57%  *미국 상승 업종 XLB (원자재) 1.65% XLP (필수 소비재) 0.99% XLK (기술) 0.73% XLV (헬스케어) 0.52% *미국 하락 업종 XLF (금융) -1.97% XLE (에너지) -1.09% XLC (통신서비스) -1.06% XLU (유틸리티) -0.32% 🔥  주목할 만한 ETF 움직임 *1M Highs HBR 8.04% (HBAR 현물) MSOS 7.89% (마리화나) CRDX 7.88% (ADA 2x) WEED 7.69% (마리화나) *1M Lows WEEI -3.09% (美에너지 인컴 전략) JPO -3.06% (JPM 옵션 인컴) VXX -3.05% (변동성) VIXY -2.72% (변동성) (Daily News) ▶ New ETF Bets on the Machinery Behind AI Chipmaking -REX Advisers, 23일(현지시간) AI 칩 설계사가 아닌 웨이퍼 제조·첨단 패키징·계측 장비기업에 투자하는 ' REX AI Chipmaking ETF(CHIP)' 출시 예정 -웨이퍼 제조 장비 50%, 첨단 패키징과 계측 장비 각각 25%로 구성되며, 총보수 0.65%로 55개 종목 편입 -미국과 일본의 합산 비중이 약 66%에 달하며, Advantest·ASE·Teradyne·ASML·AMAT·Lam Research 등이 주요 편입 종목 https://buly.kr/74ZSNg2 ▶ VistaShares Introduces the Shield Family of ETFs, Providing The Better Buffer Advisors and Investors Have Been Seeking -VistaShares, S&P 500 및 Nasdaq-100을 기반으로 매월 첫 8% 하락을 완충하고 초과 손실은 약 50%만 반영하는 'VistaShares Shield S&P 500 Enhanced Protection ETF(VOOB)​', 'VistaShares Shield Nasdaq-100 Enhanced Protection ETF(QQQB)' 출시 -현금과 미국 단기국채를 담보로 외가격 풋옵션을 매도하고 약 1개월 만기 등가격 콜옵션을 매수해 지수 익스포저 구현 -상승률에 구조적 상한을 두지 않고 월별 옵션 리밸런싱을 적용해 기존 버퍼 ETF의 보호 단절과 12개월 고정 성과기간·중도 진입 문제를 개선 https://buly.kr/HHfPGzp ▶ High Beta, Short Supply: The Drivers of Silver's New Rally -8월 은 현물가격은 15.59% 상승하며 금의 9.67%를 상회했으며, SLVR의 NAV는 같은 기간 31.39% 급등 -금 대비 높은 베타와 가격 변동성, 강한 수요 속 지속되는 구조적 공급 부족이 은 가격 상승을 견인 -SLVR은 은광산주와 실물 은을 함께 편입해 은 가격 상승과 공급 부족에 따른 광산기업의 수혜 가능성에 동시 투자 https://buly.kr/2Jqztea",
+      "external_links": [
+        "https://buly.kr/74ZSNg2",
+        "https://buly.kr/HHfPGzp",
+        "https://buly.kr/2Jqztea"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 60804,
+    "published": "2026-09-17T23:31:54+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      60810,
+      60810
+    ]
+  ],
+  "pending_after_cutoff": [
+    {
+      "post_id": 60837,
+      "published": "2026-09-22T23:46:26+00:00"
+    },
+    {
+      "post_id": 60838,
+      "published": "2026-09-23T03:51:10+00:00"
+    },
+    {
+      "post_id": 60839,
+      "published": "2026-09-23T04:13:39+00:00"
+    },
+    {
+      "post_id": 60840,
+      "published": "2026-09-23T04:26:09+00:00"
+    },
+    {
+      "post_id": 60841,
+      "published": "2026-09-23T05:02:17+00:00"
+    },
+    {
+      "post_id": 60842,
+      "published": "2026-09-23T06:54:17+00:00"
+    },
+    {
+      "post_id": 60843,
+      "published": "2026-09-23T06:57:09+00:00"
+    }
+  ],
+  "last_processed_id": 60836,
+  "last_processed_timestamp": "2026-09-22T22:56:49+00:00",
+  "latest_in_window_id": 60836,
+  "latest_in_window_timestamp": "2026-09-22T22:56:49+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 60843,
+    "published": "2026-09-23T06:57:09+00:00"
+  },
+  "latest_confirmed_id": 60843,
+  "latest_confirmed_timestamp": "2026-09-23T06:57:09+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

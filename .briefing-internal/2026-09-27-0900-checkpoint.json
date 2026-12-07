@@ -1,0 +1,87 @@
+{
+  "run_id": "2026-09-27-0900",
+  "logical_slot": "09:00",
+  "window": {
+    "start": "2026-09-26T14:00:00+09:00",
+    "end": "2026-09-27T08:40:00+09:00"
+  },
+  "checkpoints": {
+    "A_TRIGGER_CONTEXT": "OK",
+    "B_SOURCE_AVAILABILITY": "OK",
+    "C_CANDIDATE_COLLECTION": "OK",
+    "D_TIME_FILTER": "OK",
+    "E_GLOBAL_RESEARCH_DEDUP": "PARTIAL_DATE_ONLY_MISSED_PRIOR_SLOT",
+    "F_TECH_BLOG_COVERAGE_SELECTION": "OK",
+    "G_CONTENT_ASSEMBLY": "OK",
+    "TELEGRAM_STATE_LOAD": "OK",
+    "TELEGRAM_STALE_ASSESSMENT": "OK",
+    "TELEGRAM_BATCH_1_RECOVERY": "OK",
+    "TELEGRAM_BATCH_1_PERSIST": "OK",
+    "TELEGRAM_BATCH_2_RECOVERY": "OK",
+    "TELEGRAM_BATCH_2_PERSIST": "OK",
+    "TELEGRAM_BATCH_3_RECOVERY": "OK",
+    "TELEGRAM_BATCH_3_PERSIST": "OK",
+    "TELEGRAM_COVERAGE_ASSERT": "OK_10_OF_10",
+    "CONTENT_READY": "OK"
+  },
+  "global_research": [
+    {"source":"TrendForce","official_urls":["https://www.trendforce.com/presscenter/news","https://www.trendforce.com/presscenter"],"newest_publisher_date":"2026-09-24","in_window":0,"body_verified":0,"selected":0,"status":"COVERAGE_OK_0"},
+    {"source":"Omdia","official_urls":["https://omdia.tech.informa.com/pr","https://omdia.tech.informa.com/blogs"],"newest_publisher_date":"2026-09-24","in_window":0,"body_verified":0,"selected":0,"status":"COVERAGE_OK_0"},
+    {"source":"SemiAnalysis","official_urls":["https://newsletter.semianalysis.com/archive","https://newsletter.semianalysis.com/p/intel-panther-lake-teardown"],"newest_publisher_date":"2026-09-26","in_window":0,"body_verified":1,"selected":0,"status":"DATE_ONLY_ASSIGNED_TO_2026-09-26_09:00_NOT_CURRENT"},
+    {"source":"TechInsights","official_urls":["https://www.techinsights.com/about-techinsights/overview/newsroom","https://www.techinsights.com/resources/blogs"],"newest_publisher_date":"2026-09-25","in_window":0,"body_verified":0,"selected":0,"status":"COVERAGE_OK_0"}
+  ],
+  "tech_blog": [
+    {"source":"AWS","status":"COVERAGE_OK_0"},
+    {"source":"Google","status":"COVERAGE_OK_0"},
+    {"source":"Meta","status":"COVERAGE_OK_0"},
+    {"source":"Microsoft","status":"COVERAGE_OK_0"},
+    {"source":"Oracle","status":"COVERAGE_OK_0"},
+    {"source":"Alibaba","status":"COVERAGE_OK_0"},
+    {"source":"AMD","status":"COVERAGE_OK_0"},
+    {"source":"NVIDIA","status":"COVERAGE_OK_0"},
+    {"source":"Huawei","status":"ACCESS_BLOCKED"},
+    {"source":"Anthropic","status":"COVERAGE_OK_0"},
+    {"source":"OpenAI","status":"COVERAGE_OK_0"},
+    {"source":"Gemini","status":"COVERAGE_OK_0"},
+    {"source":"ZhipuAI","status":"ACCESS_BLOCKED"},
+    {"source":"Samsung Semiconductor","status":"COVERAGE_OK_0"},
+    {"source":"SK hynix","status":"COVERAGE_OK_0"},
+    {"source":"Micron","status":"COVERAGE_OK_0"},
+    {"source":"CXMT","status":"COVERAGE_OK_0"},
+    {"source":"Kioxia","status":"COVERAGE_OK_0"},
+    {"source":"Sandisk","status":"COVERAGE_OK_0"}
+  ],
+  "main_discovery": [
+    {"source":"Tom's Hardware","status":"DATE_ONLY_2026-09-26_ITEMS_NOT_ROUTED_TO_CURRENT_SLOT","selected":0},
+    {"source":"EET China","status":"BODY_TIME_VERIFIED","selected":1},
+    {"source":"ijiwei","status":"TIMELINE_VISIBLE_BODY_LINKS_PARTIAL","selected":0},
+    {"source":"PANDaily","status":"LISTING_EMPTY","selected":0}
+  ],
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "current_run_attempted": 10,
+    "terminal_totals": {"FALLBACK_LIVE":10},
+    "raw_in_window_posts": 18,
+    "selected_published": 5,
+    "checkpoint_persisted": 10,
+    "external_discovery_calls": 0,
+    "rows": [
+      {"batch":1,"handle":"kwusa","preferred_path":"telegram.me","attempts":["1:URLError","2:OK"],"latest_confirmed_id":60851,"latest_in_window_id":null,"boundary_id":60832,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":1,"handle":"chinadagudong","preferred_path":"telegram.me","attempts":["1:URLError","2:OK"],"latest_confirmed_id":4268,"latest_in_window_id":4268,"boundary_id":4249,"terminal_state":"FALLBACK_LIVE","no_new_item":false,"selected":1},
+      {"batch":1,"handle":"merITz_tech","preferred_path":"telegram.me","attempts":["1:URLError","2:OK"],"latest_confirmed_id":18771,"latest_in_window_id":null,"boundary_id":18752,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":1,"handle":"china_kis","preferred_path":"telegram.me","attempts":["1:URLError","2:OK"],"latest_confirmed_id":3956,"latest_in_window_id":null,"boundary_id":3937,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":2,"handle":"GlobalTechMoon","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":1535,"latest_in_window_id":null,"boundary_id":1516,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":2,"handle":"auto_revolution","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":4669,"latest_in_window_id":null,"boundary_id":4649,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":2,"handle":"KISemicon","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":4699,"latest_in_window_id":null,"boundary_id":4679,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":3,"handle":"joonsungkim","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":5958,"latest_in_window_id":null,"boundary_id":5939,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":3,"handle":"auto_call","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":5636,"latest_in_window_id":null,"boundary_id":5616,"terminal_state":"FALLBACK_LIVE","no_new_item":true,"selected":0},
+      {"batch":3,"handle":"HANAchina","preferred_path":"telegram.me","attempts":["1:OK"],"latest_confirmed_id":69474,"latest_in_window_id":69474,"boundary_id":69455,"terminal_state":"FALLBACK_LIVE","no_new_item":false,"selected":4}
+    ]
+  },
+  "public_payload": {
+    "main_items": 6,
+    "global_items": 0,
+    "tech_blog_items": 0,
+    "telegram_selected_items": 5
+  }
+}

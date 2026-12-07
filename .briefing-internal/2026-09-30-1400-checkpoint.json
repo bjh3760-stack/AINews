@@ -1,0 +1,755 @@
+{
+  "run_id": "2026-09-30-1400",
+  "window": {
+    "start_kst": "2026-09-30T09:00:00+09:00",
+    "end_kst": "2026-09-30T14:00:00+09:00",
+    "baseline": "2026-09-30-0900"
+  },
+  "source_order": [
+    "global_research",
+    "tech_blog",
+    "telegram"
+  ],
+  "telegram": {
+    "collector": "scripts/telegram-public-collector.py",
+    "attempted": 10,
+    "checkpoint_persisted": 10,
+    "channels": [
+      {
+        "handle": "kwusa",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/kwusa",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 60879,
+            "published": "2026-09-30T00:21:11+00:00",
+            "text": "제목 : 보잉 737 Max 10 인증 연기, 평판 부담 이어져 - BofA                                                                                   *연합인포맥스* 뱅크오브아메리카의 애널리스트는 보잉(NYS: BA) 737 Max 10 항공기의 인증 연기가 보잉 펀더멘털에 큰 영향을 미치지는 않아도, 평판에 대한 부담은 이어지고 있다고 언급했다.   “미국 연방항공청(FAA)이 최근 제기된 소프트웨어 이슈로 인해 737 Max 10 항공기의 인증을 연기할 것으로 알려졌다. 이로 인해 예상되는 보잉의 재무적 타격은 감당 가능한 수준일 것으로 보인다”고 전했다.   “투자자들은 ‘26년 및 ‘27년 잉여현금흐름에 일부 타격이 발생할 것이라고 예상해야 한다”고 언급했다.   하지만 “지난 ‘18년과 ‘19년의 2건의 737 Max 추락 사고 이후 보잉의 평판은 크게 악화되었으며, 이번 소프트웨어 이슈도 평판 문제를 자극할 수 있다. 보잉의 부담은 앞으로도 이어질 수 있다”고 지적했다.   투자의견 매수와 목표주가 270달러를 유지했다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60880,
+            "published": "2026-09-30T01:52:13+00:00",
+            "text": "제목 : 알래스카 에어라인스, 퍼스트·프리미엄 이코노미 전면 개편                                                                             *연합인포맥스* CNBC는 \"알래스카 에어 그룹(NYS:ALK)이 퍼스트와 프리미엄 이코노미 객실을 전면 개편한다\"고 보도했다.   “동사는 알래스카항공과 하와이안항공에 새로운 프리미엄 이코노미 객실과 비즈니스석 스위트를 도입할 계획이다”고 설명했다.   이어 “새 프리미엄 이코노미 좌석인 &#39;프리미엄 리저브&#39;는 38인치 좌석 간격과 다리&middot;종아리 받침대, 16인치 화면, 블루투스및 USB-C 충전 기능 등을 제공한다”고 밝혔다.   “알래스카항공은 ‘24년 9월 하와이안항공과의 합병을 완료했으나 두 항공사를 계속 별도 브랜드로 운영할 방침이다”고 전했다.   한편 “동사는 ‘30년까지 장거리 국제선 목적지를 최소 15곳으로 확대하고 라운지와 마일리지 프로그램에도 투자를 늘릴 계획이다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60881,
+            "published": "2026-09-30T02:23:10+00:00",
+            "text": "제목 : 포드 CEO “중국 자동차 유럽 진출 막기엔 늦어…미국은 신중해야”                                                                      *연합인포맥스* CNBC는 \"포드 모터(NYS:F)의 짐 팔리 CEO가 중국 자동차 업체의 유럽 진출을 막기에는 이미 늦었다고 밝혔다\"고 보도했다.   이와 관련해 팔리 CEO는 “유럽이 중국 자동차 업체와의 경쟁에 대응할 시간이 부족하다”고 언급했다.   “중국 자동차 업체들이 유럽 시장에서 이미 상당한 기반을 확보했다. 미국은 같은 상황을 피하기 위해 정책을 신중하게 추진해야 한다”고강조했다.   이어 “미국이 중국 자동차 업체에 대응하는 과정에서 시간을 두고 정책을 검토할 필요가 있다”고 발언했다.   한편 매체는 “포드는 미국에서 전기차와 상용차 사업에 대한 투자를 이어가며 중국 업체와의 경쟁에 대응하고 있다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60882,
+            "published": "2026-09-30T02:41:09+00:00",
+            "text": "제목 : 골드만삭스, 월드론 차기 CEO 검토…솔로몬 퇴진 시점이 관건                                                                            *연합인포맥스* CNBC는 \"골드만삭스(NYS:GS) 이사회가 존 월드론을 차기 CEO로 검토하고 있으며 데이비드 솔로몬의 퇴진 시점이 관건이다”고 보도했다.   “골드만삭스 그룹의 이사회는 월드론 사장의 CEO 승계 시점을 논의하고 있다”고 설명했다.   이어 “월드론은 현재 골드만삭스의 사장 겸 최고운영책임자를 맡고 있으며 ‘18년부터 해당 직책을 수행해왔다”고 밝혔다.   이와 관련해 골드만삭스는 “이사회가 정기적으로 CEO 승계 계획을 논의하고 있지만 확정된 일정은 없다”고 언급했다.   한편 매체는 “월드론은 동사에서 장기간 투자은행 업무와 금융 부문을 이끌어온 인물로, 지난해에는 다른 투자회사들의 영입 제안에 대응하기 위해 8,000만달러 규모의 잔류 보너스를 받은 바 있다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60883,
+            "published": "2026-09-30T03:49:13+00:00",
+            "text": "제목 : 제이미 다이먼 “미국·유럽 대형 자유무역협정 필요”                                                                                  *연합인포맥스* CNBC는 \" JP모건체이스(NYS:JPM)의 제이미 다이먼 CEO가 미국과 유럽 간 대형 자유무역협정이 필요하다고 밝혔다\"고 보도했다.   이와 관련해 다이먼 CEO는 “유럽이 경제와 국방 분야에서 개혁을 추진할 경우 미국이 대규모 자유무역협정을 제안해야 한다”고 주장했다.  “미국과 유럽 간 자유로운 무역 관계가 서방 국가들의 경제적 협력을 강화할 수 있다”고 언급했다.   이어 매체는 “다이먼은 유럽의 자본시장과 은행제도 개혁, 방위산업 확대, 전략적 공급망 강화 등을 주요 조건으로 제시했다”고 밝혔다.   한편 “다이먼은 향후 협정에 캐나다, 멕시코, 일본, 한국, 호주, 필리핀 등을 포함하는 방안도 제시했다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60884,
+            "published": "2026-09-30T04:00:11+00:00",
+            "text": "제목 : 알래스카 에어라인스 CEO “보잉 737 맥스10 인증 추가 지연 우려                                                                        *연합인포맥스* CNBC는 \"알래스카 에어라인스(NYS:ALK)의 벤 미니쿠치 CEO가 보잉(NYS:BA) 737 맥스10의 인증 추가 지연을 우려하지 않는다고 밝혔다\"고 보도했다.   “알래스카 에어 그룹은 보잉의 737 맥스10을 주요 항공기 도입 계획에 포함하고 있다”고 설명했다.   이어 “737 맥스10은 복행 과정에서 항법 기능에 영향을 줄 수 있는 소프트웨어 문제가 확인되면서 미국 연방항공청(FAA)의 인증 일정이 지연되고 있다”고 밝혔다.   이와 관련해 미니쿠치 CEO는 “추가적인 인증 지연 가능성이 있더라도 당사의 항공기 도입 계획에 미치는 영향을 관리할 수 있다”고 언급했다.   이어 매체는 “알래스카 에어라인스는 737 맥스10에 새로운 프리미엄 객실을 적용하는 등 장거리 및 대륙횡단 노선에서 해당 기종의 활용을확대할 계획이다”고 전했다.   한편 “미국 연방항공청은 소프트웨어 수정안의 안전성을 확인한 이후 737 맥스10 인증 절차를 재개할 방침이다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60885,
+            "published": "2026-09-30T04:08:12+00:00",
+            "text": "제목 : 코인베이스벤처스·CMCC글로벌, 예측시장 유동성업체 레이븐에 투자                                                                      *연합인포맥스* CNBC는 \"코인베이스글로벌(NAS:COIN) 산하 코인베이스벤처스와 CMCC글로벌이 예측시장 유동성 공급업체 레이븐에 투자했다\"고 보도했다.   “레이븐은 ‘23년 설립된 거래업체로 칼시와 폴리마켓 등 예측시장에 유동성을 공급하고 있으며, 3000개가 넘는 계약에서 매수&middot;매도호가를 제공하고 있다”고 설명했다.   이어 “이번 투자 규모는 공개되지 않았으며, 레이븐의 투자 전 기업가치는 9000만달러로 평가됐다. CMCC글로벌 공동창업자 찰리 모리스는 레이븐 이사회에 합류한다”고 밝혔다.   “레이븐이 가상자산 거래에서 시작해 스포츠와 거시경제, 엔터테인먼트 등 예측시장으로 사업을 확대하고 있다”고 전했다.   한편 “코인베이스는 지난해 자체 거래 앱에 예측시장 서비스를 도입하며 관련 사업을 확대하고 있다”고 덧붙였다.",
+            "external_links": []
+          },
+          {
+            "post_id": 60886,
+            "published": "2026-09-30T04:47:15+00:00",
+            "text": "제목 : 디즈니, 조직 효율화 위해 300명 추가 감원                                                                                             *연합인포맥스* CNBC는 \" 월트 디즈니(NYS:DIS)가 조직 효율화를 위해 약 300명을 추가 감원한다\"고 보도했다.   “동사는 인사와 기술 부문을 중심으로 추가 인력 감축을 진행한다. 이번 감원은 올해 들어 세 번째 대규모 인력 감축으로, 앞선 두 차례 감원에서 약 1300명이 동사를 떠났다”고 설명했다.   이와 관련해 디즈니는 “비용 구조와 조직 운영을 효율화하기 위한 조치를 계속하고 있다”고 언급했다.   이어 매체는 “조시 다마로 CEO 취임 이후 디즈니가 인력과 판매&middot;관리비용을 포함한 비용 절감을 지속적으로 검토하고 있다”고 전했다.   한편 “이번 감원은 자발적 조기퇴직 프로그램이 종료된 직후 이뤄졌다”고 덧붙였다.",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 60868,
+          "published": "2026-09-29T05:55:14+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [
+          {
+            "post_id": 60887,
+            "published": "2026-09-30T05:00:12+00:00"
+          }
+        ],
+        "last_processed_id": 60886,
+        "last_processed_timestamp": "2026-09-30T04:47:15+00:00",
+        "latest_in_window_id": 60886,
+        "latest_in_window_timestamp": "2026-09-30T04:47:15+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 60887,
+          "published": "2026-09-30T05:00:12+00:00"
+        },
+        "latest_confirmed_id": 60887,
+        "latest_confirmed_timestamp": "2026-09-30T05:00:12+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "chinadagudong",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/chinadagudong",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4256,
+          "published": "2026-09-21T07:45:10+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4271,
+            4271
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4276,
+        "last_processed_timestamp": "2026-09-29T07:53:49+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4276,
+          "published": "2026-09-29T07:53:49+00:00"
+        },
+        "latest_confirmed_id": 4276,
+        "latest_confirmed_timestamp": "2026-09-29T07:53:49+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "merITz_tech",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/merITz_tech",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 18813,
+            "published": "2026-09-30T04:03:53+00:00",
+            "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  AI boom strains PCB supply chain as materials, equipment shortages persist into 2027 - 2H25 이후 AI 서버와 고속 네트워크 수요가 빠르게 증가하면서 PCB, IC 기판, 핵심 소재 전반의 공급이 타이트해진 상황 - 2026년에도 공급 개선 신호는 제한적이며, 공급 부족은 초기 Low CTE 및 Low Dk2 유리섬유 직물, HVLP4 동박 등 고급 소재에서 시작해 CCL, 고급 PCB, ABF 기판, 공정 장비, 소모품으로 확산 - 일부 중저가 소재와 범용 CCL 등급에서도 리드타임 장기화와 가격 인상이 나타나기 시작 - 2Q26 기준 고급 소재, PCB, 기판, 일부 공정 장비의 공급은 여전히 타이트한 상황 - PCB 및 기판 업체, 소재 업체, 장비 업체 모두 캐파를 확대하고 있으며, 신규 캐파는 2027~2029년에 걸쳐 순차 가동될 전망 - 다만 AI 수요가 계속 증가하고 스펙 요구가 높아지는 가운데, 고객 인증과 수율 램프업에도 시간이 필요해 단기적으로 추가 공급이 수급 격차를 완전히 해소하기는 어려울 전망 - 이에 PCB 공급망 타이트는 최소 2027년까지 지속될 가능성 - 대만 PCB 제조 공급망에는 Zhen Ding, Unimicron, Compeq Manufacturing, Tripod Technology, Gold Circuit, Kinsus, Nan Ya PCB, HannStar Board 등이 포함 - 주요 소재 업체로는 EMC, TUC, Iteq, Nan Ya Plastics, Co-Tech, Topoint, Key Ware, Taiwan Glass, Fulltech Fiber Glass 등이 있음 - 주요 장비 업체로는 C Sun Manufacturing, GPM, Group Up Industrial, Ampoc Far-East, Ta Liang Technology, Asia Metal Industries 등이 있음 - TPCA에 따르면 1H26 대만 PCB 소재 산업의 국내외 합산 생산액은 2,716억대만달러(+38.6% YoY)를 기록 - 성장은 주로 경성기판용 고주파·고속 CCL이 견인했으며, 유리섬유 직물과 동박 등 핵심 소재는 공급 부족이 지속 - 타이트한 캐파와 원재료 비용 상승으로 소재 업체들이 점진적으로 가격을 인상하면서 PCB 소재 생산액 증가에 기여 - 같은 기간 대만 PCB 장비 산업의 국내외 합산 생산액은 460.8억대만달러(+27.8% YoY)를 기록 - 기계식 드릴링 장비와 드릴비트가 특히 강한 성장세를 보임 - PCB 층수와 두께가 증가하면서 드릴링 난이도가 높아지고 관련 장비, 공구, 소재 사용량도 함께 증가하는 구조 - 2026년 AI 서버와 고속 네트워크 수요 확대는 대만 PCB 공급망 전반의 성장을 견인하는 동시에 소재와 공정 장비의 기술 발전도 가속화 - 해당 흐름은 올해 대만 PCB 산업 생산액이 다시 사상 최대치를 기록할 가능성을 높이는 요인 - TPCA는 2H26 AI 애플리케이션 확대와 AI 안경, 위성통신 등 신흥 시장 성장이 추가 모멘텀으로 작용할 것으로 전망 - 2H26 대만 PCB 제조업의 국내외 합산 생산액은 6,118억대만달러(+24.5% YoY)로 증가할 전망 - 2026년 대만 PCB 제조업 연간 생산액은 처음으로 1조대만달러를 넘어 1조 1,365억대만달러(+24.2% YoY)에 달할 것으로 예상 - AI 인프라 수요 확대는 PCB 제조뿐 아니라 업스트림 소재와 장비까지 성장 효과를 확산시키고 있음 - 이는 AI가 단순한 일회성 사이클 수요 증가를 넘어 공급망 내 가치 배분 구조까지 재편하고 있음을 시사 - PCB 기술이 계속 진화하면서 기존 공급업체들의 경쟁 지위가 바뀔 수 있으며, 신규 진입업체에도 기회가 생길 가능성 - 향후 AI 플랫폼 업그레이드 속도를 따라가고 기술 변화를 신규 제품 가치로 전환할 수 있는지가 대만 PCB 산업의 경쟁력 강화 여부를 좌우할 전망 https://buly.kr/15RjeQe  (Digitimes) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시 자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+            "external_links": [
+              "https://buly.kr/8eoJN7z"
+            ]
+          }
+        ],
+        "boundary": {
+          "post_id": 18793,
+          "published": "2026-09-29T07:41:45+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            18795,
+            18796
+          ],
+          [
+            18798,
+            18799
+          ],
+          [
+            18801,
+            18802
+          ],
+          [
+            18808,
+            18808
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 18813,
+        "last_processed_timestamp": "2026-09-30T04:03:53+00:00",
+        "latest_in_window_id": 18813,
+        "latest_in_window_timestamp": "2026-09-30T04:03:53+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 18813,
+          "published": "2026-09-30T04:03:53+00:00"
+        },
+        "latest_confirmed_id": 18813,
+        "latest_confirmed_timestamp": "2026-09-30T04:03:53+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "china_kis",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/china_kis",
+            "attempts": [
+              "1:URLError",
+              "2:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 3967,
+            "published": "2026-09-30T01:37:29+00:00",
+            "text": "9월 중국 PMI: 기준점 상회  기준점 상회하며, 다시 경기확장국면 진입.  특히 건설업과 서비스업 지표가 예상을 상회했고, 물가 지표가 전월보다 크게 반등했습니다.  ==========  -제조업: 50.1 (예상 50.1, 8월 49.8) -비제조업: 50.2 (예상 49.8, 8월 49.0)  . 건설업: 50.3 (8월 46.9)  . 서비스업: 50.2 (8월 49.3)  (세부 지표)  -신규주문: 50.5 (8월 50.6)  -신규수출주문: 50.0 (8월 50.1) -생산: 51.7 (8월 50.4) -원자재 구입가격: 60.8 (8월 56.6) -출고가격: 54.0 (8월 50.4) 출처: 국가통계국, 블룸버그 컨센서스",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 3948,
+          "published": "2026-09-18T07:12:40+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 3967,
+        "last_processed_timestamp": "2026-09-30T01:37:29+00:00",
+        "latest_in_window_id": 3967,
+        "latest_in_window_timestamp": "2026-09-30T01:37:29+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 3967,
+          "published": "2026-09-30T01:37:29+00:00"
+        },
+        "latest_confirmed_id": 3967,
+        "latest_confirmed_timestamp": "2026-09-30T01:37:29+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "GlobalTechMoon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/GlobalTechMoon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 1522,
+          "published": "2026-09-10T21:54:04+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 1541,
+        "last_processed_timestamp": "2026-09-29T22:22:23+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 1541,
+          "published": "2026-09-29T22:22:23+00:00"
+        },
+        "latest_confirmed_id": 1541,
+        "latest_confirmed_timestamp": "2026-09-29T22:22:23+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_revolution",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_revolution",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4657,
+          "published": "2026-09-17T21:59:01+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4663,
+            4663
+          ],
+          [
+            4666,
+            4666
+          ],
+          [
+            4677,
+            4677
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4678,
+        "last_processed_timestamp": "2026-09-29T21:25:06+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4678,
+          "published": "2026-09-29T21:25:06+00:00"
+        },
+        "latest_confirmed_id": 4678,
+        "latest_confirmed_timestamp": "2026-09-29T21:25:06+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "KISemicon",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/KISemicon",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 4683,
+          "published": "2026-09-09T21:53:58+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            4687,
+            4687
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 4703,
+        "last_processed_timestamp": "2026-09-29T22:00:57+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 4703,
+          "published": "2026-09-29T22:00:57+00:00"
+        },
+        "latest_confirmed_id": 4703,
+        "latest_confirmed_timestamp": "2026-09-29T22:00:57+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "joonsungkim",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/joonsungkim",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [],
+        "boundary": {
+          "post_id": 5942,
+          "published": "2026-09-01T22:34:28+00:00"
+        },
+        "unresolved_id_gaps": [],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5961,
+        "last_processed_timestamp": "2026-09-29T22:40:16+00:00",
+        "latest_in_window_id": null,
+        "latest_in_window_timestamp": null,
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5961,
+          "published": "2026-09-29T22:40:16+00:00"
+        },
+        "latest_confirmed_id": 5961,
+        "latest_confirmed_timestamp": "2026-09-29T22:40:16+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": true
+      },
+      {
+        "handle": "auto_call",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/auto_call",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 5644,
+            "published": "2026-09-30T03:59:58+00:00",
+            "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] KAMA Auto Daily (26.09.30) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call [산업동향] □ 중국 정부, 2030년 전고체 배터리 초기 상용화 목표 공식화 - 중국 정부, 2030년 전고체 배터리 초기 대규모 적용 국가목표 공식화 (7개 부처 공동, '신형 배터리 산업 발전 15차 5개년 계획' 발표) - 계획: 2030년 신에너지차 비중 70% 목표와 연계된 배터리 산업 육성 계획 - 전고체 배터리를 핵심기술 최우선 순위로 명시, 이온전도도 향상과 충방전 수명 안정성 확보에 집중 지원 - 전고체 배터리 세부 기술 추진 과제 - 양극·음극 계면 접촉 개선, 압력 시스템 엔지니어링 고도화, 고성능 고체전해질 대량생산 체계 구축 추진 - 고전압·고용량 양극재와 리튬금속 기반 음극재 개발 병행, 무음극 설계 기술 개발도 지원대상 포함 - 전고체 배터리 생산용 등압기 등 전문 제조장비 개발 가속화 계획 - 성능·품질 목표 수치 - 리튬배터리 충방전 수명 1만 5,000회까지 향상 목표 - 선도기업 제품 결함률은 PPB(10억분의 1)급으로 낮추는 목표 설정 - 나트륨 배터리는 저온환경 성능개선·에너지밀도 향상 추진 - 흐름배터리와 함께 육성, 리튬·나트륨·흐름 배터리 공급체계 구축 - 공급망·재활용·구조조정 방침 - 자국 내 리튬·코발트 등 핵심광물 탐사·개발 촉진, 배터리업계 M&A·구조조정 적극 지원 - 판매량 비례 폐배터리 수거시스템 의무화, 주요 수출시장에 현지 재활용시설 건립 장려 - 신에너지차 배터리에 디지털 신원관리 시스템 도입, 국제 통용 가능한 배터리여권 도입방안 검토 - 9월 11일 발표된 '15차 지능형 커넥티드 신에너지차 산업발전계획'과 연계 - 2030년까지 중국 내 신차 판매 중 신에너지차 비중 70% 목표와 연계되어 있음 □ Nissan 북미회장, 중국 완성차 업체 2~3년 내 멕시코 현지생산 전망 - 중국 완성차 업체, 2~3년 내 멕시코 현지생산 가능성 - Nissan America의 Christian Meunier 회장은 중국 업체들이 향후 2~3년 내 멕시코에서 현지생산을 시작할 것으로 전망 - 미국 시장 진입은 최소 5년 이후가 될 것으로 예상 - 중국 브랜드가 멕시코 현지생산에 나설 경우 관세·물류비 절감으로 가격 경쟁력이 더욱 높아질 가능성 - Meunier 회장은 향후 5년 자동차 시장의 핵심 경쟁력을 원가 경쟁력으로 평가 - Nissan, 멕시코 원가 절감과 중국 개발 차량 활용으로 대응 - 멕시코 사업의 원가 경쟁력을 높이고 중국에서 개발·생산한 차량을 중남미 시장에 투입하는 전략 - 중국 개발 픽업트럭 「Frontier Pro」와 전기 세단 「N7」을 멕시코·중남미 등에 출시할 계획 - 중국의 개발 속도와 공급망 경쟁력을 글로벌 제품 전략에 활용하는 방향 - 북미 시장, 중국 업체의 현지생산 여부가 핵심 변수 - 미국은 관세와 중국계 커넥티드카 규제로 중국 업체의 직접 진입을 제한 중 - 반면 미국 내 생산과 고용을 전제로 중국 업체의 현지투자를 수용할 가능성도 제기 - 향후 중국 업체의 북미 진입은 완성차 수출보다 멕시코·미국 현지 생산 확대 여부가 핵심 변수 □ Nissan, 2030년까지 미국 생산 비중 80%로 확대 계획 - Nissan, 2030년까지 美 판매차량 현지 생산 비중을 80%로 확대 계획 발표 (Christian Meunier, Nissan Americas 매니지먼트 커미티 의장, 9월 28일 요코하마 브리핑) - 현재 비중: 65%, 트럼프 행정부의 대일 관세 부과 전 40%에서 상승 - 목표 배경: 관세 대응을 위한 완전 현지화 전략, 부품까지 포함 - 동시에 Rogue 플러그인 하이브리드의 북미 생산을 출시 몇 달 만에 중단 - 후속 모델: e-Power 하이브리드 방식 Rogue, 일본에서 수입해 11월 출시 - 수요 배경: 정부 인센티브 축소로 美 PHEV 수요 급감 - 현지화 잔여 격차는 관세에 취약한 멕시코 생산분에서 주로 발생 - 멕시코 공장 현황: Aguascalientes·CIVAC(폐쇄)가 과거 美 판매의 3분의 1 이상 공급, 25% 관세로 Sentra·Kicks 등 저가 모델에 대당 2500~3000달러 추가 비용 발생 - Aguascalientes 공장은 BYD·Geely 등 중국 업체로 매각이 검토됐으나(2026년 2월 보도) 이후 업데이트 없음 - Rogue·Pathfinder·Frontier 3개 모델이 현재 美 판매의 55%를 차지, Re:Nissan 구조조정과 병행 - Meunier, 한때 미국 시장에서 회사의 투쟁 의지가 약해졌었다고 평가 - 소매 점유율: 기존 6~7%에서 절반 가까이 축소된 바 있음 □ VW·Gotion, 유럽·모로코 배터리 생산거점 확대 계획 - VW·Gotion High-Tech, 유럽·북아프리카에 총 32.2억유로 투자 - 양사는 스페인·슬로바키아·모로코에 3개 생산시설 구축 계획 - Gotion이 약 16억유로, Volkswagen이 비슷한 규모를 부담 - 완공 시 연간 리튬이온 배터리 37.5GWh와 양극재 10만톤 생산능력 확보 - 스페인 Valencia 프로젝트가 최대 규모 - PowerCo가 운영하는 Valencia 생산거점에 총 22.6억유로 투자 - 연간 배터리 생산능력을 29.1GWh까지 확대할 계획 - 유럽 공장에서 생산되는 배터리 셀은 주로 Volkswagen에 공급 - Gotion High-Tech는 유럽 주요 배터리 셀 생산거점 개발에도 참여 - Gotion High-Tech, 해외 생산 확대와 함께 글로벌 점유율 상승 - 2026년 1~7월 Gotion의 EV용 배터리 공급량은 34GWh로 전년 동기 대비 44.2% 증가 - 글로벌 시장점유율은 3.9%에서 4.7%로 상승 - CATL·BYD·CALB·Gotion High-Tech 등 중국 4개 업체의 합산 글로벌 점유율은 64.4% - 중국 업체들은 제조원가 경쟁력으로 해외 현지생산 확대를 추진 - Volkswagen, Gotion High-Tech 지분은 24.3%에서 19%로 축소 계획 - Volkswagen은 Gotion High-Tech 지분 9,600만주를 허페이시 정부 계열 투자회사에 23억위안에 매각할 계획 - 지분 축소와 별개로 유럽 생산시설 공동투자를 통해 양사의 전략적 협력은 지속 [간략뉴스] □ Tesla, 전기 대형트럭 'Semi' 본격 양산 돌입 - Tesla, 네바다 스파크스 공장에서 전기트럭 'Semi' 전용 생산라인을 가동하며 첫 공개 9년 만에 본격 양산에 돌입 - 표준형(1회 충전 약 523km, 약 26만달러)과 장거리형(약 805km, 약 29만달러)을 판매하며, 美 디젤가격이 갤런당 6달러를 넘어서면서 TCO 경쟁력이 부각돼 에인라이드가 24개월간 500대 도입을 계획하는 등 펩시코·DHL·US Foods가 파일럿 운영 중. □ GAC, FAW Toyota 지분 50% 인수 추진 - GAC, FAW Toyota 지분 50% 인수 계획 - 인수 대금은 GAC의 신주(주당 5.75위안) 발행으로 지급하며, 거래 완료 시 FAW Group이 GAC의 2대 주주로 올라서 Toyota의 중국 내 FAW·GAC 이원화 합작 구조에도 변화가 예상. □ Changan, EV 브랜드 Avatr·Deepal 통합 작업 착수 - Changan Automobile, 지난 28일 Avatr·Deepal 브랜드 통합 작업에 착수 - 두 브랜드를 연간 글로벌 판매량 150만대, 해외 판매 비중 40% 이상의 브랜드 그룹으로 육성한다는 목표로 'AD 시너지 개발 부문'을 신설해 기획·마케팅·인사·재무 등을 공동 운영하되, 각 브랜드의 독립적 운영 체계는 유지할 방침. 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call *컴플라이언스 검 필",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 5624,
+          "published": "2026-09-17T08:28:11+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            5632,
+            5632
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 5644,
+        "last_processed_timestamp": "2026-09-30T03:59:58+00:00",
+        "latest_in_window_id": 5644,
+        "latest_in_window_timestamp": "2026-09-30T03:59:58+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 5644,
+          "published": "2026-09-30T03:59:58+00:00"
+        },
+        "latest_confirmed_id": 5644,
+        "latest_confirmed_timestamp": "2026-09-30T03:59:58+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      },
+      {
+        "handle": "HANAchina",
+        "paths": [
+          {
+            "url": "https://telegram.me/s/HANAchina",
+            "attempts": [
+              "1:OK"
+            ]
+          },
+          {
+            "url": "https://telegram.me/s/HANAchina?before=69651",
+            "attempts": [
+              "1:OK"
+            ]
+          }
+        ],
+        "posts": [
+          {
+            "post_id": 69646,
+            "published": "2026-09-30T00:14:12+00:00",
+            "text": ">>“지난 2년간 가장 정확했던” JP Morgan 트레이딩 데스크, 다시 강세 전환  •JP Morgan 트레이딩 데스크가 다시 강세로 전환함. 근거는 경기지표의 예상 상회, 소비자 경기의 견조함, 낮은 수준의 이익 전망, 금리 상승세 안정, 기술적 지표 개선 등 5가지 •앞서 8월 31일 강세로 전환한 이후 Nasdaq 100 매수·Russell 2000 매도 페어 트레이드의 누적 수익률은 8%를 넘어섰으며, 이번 강세 전환의 설득력이 더욱 높아졌다고 평가함. •전략적으로는 기술주를 여전히 핵심 롱 포지션으로 유지하되, 헤지 수단은 Russell 2000 매도에서 파생상품으로 전환함. 다만 장기적인 금리 인상 리스크는 여전히 존재한다고 지적 >“过去两年最准”的摩根大通交易台“翻多”  https://wallstreetcn.com/articles/3782782#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782782#from=ios"
+            ]
+          },
+          {
+            "post_id": 69647,
+            "published": "2026-09-30T00:15:43+00:00",
+            "text": ">>4대 호재에 국제유가 하락 •화요일 카타르가 미국·이란 협상이 지속적으로 진전되고 있다고 밝히고, 사우디의 동서 송유관 수송이 재개, IEA가 비축유 방출을 준비하고 있다는 소식. 여기에 트럼프가 러시아 제재 완화를 지지한다는 보도까지 나오면서 4가지 호재 동시에 등장 •이에 WTI 원유 선물은 하루 3% 이상 하락하며 다시 배럴당 90달러 아래로 떨어졌음. 다만 브렌트 현물 가격은 여전히 배럴당 120달러를 기록하고 있어 실제 원유 공급 부족 상황은 완화되지 않았음  •호르무즈 해협 정세도 계속 불안정하며, 골드만삭스 애널리스트는 시장의 오판 위험이 여전히 “매우 크다”고 경고 >四大利好齐放，国际油价应声走低  https://wallstreetcn.com/articles/3782781#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782781#from=ios"
+            ]
+          },
+          {
+            "post_id": 69648,
+            "published": "2026-09-30T01:25:44+00:00",
+            "text": ">>미 국채 수익률 지속 상승·미 증시 시장폭 지속 악화, 미 증시 지수는 여전히 견조한 가운데 다음 방향은? (중국언론)  •S&P500 지수는 여전히 흔들림이 없지만, 내부는 이미 심각하게 훼손된 상태. 중위수 종목은 한 달간 4.5% 이상 하락했고, 실질금리 상승폭은 2013년 이후 가장 나쁜 수준을 기록함. 골드만삭스는 금리 상승 속도가 이미 임계선을 넘어섰다고 경고 •더 위험한 것은 330억달러 규모의 연기금 매도와 53억달러 규모의 CTA 매도 압력이 분기말을 맞아 동시에 겹치고 있다는 점 •일부 분석에서는 이러한 롱·숏 간 괴리가 강세론자들이 기대하는 방식으로 완만하게 축소되지는 않을 것. 결국 저항하던 쪽이 최종적으로 굴복하고 주가가 하방 돌파할 때까지 이어질 것이라는 분석 >美债收益率持续走高、美股广度持续恶化，美股指数却依旧抗跌，下一步走向何方？  https://wallstreetcn.com/articles/3782783#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782783#from=ios"
+            ]
+          },
+          {
+            "post_id": 69649,
+            "published": "2026-09-30T01:41:54+00:00",
+            "text": "[中 9월 통계국PMI: 시장 예상 부합] > 9월 제조업 PMI 50.1 (예상 50.1/ 8월 49.8) • 신규주문 50.5 (8월 50.6) • 생산 51.7 (8월 50.4) >9월 비(非)제조업 PMI 50.2 (예상 49.2 / 8월 49.0) • 서비스업 50.2 (8월 49.3) • 건축업 50.3 (8월 46.9) **제조업 3개월만에 50선 회복, 동기 추세의 상단 유지하고 생산•신규주문 모두 양호. 다만, 신규주문 불안정하고 가격과 재고 지표 부정적, 향후 마진율 압박 확대 예상 **비제조업은 컨센 대폭 상회. 여전히 동기 추세의 최하단이나 당국 부양책 효과 및 성수기 효과 반영하며 반등. 후속 조치 10-11월 반등 유도 기대되나 내수 경기 추세적인 회복으로 보기에는 무리  **주식시장 영향 중립 이상\n[中 9월 통계국PMI: 시장 예상 부합] > 9월 제조업 PMI 50.1 (예상 50.1/ 8월 49.8) • 신규주문 50.5 (8월 50.6) • 생산 51.7 (8월 50.4) >9월 비(非)제조업 PMI 50.2 (예상 49.2 / 8월 49.0) • 서비스업 50.2 (8월 49.3) • 건축업 50.3 (8월 46.9) **제조업 3개월만에 50선 회복, 동기 추세의 상단 유지하고 생산•신규주문 모두 양호. 다만, 신규주문 불안정하고 가격과 재고 지표 부정적, 향후 마진율 압박 확대 예상 **비제조업은 컨센 대폭 상회. 여전히 동기 추세의 최하단이나 당국 부양책 효과 및 성수기 효과 반영하며 반등. 후속 조치 10-11월 반등 유도 기대되나 내수 경기 추세적인 회복으로 보기에는 무리  **주식시장 영향 중립 이상",
+            "external_links": []
+          },
+          {
+            "post_id": 69651,
+            "published": "2026-09-30T01:46:33+00:00",
+            "text": ">>중국 혁신 신약 테마 재차 강세, CanSino Bio 20% 상한가  •중국 개장 혁신 신약 테마 강세 유지 CanSino Bio가 20% 상한가, Tasly Pharmaceutical, Harbin Pharmaceutical, Keymed Biosciences, Auron Pharmaceutical, Walvax Biotechnology 동반 강세  •9월 29일 Summit이 AstraZeneca가 자사에 20억달러를 출자해 전략적 지분투자를 진행, Ivonescimab과 AstraZeneca의 Sonesitatug Vedotin(Sone-Ve, CLDN18.2 ADC)을 활용해 다양한 위장관 종양 치료를 위한 임상 연구를 주도 •동시에 양측은 Ivonescimab과 AstraZeneca가 보유한 여러 ADC 약물 및 기타 항암제의 병용요법에 대한 임상 연구도 추가로 추진할 예정",
+            "external_links": []
+          },
+          {
+            "post_id": 69653,
+            "published": "2026-09-30T01:54:53+00:00",
+            "text": ">>CATL 헝가리 데브레첸 신규 배터리 셀 공장 정식 생산 개시 (중국언론)  •최군 CATL의 헝가리 데브레첸 신규 배터리 셀 공장이 정식으로 생산을 시작. 중국 기업의 해외 투자 중 규모가 가장 큰 동력 배터리 생산기지로, 해당 프로젝트의 계획 생산능력은 100GWh에 달함. 중국 배터리 산업이 해외에 구축한 단일 제조 프로젝트 중 최대 규모임. •해당 프로젝트의 총 투자액은 약 73.4억유로이며, 부지는 약 221헥타르. 데브레첸 남부 경제구에 위치하며, 중동부 유럽 지역에서 규모가 가장 큰 동력 배터리 제조단지이자 헝가리 역사상 유치한 단일 FDI 프로젝트 중 최대 규모. 전체 생산능력이 가동되면 연간 100GWh의 생산능력으로 100만대 이상의 전기차에 배터리를 공급할 수 있음",
+            "external_links": []
+          },
+          {
+            "post_id": 69654,
+            "published": "2026-09-30T01:55:35+00:00",
+            "text": "[중국 9월 RatingDog PMI: 서프라이즈] 9월 제조업 PMI 52.1 (예상 51.7 / 전월 51.5) 9월 서비스업 PMI 51.6 (예상 51.3/ 전월 51.4) •컨센 상회, 수출 기업 비중 높아 5개월 최고 기록 **참고 : 9월부터 차이신 PMI RatingDog으로 변경. 중국 관방 제조업 PMI는 국유, 중공업, 내수, 정부투자 노출도가 높고, 기존 차이신은 민영, 중소, 경공업, 수출•소비 노출도가 높음",
+            "external_links": []
+          },
+          {
+            "post_id": 69655,
+            "published": "2026-09-30T02:04:25+00:00",
+            "text": "•탄산리튬 선물 하락세 유지  •개장 11.81만위안/톤 (-1.1%)",
+            "external_links": []
+          },
+          {
+            "post_id": 69656,
+            "published": "2026-09-30T02:23:53+00:00",
+            "text": ">>MediaTek, Google TPU 물량 취소 우려 과도하다는 외국계 평가 (대만공상시보)  •시장에서는 차세대 Google TPU의 첨단 패키징과 Intel EMIB-T 기판 공급을 둘러싼 병목 우려로 MediaTek의 TPU 물량 확대에 의문이 제기됨. 특히 TPU 물량 취소 가능성까지 거론됐으나 MediaTek은 “사실이 아닌 소문”이라고 반박 •미국계 외국계는 시장이 TPU 실행 리스크를 과도하게 해석했다고 판단하고, 2027·2028년 TPU 출하량 전망을 각각 400만개, 관련 매출 전망을 각각 180억달러·400억달러로 유지 •TPU v8 이후 MediaTek의 Google TPU 시장점유율이 추가 확대될 가능성이 있으며, Google과의 협력도 후속 세대로 이어지며 확대될 것으로 전망 •향후 핵심은 첨단 패키징 공급, 수율 및 양산 진행 상황임. TPU가 예정대로 양산되면 AI ASIC이 향후 2년간 MediaTek의 주요 성장동력 중 하나가 될 전망 >《半導體》TPU掉單疑雲壓頂 聯發科駁斥、外資反喊過度解讀  https://www.ctee.com.tw/news/20260930700679-430201",
+            "external_links": [
+              "https://www.ctee.com.tw/news/20260930700679-430201"
+            ]
+          },
+          {
+            "post_id": 69657,
+            "published": "2026-09-30T02:25:58+00:00",
+            "text": ">>유리 기판 부상, 대만 패널업체 잇따라 진입 (대만공상시보)  •Nvidia가 차세대 AI 칩 패키징에 유리 기판 도입을 검토한다는 외신 보도로 대만 패널·유리 가공업체들의 관련 사업 진출이 주목받고 있음. 빠르면 2028년 이전 도입 가능성이 거론 •유리 기판은 높은 평탄도와 치수 안정성을 바탕으로 대형 칩 패키징을 지원하고 기판 휨 위험을 낮춤. Nvidia는 독일 장비업체 SCHMID 등과 협력하고 있으며, 대만·한국·일본 기판업체들의 기술 개발도 추진 중인 것으로 전해짐 •AUO는 Corning과 유리 코어 기판(GCS) 기술을 공개하고 TGV·RDL 공정을 개발 중이며, Innolux도 TGV 기술을 고객사와 개발·검증하고 있음. G-TECH과 TPK-KY 역시 관련 가공기술 및 시제품 생산에 착수 •다만 현재는 기술 개발·검증 단계로, 대규모 상용화까지는 공정 수율과 고객 인증을 넘어야 함 >玻璃基板崛起 面板廠搶上車  https://www.ctee.com.tw/news/20260930700073-439901",
+            "external_links": [
+              "https://www.ctee.com.tw/news/20260930700073-439901"
+            ]
+          },
+          {
+            "post_id": 69658,
+            "published": "2026-09-30T02:27:20+00:00",
+            "text": "**확실히 높은 선호도  https://v.daum.net/v/20260930112305348",
+            "external_links": [
+              "https://v.daum.net/v/20260930112305348"
+            ]
+          },
+          {
+            "post_id": 69659,
+            "published": "2026-09-30T02:28:14+00:00",
+            "text": "**화보 추가  https://v.daum.net/v/20260930110545178",
+            "external_links": [
+              "https://v.daum.net/v/20260930110545178"
+            ]
+          },
+          {
+            "post_id": 69660,
+            "published": "2026-09-30T02:57:14+00:00",
+            "text": "•항셍 바이오테크 +3.7%  >恒生生物科技指数涨超4%，金斯瑞生物科技涨超11%，英矽智能涨超10%，石药集团涨超6%。 （来自华尔街见闻）",
+            "external_links": []
+          },
+          {
+            "post_id": 69661,
+            "published": "2026-09-30T02:58:59+00:00",
+            "text": ">>CICC: 주택담보대출 이자 보조는 ‘ 가계 디레버리징 추세 전환’을 목표 로, PSL 금리 인하는 정부·국유기업의 레버리지 확대를 유도 •CICC는 주택담보대출 이자 보조에 따른  연간 재정지출이 약 180억위안이며, 적용 범위가 광범위하고 중저등급 도시를 보다 중점적으로 지원  판단 •PSL 금리 인하 및 ‘6개 네트워크’로의 지원 범위 확대를 통해 매년 평균 대출 증가율을 1.4%p 끌어올릴 수 있음 •이번 두 정책이 함께 작용하면서 한편으로는 가계 부문의 내수를 부양, 지속되고 있는 가계 디레버리징 추세를 전환하는 한편, 정부와 국유기업의 레버리지 확대를 통해 ‘6개 네트워크’ 등 인프라 관련 대출 투입을 확대할 수 있다고 분석 •향후 전면적인 지급준비율 인하와 금리 인하도 여전히 기대할수 있음  >中金：房贷贴息旨在“扭转居民去杠杆态势”，PSL降息鼓励政府、国企加杠杆  https://wallstreetcn.com/articles/3782790#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782790#from=ios"
+            ]
+          },
+          {
+            "post_id": 69662,
+            "published": "2026-09-30T03:00:54+00:00",
+            "text": ">>CICC: 주택담보대출 이자 보조는 ‘가계 디레버리징 추세 전환’을 목표로, PSL 금리 인하는 정부·국유기업의 레버리지 확대를 유도  •CICC는 주택담보대출 이자 보조에 따른 연간 재정지출이 약 180억위안이며, 적용 범위가 광범위하고 중저등급 도시를 보다 중점적으로 지원 판단  •PSL 금리 인하 및 ‘6개 네트워크’로의 지원 범위 확대를 통해 매년 평균 대출 증가율을 1.4%p 끌어올릴 수 있음  •이번 두 정책이 함께 작용하면서 한편으로는 가계…\n**가계의 욕망(기대 수익률)이 조금이라도 살아나야... 아직도 대도시 임대수익률이 장기금리를 하회하는 구도에서는 더 과감한 심리 전환 촉진 필요",
+            "external_links": []
+          },
+          {
+            "post_id": 69663,
+            "published": "2026-09-30T03:01:34+00:00",
+            "text": "**중국 입장에서 가장 상대하기 어려운  https://v.daum.net/v/20260930115546301",
+            "external_links": [
+              "https://v.daum.net/v/20260930115546301"
+            ]
+          },
+          {
+            "post_id": 69664,
+            "published": "2026-09-30T03:46:03+00:00",
+            "text": ">>아이폰 18 Pro 시리즈, 중국 첫 주 판매량 전년비 12% 증가하며 애플 1위 도약 •Counterpoint, 중국 스마트폰 주간 판매량 추적 보고서에 따르면, 7월 이후 중국 스마트폰 주간 판매량은 전년비 두 자릿수 감소세를 지속하고 있음. 메모리 비용 상승의 영향으로 소비자 수요가 계속 부진하지만, 9월 신제품 출시 사이클이 시작되면서 시장은 전월비 회복할 것으로 예상 •아이폰 18 Pro 시리즈의 출시 첫 3일간 판매량은 38주차 중 해당 3일만 집계, 아이폰 17 Pro 시리즈 출시 첫 주 판매량 대비 전년비 12% 증가했음. •이러한 강한 초반 판매 실적에 힘입어 애플은 38주차 주간 판매량 기준 1위로 올라섰으며, 중국 스마트폰 시장 점유율은 33%를 기록",
+            "external_links": []
+          },
+          {
+            "post_id": 69665,
+            "published": "2026-09-30T03:47:26+00:00",
+            "text": "•애플의 iPhone Duo 올해 600만대 판매 전망 (Counterpoint)  >Counterpoint预测：苹果iPhone Duo今年将售出600万部。 （来自华尔街见闻）",
+            "external_links": []
+          },
+          {
+            "post_id": 69666,
+            "published": "2026-09-30T03:50:16+00:00",
+            "text": ">>Anthropic-SpaceX 컴퓨팅 계약 규모 공개, 최대 845억달러…기존 공개액의 2배 •Anthropic의 IPO 투자설명서에 따르면, Anthropic이 SpaceX와 체결한 컴퓨팅 임대 계약의 총액은 최대 845억달러에 달하는 것으로 나타났음. 이는 앞서 SpaceX가 IPO 서류에서 공개한 약 450억달러를 크게 웃도는 규모 •계약 기간은 2029년까지이며, 대부분의 계약 조건은 90일 전에 통보하면 취소할 수 있음 •한편 Anthropic의 향후 10년간 AI 인프라 총 지출은 최소 5,180억달러에 이를 것으로 예상 >Anthropic与SpaceX算力协议规模曝光，最高达845亿美元较此前披露翻倍  https://wallstreetcn.com/articles/3782801#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782801#from=ios"
+            ]
+          },
+          {
+            "post_id": 69667,
+            "published": "2026-09-30T03:54:37+00:00",
+            "text": ">>골드만삭스, 에이전트형 AI 소비 시대 분석: 이커머스 분야 최대 수혜자는 누구? •AI 에이전트가 쇼핑 과정을 다시 바꾸고 있음. 기존의 ‘사용자가 직접 검색하고 주문’하는 방식에서 ‘AI가 수요를 파악하고, 상품을 선별하고, 결제를 실행’하는 방식으로 변화하고 있음 •골드만삭스, 가치는 점점 소비자의 구매 의도를 따라 이동하게 됨. 휴지·세제 등 위험과 복잡성이 낮은 품목부터 AI 에이전트가 먼저 구매 과정을 맡게 되며, 이에 따라 광고·결제·신원 인증도 함께 재편될 전망. 결국 핵심 경쟁은 단 하나, 누가 ‘기본적으로 선택되는 위치’를 차지하느냐에 있음 >高盛详解代理式AI消费时代：谁将成为电商领域的最大赢家？  https://wallstreetcn.com/articles/3782802#from=ios",
+            "external_links": [
+              "https://wallstreetcn.com/articles/3782802#from=ios"
+            ]
+          },
+          {
+            "post_id": 69668,
+            "published": "2026-09-30T03:56:08+00:00",
+            "text": "•중국 오전 반도체 -2.2% 최하위  •부양책 발표 부동산 +0.8% 선방\n•중국 오전 반도체 -2.2% 최하위  •부양책 발표 부동산 +0.8% 선방",
+            "external_links": []
+          },
+          {
+            "post_id": 69670,
+            "published": "2026-09-30T04:06:52+00:00",
+            "text": ">>IDC 보고서: 상반기 AGIBOT 출하량·매출 선두, 중국은 글로벌 휴머노이드 로봇 시장 성장의 중요 엔진 •IDC는 글로벌 휴머노이드 로봇 시장은 폭발적인 성장세를 이어가고 있음. 2026년 상반기 글로벌 휴머노이드 로봇 출하량은 약 2.5만대로 전년비 432.1% 증가했으며, 산업은 기술 검증 단계에서 상용화·실제 적용 단계로 빠르게 전환 •중국 로봇 시장도 빠른 성장세를 유지, 출하량은 1.9만대를 넘어 글로벌 시장의 약 77.9%를 차지했음 주목할 점은 글로벌 체화지능 분야의 선두 업체인 중국 AGIBOT의 출하량이 8,600대를 넘어 글로벌 순위에서 선두를 기록했다는 점",
+            "external_links": []
+          },
+          {
+            "post_id": 69671,
+            "published": "2026-09-30T04:09:36+00:00",
+            "text": "•중국 CSI 300은 당사 하반기 예상 밴드의 하단(4,250-5,600pt)까지 다시 하락 •대외 고금리, 내수•유동성 둔화 반영  **Forward PE 11.5배 수준, 1/4분기까지 바라볼때 적극 매수 의견 유지",
+            "external_links": []
+          }
+        ],
+        "boundary": {
+          "post_id": 69630,
+          "published": "2026-09-29T21:46:22+00:00"
+        },
+        "unresolved_id_gaps": [
+          [
+            69632,
+            69632
+          ],
+          [
+            69643,
+            69643
+          ],
+          [
+            69650,
+            69650
+          ],
+          [
+            69652,
+            69652
+          ],
+          [
+            69669,
+            69669
+          ]
+        ],
+        "pending_after_cutoff": [],
+        "last_processed_id": 69671,
+        "last_processed_timestamp": "2026-09-30T04:09:36+00:00",
+        "latest_in_window_id": 69671,
+        "latest_in_window_timestamp": "2026-09-30T04:09:36+00:00",
+        "status": "FALLBACK_LIVE",
+        "newest": {
+          "post_id": 69671,
+          "published": "2026-09-30T04:09:36+00:00"
+        },
+        "latest_confirmed_id": 69671,
+        "latest_confirmed_timestamp": "2026-09-30T04:09:36+00:00",
+        "preferred_path": "telegram.me",
+        "no_new_item": false
+      }
+    ],
+    "terminal_totals": {
+      "DIRECT_LIVE": 0,
+      "POST_LIVE": 0,
+      "FALLBACK_LIVE": 10,
+      "CORROBORATED_LIVE": 0,
+      "STALE_WARNING": 0,
+      "BLOCKED": 0,
+      "TOTAL": 10
+    },
+    "total_external_discovery_calls": 0,
+    "excluded_handles_accessed": 0
+  },
+  "global_research": {
+    "sources": {
+      "TrendForce": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official News and Press Center crossed Sep29 pre-window boundary",
+        "raw": 9,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Omdia": {
+        "status": "TIMELINE_PARTIAL",
+        "access": "OK",
+        "timeline": "official PR and Blogs opened but did not expose a reliable dated pre-window boundary",
+        "raw": 2,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "SemiAnalysis": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official archive crossed the pre-window boundary",
+        "raw": 3,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "TechInsights": {
+        "status": "COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official Newsroom and Blogs crossed Sep29 pre-window boundary",
+        "raw": 4,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      },
+      "Tom's Hardware": {
+        "status": "ROUTED_MAIN_COVERAGE_OK_0",
+        "access": "OK",
+        "timeline": "official archive crossed Sep29 pre-window boundary",
+        "raw": 5,
+        "in_window": 0,
+        "body_verified": 0,
+        "selected": 0
+      }
+    }
+  },
+  "tech_blog": {
+    "source_count": 19,
+    "published": 0,
+    "executive_summary_count": 0,
+    "status": "PARTIAL",
+    "complete_zero_sources": [
+      "AWS",
+      "Google",
+      "Microsoft",
+      "Oracle",
+      "Alibaba",
+      "AMD",
+      "NVIDIA",
+      "Huawei",
+      "Anthropic",
+      "OpenAI",
+      "Gemini",
+      "Samsung Semiconductor",
+      "SK hynix",
+      "CXMT",
+      "Kioxia",
+      "Sandisk"
+    ],
+    "partial_sources": [
+      "Meta",
+      "ZhipuAI",
+      "Micron"
+    ],
+    "reason": "Meta and ZhipuAI did not expose a current dated archive boundary; Micron's blog listing was parser-empty"
+  },
+  "main_discovery": {
+    "EET China": "COVERAGE_OK_0: newest official dated entries were Sep29",
+    "ijiwei": "TIMESTAMP_PARTIAL: current official items exposed relative clocks but no absolute publisher timestamp",
+    "PANDaily": "COVERAGE_OK_0: official posts surface yielded no Sep30 in-window item",
+    "Tom's Hardware": "COVERAGE_OK_0: official archive crossed the Sep29 pre-window boundary"
+  },
+  "selection": {
+    "main_items": 6,
+    "global_items": 0,
+    "tech_blog_items": 0,
+    "telegram_valid_news": 34,
+    "telegram_relevant_candidates": 8,
+    "telegram_selected": 6,
+    "body_verified_external_originals": 0,
+    "window_evidence": "publisher timestamps from raw HTML; only posts between published 09:00 snapshot and 14:00 KST included"
+  },
+  "public_validation": {
+    "forbidden_string_hits": 0,
+    "source_label_link_rule": "verified publisher URL only; otherwise plain text"
+  },
+  "content_ready": true
+}

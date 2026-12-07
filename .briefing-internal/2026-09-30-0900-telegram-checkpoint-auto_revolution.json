@@ -1,0 +1,74 @@
+{
+  "handle": "auto_revolution",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_revolution",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4676,
+      "published": "2026-09-29T14:26:16+00:00",
+      "text": "<Nissan, Rogue e-POWER 11월 미국 출시> *미국 공식 런칭 됬네요. 닛산은 원래 미국은 EV 대응만 했는데, 전년도에 CEO 교체 후 방향을 잡아가고 있습니다. 올해 기아, 내년 현대가 미국 HEV 증산이 계속 이뤄지고 있고, 따라서 같이 참고할 필요가 있어 닛산 발표내용 공유 드립니다. - Nissan, 2027 Rogue Hybrid e-POWER를 11월 미국 시장에 출시 예정 - Nissan e-POWER의 미국 시장 첫 도입 - 3세대 e-POWER 적용. 1.5L 가솔린 엔진은 발전 역할을 담당하고, 듀얼 전기모터가 직접 구동하는 Series Hybrid(직렬식)방식 - 11월 SR + Technology Package 한정 물량 출시 후, 2027년 1월 추가 트림 출시 예정 - Nissan은 미국 C-segment 내 HEV 판매 비중을 빠르게 30~40%까지 확대한다는 목표 - Rogue에 이어 Kicks e-POWER의 미국/캐나다 투입도 추진 - 향후 대형 SUV 및 픽업트럭까지 HEV 적용 확대 계획 - Rogue e-POWER의 미국 현지생산은 이르면 2028년 시작 가능 *Implication Toyota, Honda, 현대기아에 이어 Nissan까지 미국 HEV 라인업 확대 본격화. 미국 시장의 HEV 침투율 상승 흐름 지속. \"기사 원문 – Motor1\" ( https://reference-url-citation.invalid/1 ) ※ 위 내용은 공개된 공시자료 및 언론보도를 단순 요약한 것으로 별도의 컴플라이언스 절차 없이 제공됩니다.",
+      "external_links": [
+        "https://reference-url-citation.invalid/1"
+      ]
+    },
+    {
+      "post_id": 4678,
+      "published": "2026-09-29T21:25:06+00:00",
+      "text": "[다올투자증권 자동차 유지웅] 09/30(수) 데일리NEWS [완성차] ■美 속도조절, 中 현지화, EU 규제대응…현대차·기아 '지역 전략' 시험대 https://buly.kr/GkvAhi6 ■현대차그룹, 美서 AI·로보틱스 미래전략 공유 https://buly.kr/AlnPM01 ■팔아도 남는 게 없다…글로벌 완성차업계 영업익 63% 급감 https://buly.kr/ET1Jx8g ■기아 대형 전기 PBV 'PV7' 공개…유럽 밴시장 질주한다 https://buly.kr/GvpvgZl [부품/타이어] ■현대차·기아, 관세 10조에 곳간 5조 줄었다…부품사에 번지는 관세 청구서 https://buly.kr/AaseNAX ■美 타이어 관세 존폐 심사…현지공장 없는 넥센 '희비' 갈린다 https://buly.kr/FAgLsQg [배터리/2차전지] ■“한국 공장이 미군용 배터리 생산”…전기차 만들다 드론으로 갈아탄 사연 https://buly.kr/5JPuwl2 ■전고체 배터리 들어간 휴머노이드, 내년이면 만날 것 https://buly.kr/9BYaWid ■'고맙사 삼성SDI' 에코프로비엠, BMW·벤츠 신형 전기차에 양극재 공급 https://buly.kr/AlnPM4f ■SK온, 2조원대 美 법인 채무 품었다…캐즘 돌파구 마련 '고삐' https://buly.kr/614ws3Q [글로벌] ■토요타, 8월 글로벌 판매·생산량 2개월 연속 감소 https://buly.kr/74ZUky1 ■GM 소형 전기차 '볼트 EV', 생산 규모 축소 https://buly.kr/4mfe0Oh ■미국 당국, 스텔란티스의 108만 대 리콜 발표 후 지프(Jeep) 화재 조사 종결 https://buly.kr/BeNCGE0 ■테슬라, 크로아티아에서 자율주행(FSD) 소프트웨어 배포 승인 획득 https://buly.kr/AF38Phy * 위 내용은 보도된 사실의 단순요약으로 별도의 컴플라이언스 절차 없이 제공됩니다",
+      "external_links": [
+        "https://buly.kr/GkvAhi6",
+        "https://buly.kr/AlnPM01",
+        "https://buly.kr/ET1Jx8g",
+        "https://buly.kr/GvpvgZl",
+        "https://buly.kr/AaseNAX",
+        "https://buly.kr/FAgLsQg",
+        "https://buly.kr/5JPuwl2",
+        "https://buly.kr/9BYaWid",
+        "https://buly.kr/AlnPM4f",
+        "https://buly.kr/614ws3Q",
+        "https://buly.kr/74ZUky1",
+        "https://buly.kr/4mfe0Oh",
+        "https://buly.kr/BeNCGE0",
+        "https://buly.kr/AF38Phy"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4657,
+    "published": "2026-09-17T21:59:01+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4663,
+      4663
+    ],
+    [
+      4666,
+      4666
+    ],
+    [
+      4677,
+      4677
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4678,
+  "last_processed_timestamp": "2026-09-29T21:25:06+00:00",
+  "latest_in_window_id": 4678,
+  "latest_in_window_timestamp": "2026-09-29T21:25:06+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4678,
+    "published": "2026-09-29T21:25:06+00:00"
+  },
+  "latest_confirmed_id": 4678,
+  "latest_confirmed_timestamp": "2026-09-29T21:25:06+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

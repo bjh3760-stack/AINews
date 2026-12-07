@@ -1,0 +1,785 @@
+{
+  "start": "2026-09-27T14:00:00+09:00",
+  "end": "2026-09-28T08:40:00+09:00",
+  "total": 10,
+  "channels": [
+    {
+      "handle": "kwusa",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/kwusa",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 60852,
+          "published": "2026-09-27T22:21:23+00:00",
+          "text": "https://www.youtube.com/live/1fRwOANmvZI?si=aYjzGOiLq_FF4uV8",
+          "external_links": [
+            "https://www.youtube.com/live/1fRwOANmvZI?si=aYjzGOiLq_FF4uV8"
+          ]
+        },
+        {
+          "post_id": 60853,
+          "published": "2026-09-27T22:30:04+00:00",
+          "text": "★ 키움 음식료 Weekly (9/28) [키움 음식료/유통 박상준] ★ Weekly News & Comments 1) KT&G, 3600억 자사주 매입·소각…주주환원 확대( iii.ad/6f30e1 )    - KT&G가 발행주식의 약 2%인 자사주 207만 주를 3600억원 규모로 장내 매입해 전량 소각 결정    - 상반기 매출·영업이익이 YoY 각각 12.0%, 22.6% 증가하며 중간배당도 주당 2000원으로 확대    - 4Q 배당 강화 중심의 새 중장기 주주환원 정책 발표 예정이며 캐피털그룹 지분율 8.22%로 상승 2) '라면 불모지' 유럽서 영토 확장 K라면, 삼양식품 '불닭' 수출 공급망 정비 분주( iii.ad/a43778 )    - 상반기 유럽 매출 1905억원·영업이익 290억원으로 YoY 각각 2.6배, 8.9배 급증    - 영·독·프 즉석면 수요가 4년간 29.9% 늘었고 아마존 독일 판매가가 미국보다 높아 수익성 기대    - 원주·익산공장 가동률이 100%를 넘어 수요 증가에 대응할 공급 여력 확보가 과제 3) 농심, ‘K-엑스포 멕시코’서 신라면 부스 운영…중남미 유통망 확대( iii.ad/3c7165 )    - 농심이 국내 라면업체 중 유일하게 K-엑스포 멕시코에 참가해 신라면·툼바 시식 부스 운영    - 샘스클럽 170여 개 매장에 신라면 큰사발·툼바 큰사발 입점을 추진하며 내년 초 판매 협의    - 소리아나와도 11월 부엔 핀 기간 전용 매대 설치 및 내년 초 신라면 로제 입점 추진 4) CJ슈완스, 美서 '레드바론 크런치타임' 출시…북미 냉동피자 경쟁력↑( iii.ad/55c1bf )    - CJ슈완스가 레드바론 브랜드로 전자레인지 5분 조리가 가능한 10인치 크런치타임 피자 3종 출시    - 소형·1인용 위주인 전자레인지 피자 시장에서 다인용 크기와 바삭한 도우 기술로 차별화    - 미국 냉동피자 점유율 1위 레드바론이 50주년을 맞아 간편식 트렌드 공략으로 시장 지배력 강화 5) 오리온, 베트남 스낵 점유율 20% 잡았다…'현지 R&D'로 영토 확장( iii.ad/85383d )    - 오리온 베트남 법인이 짭짤한 스낵 시장 점유율을 2021년 17%에서 지난달 19%까지 확대    - 현지 R&D로 개발한 쌀과자 안의 점유율이 24%대로 오르며 1위 왕왕과 격차를 한 자릿수로 좁혀    - 상반기 매출 2677억원으로 YoY 15.9% 증가하며 옌퐁 공장 증설로 베트남 매출 9000억원 목표 6) 롯데웰푸드, 국내는 효율화·해외는 증설…엇갈린 공장 전략 '선명'( iii.ad/47971c )    - 국내 공장 가동률이  낮아졌으나 생산거점 재편과 비용 효율화로 2Q 국내 영업이익 50% 증가    - 인도 푸네 빙과 신공장 가동률이 61%로 상승하고 초코파이 4번째 라인 가동하며 해외 증설 가속    - 코코아 매입단가 하락으로 하반기 약 100억원 원가 개선 효과, 올해 영업이익 2배 증가 전망     ★ 보고서:  https://bbn.kiwoom.com/rfCI5705 ★ 키움 음식료/유통 텔레그램 채널:  https://t.me/sjpark_sobi 감사합니다.",
+          "external_links": [
+            "http://iii.ad/6f30e1",
+            "http://iii.ad/a43778",
+            "http://iii.ad/3c7165",
+            "http://iii.ad/55c1bf",
+            "http://iii.ad/85383d",
+            "http://iii.ad/47971c",
+            "https://bbn.kiwoom.com/rfCI5705"
+          ]
+        },
+        {
+          "post_id": 60854,
+          "published": "2026-09-27T22:36:07+00:00",
+          "text": "♣️  미국 데이터센터 관련 기업 브리프 3개 [키움 건설 신대현] ♣️  Comfort Systems USA( FIX.US ): 성장성 둔화에 대한 과도한 우려 1) 미국 데이터센터 MEP 시공업체로 데이터센터와 M&A가 이끈 실적 성장 - DC가 포함된 산업(기술&제조업)부문 매출 비중 67.1% - '22년 이후 1) DC 중심의 백로그 성장과 2) 他 지역 기계·전기 업체들의 인수가 높은 성장을 이끎 - 회사는 매년 지역·인력 Capa 확보, 대형 프로젝트 수행능력 확대, 고객 관계 확보를 위해 여러 기업을 인수 중 2) ‘23년 이후 급등한 주가의 하락에도 데이터센터 수요는 여전히 강세이며 긍정적인 성장성 전망 - 최근 1) 텍사스 중심의 미국 내 DC 반대 여론 확대, 2) 성장률/수익성 가이던스 부진으로 주가 하락 - Dell, HPE 등의 서버 업체들과 Oracle의 실적발표에서 DC에 대한 강한 수요가 확인됨 - 컴포트 시스템스는 항상 동일점 성장률에 대해서 보수적인 수준을 제시하는 만큼 수익성 및 단기 성장에 대한 우려 과하게 반영된 것으로 판단 - 특히, 컴포트 시스템스의 영업현금흐름(OCF)이 순이익 대비 높은 수준을 기록중인 점은 빅테크 업체들의 공사 가속화를 위한 회사의 유리한 지불 조건이 지속되고 있다고 판단 - 중장기적으로는 현재 지어지는 데이터센터들의 유지보수에서 안정적인 매출을 만들 수 있을 것 ▶️  보고서:  bbn.kiwoom.com/rfCC1681 ♣️  스털링 인프라스트럭처( STRL.US ): 데이터센터에 더해 물류센터, 제조 공장까지 남아있는 기회 1) 미국 대형 토목 인프라 기업에서 데이터센터 관련 기업으로 변화 - 기존에는 대형 토목 인프라 건설업을 영위했으나, ‘19년엔 Plateau 인수로 물류센터, DC 등의 대규모 부지 조성(개발) 사업에 진출 - '25년 기준 매출액의 58.9%가 DC가 포함된 E-Infrasturcture가 차지하고 있음 - ‘24년부터는 DC를 중심으로 외형 성장이 나타났으며, 1H26 성장 가속화 - ‘24년도부터 E-Infrastructure OPM YoY +7.0%p 상승한 점은 다른 공종 대비 DC 마진이 상대적으로 높은 것으로 판단 - 주요 자회사의 사업 포트폴리오를 DC/반도체 공장 중심으로 변경 중이며, M&A를 통해 공사 지역과 DC MEP 사업까지 확장 중 2) ‘23년 이후 급등한 주가의 하락에도 아직 열려있는 수익성 개선 가능성과 외형 성장 가능성 - 최근 1) 텍사스 중심의 미국 내 DC 반대 여론 확대, 2) 수익성 감소로 주가 하락 - 신규 인수한 CEC와 Stone Ridge의 기존 저마진 사업들을 줄이고, DC 중심으로 사업 포트폴리오로 변화하고 있기 때문에 수익성 개선 가능 - 물류센터에서 아마존의 대규모 풀필먼트 투자 재개와 DC의 강한 수요가 단기 외형 성장을 이끌 것 -  중장기적으로는 미국의 리쇼어링 기조에 따른 제조 공장(반도체/제약 분야) 확대에 따른 외형 성장 전망 ▶️  보고서:  bbn.kiwoom.com/rfCC1684 ♣️  엠코 그룹( EME.US ): 미국 데이터센터 대형화와 지역 확대 수혜 1) 미국 데이터센터 주요 MEP 시공 업체 - 엠코 그룹은 DC 내에서 전력 송전, 배전 및 발전 시스템 전반에 대한 공사와 냉난방, 환기 및 공조(HVAC), 액체 냉각 시공 등의 역량을 갖추고 있는 회사 2) 미국 내 데이터센터 대형화와 공사 지역 확산으로 외형 성장 중 - 엠코 그룹 매출 성장은 DC에 힘입어 ‘23년부터 가속화되기 시작 - 1) DC 랙 고밀도화에 따라 전기·기계 공사 컨텐츠가 증가하고 있고, 2) DC 공급이 중서부 지역으로 다양화되고 있기 때문 - AI DC는 전기 공사가 약 1.2배, 기계 공사가 약 1.4 ~ 1.8배 더 많은 컨텐츠들이 들어가고 있음. 200MW 이상의 경우 AI DC의 경우 기계 공사가 1.5~2.0배까지도 증가 가능 - 하이퍼스케일러들이 DC 사이트 선정 시 전력 공급 안정성을 우선적으로 고려하고 있음 - 이런 수요에 맞추어 과거 2~3개 지역에서 밖에 수행하지 못하던 Capa를 올해 17개까지 확대 3) 데이터센터 공사 계약상 변화 - 미국 AI DC 공사의 경우 기존 Fixed-Cost를 벗어나 GMP 방식이 선호되고 있음 - GMP 방식은 원가 상승에 대해 발주처와 분담이 가능해지고, 마진 변동성이 적어짐 - 또한, 엠코 그룹 수주잔고가 과소계상 되었을 가능성이 높음 ▶️  보고서:  bbn.kiwoom.com/rfCC1683 감사합니다. ▶️  [키움리서치_건설] Telegram 주소:  t.me/SDH_construction",
+          "external_links": [
+            "http://FIX.US/",
+            "http://bbn.kiwoom.com/rfCC1681",
+            "http://STRL.US/",
+            "http://bbn.kiwoom.com/rfCC1684",
+            "http://EME.US/",
+            "http://bbn.kiwoom.com/rfCC1683"
+          ]
+        },
+        {
+          "post_id": 60855,
+          "published": "2026-09-27T23:06:25+00:00",
+          "text": "[키움증권 글로벌리서치팀 미국 전략 김승혁 / 중국 전략 박주영] G2는 지금 - 미중 정상회담: 동석이몽(同席異夢) ▶  미국 입장에서 본 정상회담: 합의보다 이행을 점검할 때 - 관세 휴전은 '27년 1/10까지 2개월 연장, 양국이 각 $300억 규모 비민감 품목에 관세 우대 합의 - 기존 구매 약속 이행이 부진해 美는 짧은 시한을 걸고 이행을 점검하는 '관리무역' 선택 - 대만·반도체·희토류는 이월. 희토류주는 선반영 기대가 빠지며 하락(USA 레어어스 -10.7%, MP -4.3%) - 점검 일정: 9/28 USTR 세부 발표 → 11월 APEC → 12월 G20 → 1/10 휴전 만료 ▶  중국 입장에서 본 정상회담: 관계 안정화에 초점 - 결과는 기대 소폭 하회. 휴전 장기 연장, 中 CEO 수행단 합류 모두 불발 - 다만 '전략 안정 관계'를 강조하고 연내 APEC·G20 상호 참석 의향을 밝혀 후속 진전 여지 유지 - 증시는 미중 관계보다 경기 모멘텀과 AI가 향방을 가를 전망(10월 3Q GDP·금융가포럼 주목) ▶  자료링크:  https://bbn.kiwoom.com/rfCC1685 더 많은 해외주식 리서치 자료를 보고싶으신 분은 키움증권 앱 영웅문S#에 접속하셔서 해외주식/리서치 메뉴에서 확인하세요! (참고: 영웅문S#이 설치된 단말기에서만 확인이 가능 합니다.  https://invest.kiwoom.com/inv/no/3176 )",
+          "external_links": [
+            "https://bbn.kiwoom.com/rfCC1685",
+            "https://invest.kiwoom.com/inv/no/3176"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 60836,
+        "published": "2026-09-22T22:56:49+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 60855,
+      "last_processed_timestamp": "2026-09-27T23:06:25+00:00",
+      "latest_in_window_id": 60855,
+      "latest_in_window_timestamp": "2026-09-27T23:06:25+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 60855,
+        "published": "2026-09-27T23:06:25+00:00"
+      },
+      "latest_confirmed_id": 60855,
+      "latest_confirmed_timestamp": "2026-09-27T23:06:25+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "chinadagudong",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/chinadagudong",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [],
+      "boundary": {
+        "post_id": 4249,
+        "published": "2026-09-17T10:35:34+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4268,
+      "last_processed_timestamp": "2026-09-26T10:54:12+00:00",
+      "latest_in_window_id": null,
+      "latest_in_window_timestamp": null,
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4268,
+        "published": "2026-09-26T10:54:12+00:00"
+      },
+      "latest_confirmed_id": 4268,
+      "latest_confirmed_timestamp": "2026-09-26T10:54:12+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": true
+    },
+    {
+      "handle": "merITz_tech",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/merITz_tech",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 18773,
+          "published": "2026-09-27T08:00:21+00:00",
+          "text": "LG전자, 엔비디아 파트너 네트워크(NPN) 'Power and Cooling' 분야 Preferred 파트너로 정식 등재",
+          "external_links": []
+        },
+        {
+          "post_id": 18774,
+          "published": "2026-09-27T21:50:09+00:00",
+          "text": "[메리츠증권 전기전자/IT부품 양승수] ▶  SENATORS MCCORMICK, GALLEGO, CORNYN, FETTERMAN INTRODUCE BILL TO KEEP CHINESE TRANSCEIVERS OUT OF U.S. NATIONAL SECURITY SYSTEMS (9월 25일 발표)  - 미국 상원의원 4인, 중국산 광트랜시버의 국가안보 시스템 사용을 제한하는 초당적 법안 발의 - 법안명: Securing National Security Systems from Chinese Optical Transceivers Act - 미국 연방정부 국가안보 시스템에 사용되는 중국계 광트랜시버의 조달을 제한하는 내용 - 규제 대상에는 InnoLight, Eoptolink 및 자회사·계열사가 포함되며, 해당 업체의 펌웨어·소프트웨어·부품이 탑재된 제품도 적용 대상 - 기존 중국산 특정 반도체에 적용 중인 연방정부 조달 제한 규정을 광트랜시버까지 확대하는 구조 - 공급망 충격을 최소화하기 위해 법 시행 전 5년의 전환기간을 부여하고, 대체 공급원이 없는 경우 제한적 예외 허용 - 미국 상무부에는 미국 및 동맹국의 광트랜시버 생산능력 점검과 신뢰 가능한 공급망 강화 전략 수립을 요구   https://buly.kr/6BzhG60  (U.S. Senator Dave McCormick) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시 자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+          "external_links": [
+            "https://buly.kr/6BzhG60"
+          ]
+        },
+        {
+          "post_id": 18775,
+          "published": "2026-09-27T22:58:45+00:00",
+          "text": "Meritz Overnight Tech 2026. 9. 28 (월) [메리츠증권 반도체/디스플레이 김선우] ★ 메모리 스팟가격  DRAM(DDR4 8Gb: 1D -0.33%, 1W +1.69%, 1M +5.04%)          (DDR5 16Gb: 1D +0.87%, 1W +5.17%, 1M +6.92%)  NAND(MLC 64Gb: 1D 0.00%, 1W +1.69%, 1M +9.09%) ★ 반도체/디스플레이 주요 뉴스 플로우 中, 바이트댄스·알리바바의 신규 엔비디아 칩 구매 허용 검토 (Reuters) https://buly.kr/4FvMV99 미중 회담 끝나자…젠슨 황, 이재용·최태원과 뉴욕서 ‘AI 동맹’ 점검 (서울경제) https://buly.kr/2Jr1hx7 앤트로픽 CEO 아모데이, 국빈 만찬 불참...트럼프 대통령과 단독 회동 예정 (CNBC) https://buly.kr/CB7Sdp3 호주 상원, 'AI 에이전트' 잇단 사고에 오픈AI·앤트로픽 CEO 출석 요구 (조선비즈) https://buly.kr/Nmgv7K 日, AI 광반도체 생산거점 키운다...타워세미컨 5.6조 투자 (지디넷코리아) https://buly.kr/7QP09d9 美 배심원, ‘햅틱 특허 침해’ 애플에 7조8000억 배상 평결 (조선일보) https://buly.kr/450bW7D LGD 차세대 OLED '플립' 국가R&D 과제 추진 (전자신문) https://buly.kr/GkvA8rQ ★ 전일 해외 관련업체 주요 주가등락 (2%p 이상) 삼성전자(+3.3%), Nanya(-2.3%), LG전자(-3.5%), Lenovo(+3.2%), Intel(-3.4%), Qualcomm(+4%), TI(+2.7%), Magnachip(+3.8%), UMC(-3.8%), BOE(-2.8%), 원익 IPS(+2.6%), 테스(+9%), AMAT(+2.3%), LAM Research(+2.6%), Tokyo Electron(+4.8%), 원익머트리얼즈(+7.4%), 솔브레인(+9.8%), UDC(+5.4%), Murata(+2.5%), CATL(-2.5%) (자료: Bloomberg, DRAMeXchange, 언론자료)  *동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권투자결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://buly.kr/4FvMV99",
+            "https://buly.kr/2Jr1hx7",
+            "https://buly.kr/CB7Sdp3",
+            "https://buly.kr/Nmgv7K",
+            "https://buly.kr/7QP09d9",
+            "https://buly.kr/450bW7D",
+            "https://buly.kr/GkvA8rQ"
+          ]
+        },
+        {
+          "post_id": 18776,
+          "published": "2026-09-27T22:58:54+00:00",
+          "text": "[SK하이닉스 자사주 매매 현황] -9/23(수) SK하이닉스의 자사주 매매 체결내역입니다.  보통주: 600,000주 (1.11조원) *자사주 매입 공시 금액인 40조원 중 금일까지 매수 진행률은 69.4%(27.8조원) 입니다. -금일(9/28) SK하이닉스의 자사주 매매 신청내역입니다.  보통주: 600,000주 (자료: KIND) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+          "external_links": []
+        },
+        {
+          "post_id": 18777,
+          "published": "2026-09-27T22:59:09+00:00",
+          "text": "[삼성전자 자사주 매매 현황] -9/23(수) 삼성전자의 자사주 매매 체결내역입니다. 보통주: 2,000,000주 (0.57조원) *자사주 매입(임직원 주식보상) 공시 금액인 15조원 중 금일까지 매수 진행률은 79.9% (12.0조원) 입니다. -금일(9/28) 삼성전자의 자사주 매매 신청내역입니다.  보통주: 2,000,000주 (자료: KIND) *본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다.",
+          "external_links": []
+        },
+        {
+          "post_id": 18778,
+          "published": "2026-09-27T22:59:34+00:00",
+          "text": "[메리츠증권 전기전자/IT부품 양승수] 샘씨엔에스(252990) : 다음 성장을 여는 3가지 열쇠    ▶  3Q26 Preview: 반도체 순풍을 타고 이어지는 외형 성장   - 3Q26 별도 매출액과 영업이익은 각각 320억원(+53.5% YoY), 99억원(+82.4% YoY, OPM 31.0%)으로, 영업이익 기준 시장 컨센서스(97억원)를 2.1% 상회할 전망 - 전방 DRAM/NAND 수요 호조가 9월 조업일수 감소 영향을 상쇄하며, 전분기 대비 외형 성장이 이어질 것으로 예상 - 특히 국내 프로브카드 고객사를 통한 중화권향 매출과 일본 프로브카드 고객사를 통한 북미·일본향 매출이 모두 예상보다 빠른 속도로 확대 중  ▶  2027년 기대되는 다수의 업사이드 요인  - ‘27년 매출액과 영업이익은 각각 1,580억원(+27.8% YoY), 498억원(+38.8% YoY)을 전망하며, 동사의 증설 효과와 맞물려 올해 대비 추가적인 외형 성장과 수익성 개선을 기대 - 당사가 예상하는 ‘27년 실적의 주요 업사이드 요인은 ① HBM4E향 매출 비중 상승, ② 중화권향 매출 확대, ③ 비메모리향 매출 개시 등 세 가지 [HBM4E향 매출 본격화]  - 이탈리아 프로브카드 고객사를 통한 HBM4E향 매출은 4Q26부터 본격화될 전망 - 매출은 올해 대비 2027년 약 3배, 2028년에는 2027년 대비 추가 2배 성장이 기대 - 특히 이탈리아 고객사와는 중장기적으로 기존 MLO를 MLC로 대체하는 과제를 진행 중이며, 해당 과제의 상용화 시 MLC 적용 확대에 따른 TAM의 구조적인 확장을 예상 [중화권향 매출 확대] - 2027년부터 중화권 프로브카드 고객사를 통한 현지 메모리 업체향 매출 확대가 본격화될 전망 - 해당 고객사는 현재 생산능력의 약 3배 규모의 증설을 진행 중이며, 동사는 현재 해당 고객사향으로 연간 약 50억원의 매출을 기록 중 - 동사 역시 고객사 Capa 확대에 연동한 가파른 매출 성장을 기대 [비메모리향 매출 개시] - 북미 웨이퍼 레벨 테스트·번인 솔루션 장비 업체향 매출도 4Q26부터 일부 발생하기 시작할 전망 - 해당 고객사는 다수의 AI 가속기 및 실리콘 포토닉스 업체를 대상으로 웨이퍼 레벨 번인 테스트 관련 프로젝트를 진행 중 - AI 반도체의 고전력화와 패키지 복잡도 상승으로 웨이퍼 단계에서의 신뢰성 검증 수요가 확대되는 가운데, 향후 관련 프로젝트의 양산 전환 시 동사의 비메모리향 매출이 새로운 성장축으로 자리잡을 가능성이 높다고 판단 ▶  꺾이지 않는 흐름     - 최근 주가 Outperform으로 동사 주가는 국내 프로브카드 Peer 대비 상대적으로 높은 밸류에이션 구간에 위치 - 단기적으로 밸류에이션 부담이 부각될 수 있으나, 높은 수익성과 HBM·비메모리향 등 고부가 매출 비중 확대를 감안하면 현재의 프리미엄은 충분히 정당화될 수 있다고 판단 - 향후에도 긍정적인 프로브카드 업황과 실적 성장에 연동된 주가 우상향 흐름이 이어질 것으로 예상 https://buly.kr/31W3dRp  (링크) *동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권투자결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://buly.kr/31W3dRp"
+          ]
+        },
+        {
+          "post_id": 18779,
+          "published": "2026-09-27T22:59:45+00:00",
+          "text": "[메리츠증권 전기전자/IT부품 양승수] 한솔테크닉스(004710) : 진짜는 프로브카드에 있다    ▶  한솔윌텍, 어마무시한 잠재력  - 한솔윌텍은 Vertical(수직형) 타입 기술을 확보한 국내 유일의 비메모리향 프로브카드 공급업체로, 삼성전자향 AP 및 CIS, 메모리 컨트롤러용 프로브카드를 주력으로 공급 중 - 6월 17일 한솔테크닉스로의 자회사 편입 절차가 마무리됐으며, 올해 3분기부터 한솔테크닉스 연결 실적에 반영될 전망 - 한솔윌텍의 ‘27년 실적은 매출액 1,815억원(+78.3% YoY), 영업이익 372억원(+142.5% YoY)을 전망 - 올해는 인수 과정에서 발생한 일회성 비용이 반영될 예정이나, 내년부터는 관련 비용 소멸과 매출 성장에 따른 레버리지 효과가 본격화될 것으로 기대 - 주요 성장 동력 중 하나는 CIS로 27년부터 국내 고객사의 북미 스마트폰 업체향 CIS 공급이 본격화될 전망이며, 동사가 올해 4분기부터 해당 CIS용 프로브카드를 독점 공급할 것으로 예상  - 기존 CIS 및 메모리향 대비 높은 ASP와 물량 증가에 따른 레버리지 효과를 바탕으로 추가적인 수익성 개선도 기대 - 비메모리 부문에서는 올해 4분기부터 중국 로컬 AI SoC 고객사의 GPU향 프로브카드 공급이 본격화될 전망 - 동사는 FormFactor의 중국 사업 철수 이후 다수의 현지 AI SoC 업체와 제품 개발을 진행해왔으며, 현재 일부 고객사와는 양산 물량 협의까지 마무리된 것으로 파악 - 관련 매출은 올해 4분기를 시작으로 중장기적으로도 중국 로컬 AI GPU 출하 확대에 연동한 구조적인 성장을 기대 - 특히 중국 프로브카드 업체들의 메모리향 시장 진입도 아직 초기 단계에 머물러 있어, 진입 장벽이 높은 GPU용 프로브카드에서는 동사의 선점 효과가 지속될 전망 - 그 외 국내 고객사의 자체 AP 출하 확대에 따른 수혜도 기대되며, 내년 중 기존 생산능력이 Full Capa에 도달할 것으로 예상되는 만큼 중장기 수요 확대에 대응한 공격적인 Capex 집행 가능성도 추가적인 업사이드 요인으로 판단 ▶  본업까지 받쳐주는 리레이팅  - 한솔윌텍의 연결 반영을 포함한 2027년 실적은 매출액 1조 5,664억원(+13.4% YoY), 영업이익 1,127억원(+44.1% YoY)을 예상 - 저마진 중심의 본업 역시 생산법인 운영 효율화에 기반한 수익성 개선이 기대되며, 선박·로봇 컨트롤러 전문 기업인 한솔오리온텍의 높은 수익성도 전사 이익 체력 개선에 기여할 전망 - 최근 주가 반등에도 현재 시가총액은 이익 체력을 감안하면 절대적인 밸류에이션 부담이 높지 않다고 판단 - 오히려 현 주가에서도 한솔윌텍 편입에 따른 프로브카드 사업 가치 반영을 통해 추가적인 밸류에이션 리레이팅 가능성이 유효하다는 의견 - 향후 프로브카드 핵심 밸류체인으로의 지위 격상 가능성에 주목하며, 본업의 수익성 개선과 한솔윌텍의 성장성이 동시에 가시화될수록 추가적인 기업가치 재평가가 이어질 것으로 예상 https://buly.kr/6MuSGx9  (링크)  *동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권투자결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://buly.kr/6MuSGx9"
+          ]
+        },
+        {
+          "post_id": 18780,
+          "published": "2026-09-27T22:59:59+00:00",
+          "text": "",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 18761,
+        "published": "2026-09-22T22:58:40+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 18780,
+      "last_processed_timestamp": "2026-09-27T22:59:59+00:00",
+      "latest_in_window_id": 18780,
+      "latest_in_window_timestamp": "2026-09-27T22:59:59+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 18780,
+        "published": "2026-09-27T22:59:59+00:00"
+      },
+      "latest_confirmed_id": 18780,
+      "latest_confirmed_timestamp": "2026-09-27T22:59:59+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "china_kis",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/china_kis",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 3959,
+          "published": "2026-09-27T22:48:14+00:00",
+          "text": "📮 [메리츠증권 신흥국 투자전략 최설화] 최설화의 Real China, 2026.9.28(월) <미·중 2차 정상회담: 중국이 내준 것과 원하는 것> - 중국이 내준 것: 석탄·농산물·희토류 등 실물 교환에서 먼저 양보 - 중국이 원하는 것: 전략적 안정과 대만 이슈를 둘러싼 미국의 입장 변화 - 회담 결과는 기대 하회, 지수보다 이익 개선 퀄리티 종목 중심의 알파 전략 필요 (보고서)  https://tinyurl.com/92vp6kte * 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://tinyurl.com/92vp6kte"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 3940,
+        "published": "2026-09-14T09:10:29+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 3959,
+      "last_processed_timestamp": "2026-09-27T22:48:14+00:00",
+      "latest_in_window_id": 3959,
+      "latest_in_window_timestamp": "2026-09-27T22:48:14+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 3959,
+        "published": "2026-09-27T22:48:14+00:00"
+      },
+      "latest_confirmed_id": 3959,
+      "latest_confirmed_timestamp": "2026-09-27T22:48:14+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "GlobalTechMoon",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/GlobalTechMoon",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 1536,
+          "published": "2026-09-27T22:32:42+00:00",
+          "text": "[삼성 문준호의 반.전] 2026년 9월 28일 주요 테크 뉴스 ■ 미·중 정상회담에서 AI 대화 채널 구축에 합의. 미국은 AI 대신 Super Intelligence(SI)이란 표현을 사용하기로 합의했다고 발표 ■ 중국 정부, ByteDance와 Alibaba의 엔비디아 RTX Pro 5500 구매를 허용하는 방안을 검토 ■ Meta Muse가 AMD EPYC Turin 호스트에서 CPU 코어 2개, 메모리 8GB의 Ubuntu 샌드박스를 에이전트별로 제공한다는 보도 ■ Microsoft, 자연어로 앱·대시보드를 만드는 Copilot Code와 별도 신원·권한을 갖는 상시형 AI 에이전트 Autopilot 공개 ■ SpaceXAI, 연말까지 GB300 GPU 66만개를 추가 배치해 전체 AI GPU를 약 144만개로 확대할 계획. 9월, 11월, 12월 각각 22만개를 도입 예정 ■ 2027년 12인치 웨이퍼 장기계약 가격으로 에피택셜 제품 15~25%, 폴리시드 제품 40% 이상의 인상안이 제시됐다는 보도 감사합니다.",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 1517,
+        "published": "2026-09-07T22:45:33+00:00"
+      },
+      "unresolved_id_gaps": [],
+      "pending_after_cutoff": [],
+      "last_processed_id": 1536,
+      "last_processed_timestamp": "2026-09-27T22:32:42+00:00",
+      "latest_in_window_id": 1536,
+      "latest_in_window_timestamp": "2026-09-27T22:32:42+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 1536,
+        "published": "2026-09-27T22:32:42+00:00"
+      },
+      "latest_confirmed_id": 1536,
+      "latest_confirmed_timestamp": "2026-09-27T22:32:42+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "auto_revolution",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/auto_revolution",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 4670,
+          "published": "2026-09-27T07:23:02+00:00",
+          "text": "<미국, CAFE 연비 기준 대폭 완화 예정> - 트럼프 대통령, CAFE 연비 기준 완화안 승인 - 미 교통부(DOT), 9월 28일(월) 최종 규정 공식 발표 예정 - 2031년형 차량 연비 기준 50.4mpg → 34.5mpg로 대폭 하향 예정 - 바이든 행정부가 설정했던 연비 개선 요구치를 크게 완화하는 조치 - 앞서 CAFE 기준 미달에 따른 완성차 업체 벌금도 폐지, 규제 실효성은 이미 크게 낮아진 상태 - 이번 조치는 남아 있던 연비 기준 자체를 공식적으로 낮추는 성격 Implication: 미국 완성차 업체의 EV확대 필요성 및 규제 대응 부담 추가 완화. 다만 CAFE 벌금이 이미 폐지된 만큼 단기 실적 영향은 제한적. (Reuters 기사 원문) https://www.reuters.com/world/trump-says-he-approved-fuel-economy-standards-ending-biden-ev-mandate-2026-09-26/ ※ 위 내용은 공개된 공시자료 및 언론보도를 단순 요약한 것으로 별도의 컴플라이언스 절차 없이 제공됩니다.",
+          "external_links": [
+            "https://www.reuters.com/world/trump-says-he-approved-fuel-economy-standards-ending-biden-ev-mandate-2026-09-26/"
+          ]
+        },
+        {
+          "post_id": 4671,
+          "published": "2026-09-27T21:59:01+00:00",
+          "text": "[다올투자증권 자동차 유지웅] 09/28(월) 데일리NEWS [완성차] ■하이브리드 타고 질주한 현대차…美서 포드 첫 추월하고 톱3 전망 https://buly.kr/74ZU4ki ■생산 정상화에 신차 효과까지⋯車업계 4분기 기대감 ‘쑥’ https://buly.kr/28wGbuV ■\"유럽 시장 넓혀라\"…현대차그룹, 아이오닉3 앞세워 본고장 공략 가속 https://buly.kr/A48Mkcg ■미 자동차 연비 규제 대폭 완화…국내 완성차 ‘득’일까 ‘독’일까 https://buly.kr/74ZU4ks [부품/타이어] ■美 관세 장벽 5년 더 갇히나…한국 타이어 전면재심 올랐다 https://buly.kr/AlnOfxF ■닮은 주차로봇, 기술도 같을까…현대위아·HL 개발 이력 들여다보니 https://buly.kr/1n6keHs [배터리/2차전지] ■중국 독점 깨는 ‘K-LFP’…지역 2차전지 소재社, 글로벌 공급망 재편 선봉 https://buly.kr/Awi9ei7 ■美 ESS 업계 ‘1테라 시대’ 예고…K배터리도 영역 넓힌다 https://buly.kr/APxsiGR ■막오른 '정부 ESS 입찰' 3차전..커진 판에 K배터리 국산화 경쟁도 치열 https://buly.kr/A48Mke9 ■전기차 수요 둔화에도 미래에 베팅…K배터리, 차세대 기술 R&D ‘고삐’ https://buly.kr/9MTKpNu [글로벌] ■포드 F-150 트럭, 미시간 공장서 약 일주일간 생산 중단 https://buly.kr/6Bzh6Hj ■테슬라, 세미 전기트럭 고객 인도 시작 https://buly.kr/7mEVvLK ■GM/포드, 미국 시장점유율 하락 전망 https://buly.kr/7FUF3b9 ■폭스바겐 구조조정의 향후 과제 https://buly.kr/1xAq9P * 위 내용은 보도된 사실의 단순요약으로 별도의 컴플라이언스 절차 없이 제공됩니다",
+          "external_links": [
+            "https://buly.kr/74ZU4ki",
+            "https://buly.kr/28wGbuV",
+            "https://buly.kr/A48Mkcg",
+            "https://buly.kr/74ZU4ks",
+            "https://buly.kr/AlnOfxF",
+            "https://buly.kr/1n6keHs",
+            "https://buly.kr/Awi9ei7",
+            "https://buly.kr/APxsiGR",
+            "https://buly.kr/A48Mke9",
+            "https://buly.kr/9MTKpNu",
+            "https://buly.kr/6Bzh6Hj",
+            "https://buly.kr/7mEVvLK",
+            "https://buly.kr/7FUF3b9",
+            "https://buly.kr/1xAq9P"
+          ]
+        },
+        {
+          "post_id": 4672,
+          "published": "2026-09-27T22:37:58+00:00",
+          "text": "[다올투자증권 자동차/이차전지 유지웅] ★ 자동차(Overweight) - The Last Global Challenger ▶  글로벌 자동차, 다시 시작된 점유율 전쟁 - 저 PBR 자동차 OEM들의 리레이팅 조건은 이익 사이클 전환 - 새로운 강자의 등장 이후, 산업의 기준은 항상 높아졌다 - 글로벌 자동차 M/S, 10년만의 변곡점 ▶  중국 자동차, 해외판매 이후가 진짜 시험대 - 이구환신 다음은 없다: 부작용이 나타나기 시작 - 해외로 나간 중국 자동차 - EU의 반격: 그런데, 반격이 가능할까? ▶  일본에서 확인한 글로벌 OEM의 조건    - HEV: 과도기를 넘어 주류로 - 토요타: RAV4가 없어서 못판다 - 혼다: 북미에서 찾는 성장의 해법 - 닛산: 바닥을 지나, 다시 Volume으로 ▶  HMG: The Last Global Challenger    - 700만대 이후, 다시 시작되는 Volume Cycle - 20년 만에 뒤집힌 미국 자동차의 승부처 - Volume의 회복, Earnings의 재성장으로 ▶  완성차 P/E 7배, 시장은 비싼 주식이라 부른다    - 토요타의 지배구조 개편 선진사례 / 현대차그룹 지배구조 - 현대차의 옵션 가치: BD의 밸류에이션 현실화 임박 ▶  Valuation 및 투자의견 요약 * Coverage 및 TP: - 현대차: TP 64만원(BUY) - 기아: TP 24만원(BUY)_Top Pick - 현대모비스: TP 77만원(BUY)_Top Pick - 현대위아: TP 7.7만원(BUY) - HL만도: TP 7.5만원(BUY) - 에스엘: TP 9만원(BUY) ▶  보고서 원문 및 컴플라이언스 노티스 → < https://buly.kr/4Qq7TrY >",
+          "external_links": [
+            "https://buly.kr/4Qq7TrY"
+          ]
+        },
+        {
+          "post_id": 4673,
+          "published": "2026-09-27T23:39:44+00:00",
+          "text": "DAOL 자동차/배터리 유지웅  pinned « [다올투자증권 자동차/이차전지 유지웅]  ★ 자동차(Overweight) - The Last Global Challenger   ▶  글로벌 자동차, 다시 시작된 점유율 전쟁 - 저 PBR 자동차 OEM들의 리레이팅 조건은 이익 사이클 전환 - 새로운 강자의 등장 이후, 산업의 기준은 항상 높아졌다 - 글로벌 자동차 M/S, 10년만의 변곡점   ▶  중국 자동차, 해외판매 이후가 진짜 시험대 - 이구환신 다음은 없다: 부작용이 나타나기 시작 - 해외로 나간 중국… »",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 4653,
+        "published": "2026-09-15T21:59:01+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          4663,
+          4663
+        ],
+        [
+          4666,
+          4666
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4673,
+      "last_processed_timestamp": "2026-09-27T23:39:44+00:00",
+      "latest_in_window_id": 4673,
+      "latest_in_window_timestamp": "2026-09-27T23:39:44+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4673,
+        "published": "2026-09-27T23:39:44+00:00"
+      },
+      "latest_confirmed_id": 4673,
+      "latest_confirmed_timestamp": "2026-09-27T23:39:44+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "KISemicon",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/KISemicon",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 4700,
+          "published": "2026-09-27T21:51:20+00:00",
+          "text": "[한투증권 Tech Team] Tech Daily (Sep 28 2026) ● Daily News Clipping ▶️  SK하이닉스 손자회사 솔리다임, 이르면 내년 美상장 검토 (전자신문) <  https://vo.la/nvVtRpo  > ▶️  삼성전자, 차세대 D램 'D0a' 로드맵 수정…하이브리드 본딩 앞당긴다 (Zdnet) <  https://vo.la/xGQp6nF  > ▶️  디지타임스 \"TSMC, 내년 웨이퍼 가격 3~6% 인상\" (Zdnet) <  https://vo.la/fVuojoE  > ▶️  AI發 메모리 호황에 D램 가치, TSMC 첨단 공정 추월 (Zdnet) <  https://vo.la/fFr6Zaa  > ▶️  아카마이가 앤스로픽과 7년간 116억 달러 규모의 클라우드 계약을 체결. 아카마이는 분산 클라우드 및 소프트웨어를 활용해 CPU 워크로드 처리를 지원할 예정 (Digitimes) <  https://vo.la/JYxM9ur  > ▶️  2027년 CXMT의 DRAM 생산능력이 월 42만 웨이퍼로 증가할 전망이며 YMTC의 우한 3공장도 2026년 말 가동을 시작할 예정. 그러나 생산량 증가분의 대다수가 중국 내에서 소비될 전망 (Trendforce) <  https://vo.la/eW8KZVs  > ▶️  네덜란드 총리 “ASML 추가 수출 규제 막겠다”…미국과 합의 가능성 시사 (전자신문) <  https://vo.la/okdckgf  > ▶️  스페이스XAI, 연내 콜로서스에 GB300 최대 66만개를 추가해 약 144만개를 가동할 계획 (Tom's Hardware) <  https://vo.la/cg8T83D  > 텔레그램 채널:  https://t.me/KISemicon",
+          "external_links": [
+            "https://vo.la/nvVtRpo",
+            "https://vo.la/xGQp6nF",
+            "https://vo.la/fVuojoE",
+            "https://vo.la/fFr6Zaa",
+            "https://vo.la/JYxM9ur",
+            "https://vo.la/eW8KZVs",
+            "https://vo.la/okdckgf",
+            "https://vo.la/cg8T83D"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 4680,
+        "published": "2026-09-08T13:16:41+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          4687,
+          4687
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 4700,
+      "last_processed_timestamp": "2026-09-27T21:51:20+00:00",
+      "latest_in_window_id": 4700,
+      "latest_in_window_timestamp": "2026-09-27T21:51:20+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 4700,
+        "published": "2026-09-27T21:51:20+00:00"
+      },
+      "latest_confirmed_id": 4700,
+      "latest_confirmed_timestamp": "2026-09-27T21:51:20+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "joonsungkim",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/joonsungkim",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 5959,
+          "published": "2026-09-27T22:36:59+00:00",
+          "text": "📮 [메리츠증권 모빌리티 김준성] MOBILITY at a glance 2026.9.28 (월) 안녕하세요 메리츠증권 김준성입니다. 데일리 업데이트 드리겠습니다. (Daily:  https://han.gl/nUBBg ) ▶  현대차 모셔널-우버, 경영진 회동… ‘완전 무인’ 로보택시 출격 임박 (디지털타임스) https://han.gl/mJaxF - 로라 메이저 모셔널 CEO는 최근 Uber의 CFO와 자율주행 모빌리티·딜리버리 글로벌 총괄을 만나 완전 무인 로보택시 서비스 출시에 대해 논의. 완전 무인 서비스 출시뿐 아니라 향후 차량 운영 규모를 확대하는 방안까지 논의된 것으로 알려짐 ▶  현대차·기아, 글로벌 SDV 평가서 토요타·폭스바겐 제쳤다 (전자신문) https://han.gl/doPR5 - 글로벌 시장조사업체 Gartner가 발표한 'Digital Automaker Index 2026'에서 현대차·기아는 종합 점수 37.5%를 획득해 글로벌 24개 주요 완성차 업체 중 10위를 기록. 이는 내연기관 기반의 전통 완성차 제조사 중 가장 높은 순위 ▶  현대차그룹, 美 3분기 판매 포드 제쳤다…GM·도요타 이어 3위 전망 (아이뉴스24) https://han.gl/XHixh - 현대차그룹이 올해 3분기 미국 자동차 시장에서 현지 완성차 업체 Ford를 제치고 판매량 3위에 오를 것이라는 전망이 등장. 하이브리드 차량 수요 확대에 힘입어 판매량이 늘어난 반면 Ford는 공급 차질 등으로 감소세를 보인 데 따른 것 ▶  테슬라, 전기트럭 ‘세미’ 인도 시작…자율주행 도입 예고 (ZDNet) https://han.gl/8kAK6 - Tesla는 미국 네바다주 공장에서 행사를 열고 이번 주 고객군에 Semi를 인도하기 시작했다고 밝힘. 이르면 연말 또는 내년 초 Semi에 자율주행 기능을 적용한다는 계획. 네바다 공장은 Semi 연 5만대 생산이 가능하며, 회사는 점차 생산량을 늘릴 계획 ▶  국토부 \"테슬라 FSD 중대사고·제작결함 신고 없다\" (Bloter) https://han.gl/XsEI4 - 정부가 국내에서 Tesla의 FSD가 작동한 상태로 발생한 사고를 별도로 모니터링하고 있는 것으로 나타남. 국토교통부가 지난 18일 회신한 국민신문고 답변 기준 FSD와 관련한 중대사고 보고나 제작결함 신고가 접수된 사례는 없었음 ▶  EU, 英에 \"中 자동차 관세 인상해야\"…대중 압박 동참 촉구 (뉴시스) https://han.gl/AKdcU - 유럽연합(EU)이 영국에 중국산 자동차에 대한 관세 인상을 촉구하였음. EU는 현재 중국산 전기차에 최고 45% 관세를 부과하는 등 각종 무역 방어 조치를 적용 중으로, 영국도 이에 발맞춰 대중 무역 장벽을 높여야 한다는 취지로 풀이됨 ▶  U.S. senators delay effort to permanently ban Chinese cars (Automotive News) https://han.gl/l5Fat - 미국 내 중국산 차량의 영구적 입법 금지를 추진 중인 美 상원의원 두 명이, 반대 입장을 고수하는 의원을 설득하여 만장일치 지지를 얻어내기 위해 당초 9월 24일로 예정했던 신속 처리 절차 표결을 다음 주에 진행하기로 연기했다고 합의 ▶  트럼프, 美 연비규제 확 낮춘다…전기차 덜 팔아도 기준 충족 (이데일리) https://han.gl/vVNzJ - 트럼프 美 행정부가 2031년까지 적용할 자동차 기업평균연비 기준을 바이든 행정부 기준 대비 32% 감소된 수준으로 대폭 낮출 예정. 이는 바이든 행정부가 연비 규제를 강화해 자동차업체의 전기차 생산 확대를 유도했던 정책을 되돌리는 조치 ▶  Mercedes said to plan $911 million in labor cost cuts amid plant closure warning (Automotive News) https://han.gl/seKgI - 독일 경제 매체의 보도에 따르면, Mercedes-Benz가 독일 내에서 8억 유로(약 9억 1,100만 달러) 규모의 인건비 절감을 추진할 계획. 이번 비용 절감 추진은 유럽 자동차 산업 전반에 걸쳐 나타나는 광범위한 과제들을 반영한 것 ▶  '전기차에서 하이브리드로 꺾었다' 혼다, 美에 공장 건설 (SBS Biz) https://han.gl/sRi9R - 닛케이의 보도에 따르면 Honda가 최대 4천억엔(약 3조 4,700억원)을 투자해 미국 오하이오주에 새로운 하이브리드 자동차 공장을 짓는 방안을 최종 조율 중. Honda는 내년 신규 공장 건설에 들어가 2030년 가동을 목표로 하는 것으로 알려짐 ▶  인력난 시달리는 자위대, 휴머노이드 로봇 도입 검토 (글로벌이코노믹) https://han.gl/66QTO - 일본 자위대가 피지컬 AI를 탑재한 휴머노이드 로봇을 군 임무에 적극적으로 활용할 수 있는지 본격적인 검토에 착수. 이번 검토는 첨단 로봇 기술이 민간 제조·물류를 넘어 국방 영역까지 빠르게 파고들고 있음을 보여주는 상징적 사례로 주목받고 있음 ▶  유니트리, 휴머노이드 새 버전 'G1+' 공개…가격은 1900만원 대 (로봇신문) https://han.gl/dwgag - Unitree가 휴머노이드 로봇 'G1'을 전면적으로 업그레이드한 'G1+'를 선보임. 이 제품의 표준형 판매가는 9만5000위안(약 1934만원)으로, 해당 제품의 발표는 Unitree가 상장 이후 내놓은 첫 핵심 제품 발표라는 점에서도 관심을 모았음 업무에 도움이 되시길 바랍니다. 감사합니다. * 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+          "external_links": [
+            "https://han.gl/nUBBg",
+            "https://han.gl/mJaxF",
+            "https://han.gl/doPR5",
+            "https://han.gl/XHixh",
+            "https://han.gl/8kAK6",
+            "https://han.gl/XsEI4",
+            "https://han.gl/AKdcU",
+            "https://han.gl/l5Fat",
+            "https://han.gl/vVNzJ",
+            "https://han.gl/seKgI",
+            "https://han.gl/sRi9R",
+            "https://han.gl/66QTO",
+            "https://han.gl/dwgag"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 5940,
+        "published": "2026-09-01T07:14:16+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          5941,
+          5941
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 5959,
+      "last_processed_timestamp": "2026-09-27T22:36:59+00:00",
+      "latest_in_window_id": 5959,
+      "latest_in_window_timestamp": "2026-09-27T22:36:59+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 5959,
+        "published": "2026-09-27T22:36:59+00:00"
+      },
+      "latest_confirmed_id": 5959,
+      "latest_confirmed_timestamp": "2026-09-27T22:36:59+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "auto_call",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/auto_call",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 5637,
+          "published": "2026-09-27T22:27:01+00:00",
+          "text": "[현대차증권 자동차/ 장문수/ 02-3787-2639] HMC Auto News (26.09.28) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call 1. 국내뉴스 ▶️ \"\"자율주행 기술, 한국만 제자리걸음…정부 R&D 예산은 43% 감소\"\"(연합뉴스) -  미국과 기술격차 13.6개월…중국은 8.4개월로 유럽 앞질러 -   https://buly.kr/FAgL46S ▶️ 현대차 2세대 팰리세이드 출시 20개월만 누적 30만대 판매 육박(연합뉴스) -  하이브리드 인기가 성장 견인…\"\"글로벌 대형 SUV 선도 위치 강화\"\" -   https://buly.kr/1RHEYTP ▶️ 美 현대차 4대 중 1대는 ‘투싼’…하이브리드로 관세 파고 넘는다(헤럴드경제) -  10월 1일 뉴욕서 ‘디 올 뉴 투싼’ 글로벌 데뷔 -   https://buly.kr/A48McSA ▶️ 기아 첫 정통 픽업트럭 타스만 글로벌 누적 판매 3만대 돌파(연합뉴스) -  해외 판매량, 국내의 1.8배…\"\"새 수출 효자 모델 자리매김\"\" -   https://buly.kr/5qAB4sS ▶️ 한국타이어, ‘2026 걸프컵’ 공식 파트너 합류…중동 스포츠 마케팅 확대(더구루) -  걸프 8개국 참가 국가대항전…유일한 타이어 브랜드 파트너 -   https://buly.kr/Ezla5Ir ▶️ 로보티즈, 휴머노이드에 비전 센서 채택...자율보행 진화 목표(지디넷코리아) -  'AI 사피엔스', 올해 말 출시...RGB 뎁스 카메라 탑재 -   https://buly.kr/15RiarB 2.해외뉴스 ▶️ 트럼프 \"\"자동차 연비 기준 낮춰…전기차 의무화 폐지\"\"(지디넷코리아) -  \"\"신차 가격 하락 예상\"\"…고유가에 물가 부담 가중 우려도 -   https://buly.kr/FsLMzOB ▶️ 중국 전기차 수출 8월 28만대…한국에 1.6만대 판매(지디넷코리아) -  최대 수입국 벨기에…브라질·호주 판매도 세 자릿수 증가 -   https://buly.kr/90dojZl ▶️ 테슬라, 전기트럭 ‘세미’ 인도 시작…자율주행 도입 예고(지디넷코리아) -  네바다 공장서 양산…화주 연합에 대규모 수주 확보 -   https://buly.kr/4Qq7EMs ▶️ GM, 하이브리드 픽업 추격에 V8 증산…전기 픽업 생산은 내연기관 전환(지디넷코리아) -  유가 상승에도 실버라도·시에라 증산…대형 디젤 엔진도 새로 투입 -   https://buly.kr/Gkv9tTk ▶️ Toyota, 2027년 중국서 자사 최초 EREV 생산 계획(KAMA) ▶️ Dongfeng, 연말 휴머노이드 로봇 소량 시험생산 추진(KAMA) ▶️ Audi, 중국 전용 EV의 독일 병행수입 차단 위해 법적 조치(KAMA) 장문수의 HMC Auto Call 개별채널  https://t.me/auto_call   *컴플라이언스 검 필",
+          "external_links": [
+            "https://buly.kr/FAgL46S",
+            "https://buly.kr/1RHEYTP",
+            "https://buly.kr/A48McSA",
+            "https://buly.kr/5qAB4sS",
+            "https://buly.kr/Ezla5Ir",
+            "https://buly.kr/15RiarB",
+            "https://buly.kr/FsLMzOB",
+            "https://buly.kr/90dojZl",
+            "https://buly.kr/4Qq7EMs",
+            "https://buly.kr/Gkv9tTk"
+          ]
+        }
+      ],
+      "boundary": {
+        "post_id": 5617,
+        "published": "2026-09-14T22:27:01+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          5632,
+          5632
+        ]
+      ],
+      "pending_after_cutoff": [],
+      "last_processed_id": 5637,
+      "last_processed_timestamp": "2026-09-27T22:27:01+00:00",
+      "latest_in_window_id": 5637,
+      "latest_in_window_timestamp": "2026-09-27T22:27:01+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 5637,
+        "published": "2026-09-27T22:27:01+00:00"
+      },
+      "latest_confirmed_id": 5637,
+      "latest_confirmed_timestamp": "2026-09-27T22:27:01+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    },
+    {
+      "handle": "HANAchina",
+      "paths": [
+        {
+          "url": "https://telegram.me/s/HANAchina",
+          "attempts": [
+            "1:OK"
+          ]
+        },
+        {
+          "url": "https://telegram.me/s/HANAchina?before=69492",
+          "attempts": [
+            "1:OK"
+          ]
+        }
+      ],
+      "posts": [
+        {
+          "post_id": 69483,
+          "published": "2026-09-27T06:03:12+00:00",
+          "text": ">>인터뷰 : 메모리 산업은 사이클에서 벗어났나? (중국언론)  •P Equity Research의 익명 애널리스트이자 AI 인프라 구축을 장기간 추적해온 Mr. P는 AI 수요가 아무리 강하더라도 메모리 산업은 여전히 경기 사이클에서 벗어날 수 없다고 봄 •결국 하이퍼스케일러들의 자본지출은 언젠가 둔화될 수밖에 없기 때문에, 저장장치 산업 역시 호황과 하락을 반복하게 된다는 것. 다만 장기 공급계약이 확대되면서 다음 하락 사이클은 과거만큼 심하지 않을 수 있음 >(음성)  https://wallstreetcn.com/charts/41959927#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/charts/41959927#from=ios"
+          ]
+        },
+        {
+          "post_id": 69484,
+          "published": "2026-09-27T06:12:01+00:00",
+          "text": ">>주간 중국•글로벌 이벤트 - 미중 무역협상과 글로벌 정상외교, AI·반도체 이벤트 집중  •미중 무역협상: 9월 19~23일 허리펑 중국 국무원 부총리가 대표단을 이끌고 미국을 방문해 미중 경제무역 협상을 진행함. 양국은 연내 정상 간 교류 일정과 관련해서도 소통을 유지하고 있음. 미중 협상 결과와 향후 정상회담 일정이 주요 관심사임.  •유엔총회 및 지정학: 제81차 유엔총회가 뉴욕에서 개최됨. 이란 대통령이 참석할 예정이며, 젤렌스키 우크라이나 대통령은…\n>>주간 중국•글로벌 이벤트 - 미국 고용·PCE와 중국 PMI, AI·반도체 이벤트 집중 • 미국 경제지표:  9월 30일 미국 8월 PCE 물가지수가 발표, 10월 2일에는 9월 비농업 고용보고서가 발표.  시장은 이를 통해 연준의 10월 금리인상 경로를 확인할 전망 . 8월 전체 PCE와 근원 PCE의 전년비 상승률 예상치는 각각 3.7%, 3.3%로 연준의 2% 목표를 크게 상회 •중국 경제지표:  9월 30일 중국 9월 제조업 PMI가 발표 . 8월 제조업 PMI는 49.8을 기록, 비제조업 PMI와 종합 PMI도 같은 날 발표될 예정 •한국·일본 경제지표:  한국은 10월 1일 9월 수출입 데이터를 발표하며, 9월 20일까지 수출은 전년비 78.3% 증가했고 반도체 출하는 259.4% 급증함.  일본은 10월 2일 도쿄 9월 CPI를 발표 • 호주 금리 결정:  호주중앙은행은 9월 29일 정책금리를 25bp 인상해 4.60%로 올릴 것으로 시장이 예상.  디젤 가격 급등의 물가 전이와 인플레이션 고착화 리스크가 주요 배경 •OpenAI 개발자 행사:  OpenAI 연례 개발자 행사인 DevDay 2026이 9월 29일 샌프란시스코에서 개최. GPT-6 Cyber와 기업용 배포 제품을 비롯해 10개 이상의 신제품이 공개될 예정, API·개발도구·기술 시연·개발자 워크숍 등이 진행 •AI·우주 이벤트:  Google은 10월 1일 자체 TPU를 탑재한 프로토타입 위성을 발사해 우주 환경에서 TPU 구동을 처음 검증할 예정. SpaceX는 10월 1일 NASA Crew-13 유인 임무를 진행, Starship 14차 시험비행은 이르면 9월 28일 밤 진행.  Tesla는 10월 1일 차세대 Roadster를 공식 공개 할 예정 •Huawei AI 컴퓨팅:   Huawei의 Ascend 950 AI 컴퓨팅 클러스터가 9월 30일부터 중국 고객을 대상으로 서비스를 시작 함. 해외 시장에는 11월 30일부터 전면 제공, 추론 효율은 이전 세대 대비 최소 20% 향상 •반도체 가격 및 공급망:  일본 JSR, Tokyo Ohka Kogyo, Shin-Etsu Chemical 등이  10월 1일부터 글로벌 포토레지스트 가격을 15% 인상할 예정이. 대만 전력반도체 업체들도 비계약 제품을 중심으로 10~15%의 3차 가격 인상   •미 연준 인사 발언:  9월 30일~10월 2일 Goolsbee, Musalem, Williams, Cook 등 주요 연준 인사들의 발언이 예정돼 있음. 시장의 10월 25bp 추가 금리인상 확률은 약 70% 수준 반영중 •미중·글로벌 무역:  G20 무역장관회의가 9월 29일~10월 1일 개최되며, 미국 무역대표도 참석. 미국의 일부 캐나다산 유제품·주류·자동차 관련 제품 수입금지 조치도 9월 29일부터 시행 •중동·유가 리스크:   트럼프가 이란의 7일 휴전안을 거부하면서 호르무즈 해협 재개방 협상이 변수 . 이란의 휴전안에는 호르무즈 해협 재개방과 핵협상 재개 등이 포함돼 있었으며,  이에 따라 유가에 반영된 공급 리스크 프리미엄이 다시 확대될 가능성 •중국 유동성:  인민은행은 9월 28일~10월 8일 은행권  단기 유동성 수요에 대응하기 위해 매일 최대 1조 위안 규모의 익일물 역레포를 실시 •A주 휴장:  본토 증시는 국경절 연휴로  10월 17일 휴장하며 10월 8일부터 정상 거래.  홍콩 증시는 10월 1일 하루 휴장하고 10월 2일부터 정상 거래, 홍콩·중국 본토간 주식 연계 거래도 10월 17일 중단 •Micron 실적:  Micron의 2026년 4분기 실적 발표 및 컨퍼런스콜이 한국시간 10월 1일 오전 5시30분에 예정.  DRAM·HBM을 비롯한 AI 데이터센터 공급망의 업황을 확인 •CXMT ETF 편입 가능성 : 글로벌 자산운용사 VanEck 관계자는 미국 기관투자자들이 중국 반도체에 투자하기 시작했으며,  빠르면 9월 말 CXMT가 VanEck ETF에 편입될 가능성을 언급 >下周重磅日程：美国非农与中国PMI、OpenAI开发者大会、美光财报  https://wallstreetcn.com/articles/3782598#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782598#from=ios"
+          ]
+        },
+        {
+          "post_id": 69485,
+          "published": "2026-09-27T06:24:20+00:00",
+          "text": ">>중국 주요 15개 도시, 기존(중고)주택 비중 57-82%까지 상승 •커얼루이 자료, 2026년 중국 15개 대도시의 전체 주택 거래중 기존(중고)주택이 차지하는 비중은 57-82% 수준까지 상승 •핵심 도시의 기존(중고)주택 비중은 전국 평균보다 약 5~30%p 높은 수준임. •‘15차 5개년 계획’ 기간에는 15개 도시의 기존(중고)주택 비중이 70-80% 구간으로 수렴할 전망 • 베이징·상하이는 이미 80% 안팎의 높은 수준에서 상승세가 둔화되는 반면, 항저우·청두·시안·우한·쑤저우 등은 여전히 상승 추세  (중국언론) >15城可比样本前8月整体二手房占比已在57%-82%区间，核心城市领先全国约5-30个百分点。判断“十五五”期间15城整体占比将向70%-80%区间收敛 ， 其中京沪在80%上下高位钝化，杭州、成都、西安、武汉、苏州等仍在上行通道。 **초대형 도시는 신축 공급이 이제 없다는 이야기",
+          "external_links": []
+        },
+        {
+          "post_id": 69486,
+          "published": "2026-09-27T06:33:16+00:00",
+          "text": ">>거품의 정점 •BofA의 Hartnett, 2월 이후 미국 10년물 국채금리가 127bp 상승, 과거 사례를 보면 이러한 금리 상승은 낙관적이지 않은 신호 •1973년 미 국채금리가 200bp 상승하면서 ‘Nifty Fifty’ 종료, 1989년 일본 국채금리가 230bp 상승하면서 일본 주식시장 거품 종료. 2000년에는 미국 국채금리가 260bp 상승하면서 미국 기술주 거품 종료  •이들 사례는 자본비용 상승이 소수 대형 기업군 투기적 행태와 과도한 지출에 균열  •현재 ‘AI 10대 기업’(Magnificent 7 + Broadcom, AMD, Micron)은 미국 증시 전체 시가총액의 41%를 차지하고 있으며, 이 비중은 과거 거품 정점 당시 나타났던 수준의 범위에 해당  > https://wallstreetcn.com/charts/41959928#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/charts/41959928#from=ios"
+          ]
+        },
+        {
+          "post_id": 69487,
+          "published": "2026-09-27T06:56:51+00:00",
+          "text": "**국산 채택 50%룰 유지, 중국 소부장 주목 https://v.daum.net/v/20260927105807565",
+          "external_links": [
+            "https://v.daum.net/v/20260927105807565"
+          ]
+        },
+        {
+          "post_id": 69488,
+          "published": "2026-09-27T06:59:00+00:00",
+          "text": "하나증권 중국/신흥국전략 김경환(T.02-3771-7616)  *텔레그램 채널 :  https://t.me/HANAchina   ◈[김경환의 China Weekly] 美中, 만남 자체가 성과인 시대는 무엇을 의미하나? ▶ 자료:  https://bit.ly/4hyqSUH   > 전략 관점에서 시진핑 방미 총평 :  금번 시진핑 방미 이벤트는 5월 트럼프의 방중 당시 양측이 제시한 ‘건설적-전략적 안정 관계’라는 복잡한 수사의 연장선 상에서, ‘전술적인 휴전’의 연장이자 ‘만남 자체가 성과’로 평가할 수 밖에 없는 명확한 한계를 재확인했다고 평가. 금번 이벤트는 표면적으로 양국의 우호적인 분위기 연출과 다양한 스몰딜 시도 및 지속적인 소통 암시가 양국 관계의 변동성 축소와 극단적인 대립 관련 위험 제거 측면에서 긍정적이나, 상호 국가 이익 측면에서의 거래 시도와 새로운 합의가 제한적이라는 점에서 주식시장이 구조적인 변화와 중단기 성과를 가격에 반영하기에는 부족    >  주말까지 공개된 내용상 미중 무역 휴전의 2개월 연장 외에 중국산 비민감 품목의 관세 인하, 희토류 규제 완화, 중국측의 대규모 농산품 구매와 단기 시행, 대중국 기술 규제 변화와 대미국 투자 확대, AI 소통 채널 구축 이상의 성과 등에서 시장 예상을 크게 상회하는 결과가 나오기는 어려워 보임. 양측이 2019년 무역전쟁 1기 당시 거래 총액의 1/10 수준도 안되는 규모의 관세 인하 및 구매 약속으로 시장 시각을 바꾸기에는 역부족   >  향후 양측의 중단기 성과를 가격에 반영하려면, ①중국이 2025년 10월부터 도입 예고했던 희토류 및 광물 규제의 중단기연장 합의, ②양측 비용 부담이 높아진 이란 관련 규제에 중국 참여도 확대 합의, ③대만 문제와 관련 원론적인 경고와 미국의 우회 전략을 뛰어 넘는 상호 변화 확인, ④비민감 품목 이상의 관세 변동이나, 미중 민감 분야 기업의 상호 투자 용인, ⑤양측 AI 관련 소통 채널 이상의 새로운 거버넌스 구축 시도 등이 확인되야 하지만 2027년 1월까지 각 분야 모두 양측의 전향적인 합의나 액션을 기대하기는 여전히 어렵다고 평가   > ‘형식적인’ 미중 관계는 중국 입장에서 무엇을 의미하나? :  시진핑 집권 3기 대미국 전략 기조는 비정상적인 관세 인상 압박에 강경 대응한 사례를 제외하면 큰 틀에서, 1)구조적인 디커플링을 위한 시간 확보, 2)내부 결속과 안정을 위해 실리보다는 정치적인 활용, 3)상호 간극을 인정하고 기대와 보상 모두를 하향 조정하는 모습이 계속 확인. 중국 경제와 자산시장에 미칠 중장기 영향은 다음과 같음   > 첫째,  양측의 안보 관련 합의 영역이 지속적으로 축소됨에 따라 구조적인 전략·비축 자산 가격에 대한 시장 판단이 크게 달라지기 어려움. 유가·선진국 국채 금리의 고공행진 지속 가능성, 비축 자산인 희토·광물, 금, 반도체, 위안화 등 강세가 유지될 전망.  둘째,  현재 중국의 대미국 전략과 非미국 연대 강화 시도는 중국 자산시장의 변동성 축소와 수출-환율 안정 요인으로 작용할 수 있으나, 산업 및 자본시장 정책 관점에서 ‘미국’이라는 강력한 레버리지 수단을 더 빠르게 퇴화시킬 수 있음. 향후 중국 자본시장 및 산업 고도화 단계에서 ‘마이웨이’ 확신이 더 강화되면서 효율성과 비용 부담 확대.  셋째,  시진핑 집권 4기와 트럼프 임기 막판까지 중국 기술 자립 정책과 첨단 제조 및 AI 분야 확장 및 핵심 광물 통제는 현재 시장의 예상보다 더 강화될 가능성이 높음.  넷째,  장기적으로 중국 기술 병목의 돌파보다 내수 회복의 선순환 달성이 더 어려운 과제가 될 수 있음. 중국 서비스업 및 금융 시장 개방이 타이밍을 크게 놓친 가운데, 미국 모델이 아닌 자체 방식에 대한 확신 강화와 장기 시계열로 접근하는 내수 부양 방식은 높은 안정성 대비 반복적인 소비 불황과 디플레이션 위험에 노출될 수 있음 (위 문자의 내용은 컴플라이언스의 승인을 득하였음)",
+          "external_links": [
+            "https://bit.ly/4hyqSUH"
+          ]
+        },
+        {
+          "post_id": 69489,
+          "published": "2026-09-27T07:26:32+00:00",
+          "text": "하나 중국/신흥국 전략 김경환  pinned « 하나증권 중국/신흥국전략 김경환(T.02-3771-7616)  *텔레그램 채널 : https://t.me/HANAchina   ◈[김경환의 China Weekly] 美中, 만남 자체가 성과인 시대는 무엇을 의미하나?  ▶ 자료: https://bit.ly/4hyqSUH   > 전략 관점에서 시진핑 방미 총평 : 금번 시진핑 방미 이벤트는 5월 트럼프의 방중 당시 양측이 제시한 ‘건설적-전략적 안정 관계’라는 복잡한 수사의 연장선 상에서, ‘전술적인 휴전’의… »",
+          "external_links": []
+        },
+        {
+          "post_id": 69490,
+          "published": "2026-09-27T08:18:28+00:00",
+          "text": ">>MLCC 장기계약 잇따라, 삼성전기 4조원대 수주 (중국언론 인용)  •AI 서버 군비 경쟁이 ‘간과돼 온 핵심 부품’으로까지 확산되고 있음. GPU 전력 소모가 급증하면서 AI 서버 1대당 고용량 MLCC 사용량이 632% 급증 •삼성전기는 4개월 동안 4조원 이상의 장기 주문을 확보했으며, 부산 공장에 15조원을 투자한다고 발표함. 무라타, 타이요 유덴 등 일본 업체들도 증산을 가속하고 있음 이번 연산능력 경쟁이 작은 커패시터의 수요와 산업 구조를 재편하고 있음 >MLCC长约不断，三星电机狂揽4万亿韩元  https://wallstreetcn.com/articles/3782599#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782599#from=ios"
+          ]
+        },
+        {
+          "post_id": 69491,
+          "published": "2026-09-27T09:47:32+00:00",
+          "text": ">>골드만삭스 : 중간선거까지 기다리지 말 것, ‘골디락스’ 장세가 미국 증시 연말 랠리를 앞당길 수 있음 •골드만삭스는 시장이 스태그플레이션과 높은 금리 리스크를 과도하게 반영하고 있다고 판단 •관세 효과가 약화되고, 에너지 가격이 디플레이션 국면에 진입할 가능성이 있으며, AI의 소비재 적용을 통한 비용 절감이 물가 하락을 이끌 것으로 전망 •성장은 둔화되더라도 기업의 핵심 이익은 여전히 견조하고, 중앙은행의 추가적인 매파적 대응 여력도 제한적이라고 봄 •‘골디락스’ 시나리오에서는 AI FOMO가 다시 나타나면서 중간선거를 기다릴 필요 없이 ‘골디락스’ 장세가 조기에 시작돼 미국 증시의 연말 랠리를 촉발할 수 있다고 분석 >高盛：别等中期选举，“金发姑娘”行情或提前点燃美股年末行情  https://wallstreetcn.com/articles/3782600#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782600#from=ios"
+          ]
+        },
+        {
+          "post_id": 69492,
+          "published": "2026-09-27T11:12:06+00:00",
+          "text": "•탄산리튬 현물 가격, 위태로운 13만위안",
+          "external_links": []
+        },
+        {
+          "post_id": 69493,
+          "published": "2026-09-27T11:13:47+00:00",
+          "text": "•항셍테크(플랫폼•소비) vs 상해 과창50(반도체) 격차 여전히 역대 최대  •과창50은 횡보, 항셍테크는 미 금리 악재",
+          "external_links": []
+        },
+        {
+          "post_id": 69494,
+          "published": "2026-09-27T12:02:39+00:00",
+          "text": "~12월 말 양산 돌입...내년에 본격 상용화 계획 https://www.irobotnews.com/news/articleView.html?idxno=48698",
+          "external_links": [
+            "https://www.irobotnews.com/news/articleView.html?idxno=48698"
+          ]
+        },
+        {
+          "post_id": 69495,
+          "published": "2026-09-27T12:05:19+00:00",
+          "text": ">>AI ‘금광’을 노리는 해커: 계정 탈취·클라우드 연산력 가로채기, AI 자원이 사이버 범죄의 새로운 사업으로 부상 •Google 위협정보팀 수석 분석가는 올해 ‘LLM 하이재킹’ 공격이 크게 증가했다고 밝힘. •해커들은 AI 계정을 탈취해 다크웹에서 최대 97% 할인된 가격으로 재판매하는 한편, 기업의 클라우드 서버에 침입해 연산력을 ‘공짜로’ 이용하고 있음 •그는 저렴한 AI 자원이 공격자들에게 경제적 효율성 측면에서 우위를 제공하고 있다며, 기업들이 즉각 대응해야 한다고 경고 >黑客盯上AI“金矿”：盗账号、劫云算力，AI资源正成为网络犯罪新生意  https://wallstreetcn.com/articles/3782604#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782604#from=ios"
+          ]
+        },
+        {
+          "post_id": 69496,
+          "published": "2026-09-27T12:06:57+00:00",
+          "text": ">>인터뷰 : 메모리 산업은 사이클에서 벗어났나? (중국언론)   •P Equity Research의 익명 애널리스트이자 AI 인프라 구축을 장기간 추적해온 Mr. P는 AI 수요가 아무리 강하더라도 메모리 산업은 여전히 경기 사이클에서 벗어날 수 없다고 봄  •결국 하이퍼스케일러들의 자본지출은 언젠가 둔화될 수밖에 없기 때문에, 저장장치 산업 역시 호황과 하락을 반복하게 된다는 것. 다만 장기 공급계약이 확대되면서 다음 하락 사이클은 과거만큼 심하지 않을…\n>>(상세) “인기 반도체 분석가” P Equity 인터뷰: 연산능력 부족, 메모리 사이클, 숨겨진 병목, 구리에서 광통신으로의 전환, 그리고 ‘10년 수요 가시성이라는 터무니없는 거짓말’ •시장이 AI 군비 경쟁이라는 열광적인 서사에 빠져 있는 가운데, 베테랑 애널리스트 Mr. P는 찬물을 끼얹음. 이른바 ‘10년 수요 가시성’은 터무니없는 거짓말에 불과하며, 클라우드 업체들은 2년 후의 상황조차 제대로 예측할 수 없다고 지적함. •진짜 전장은 이미 조용히 이동하고 있음. 내년 메모리 지출은 최대 9,000억 달러에 이를 수 있으며, ABF 기판 부족은 2030년까지 이어질 전망. 가스터빈의 수주 잔고 역시 10년 뒤까지 밀려 있음. •AI의 숨겨진 병목은 GPU 수량보다 훨씬 복잡하며, 연산능력·메모리·기판·전력 등 여러 분야에서 동시에 나타나고 있음 >상세 : “网红芯片分析师”P Equity访谈：算力缺口、存储周期、隐形瓶颈、铜退光进以及“10年需求能见度的弥天大谎”  https://wallstreetcn.com/articles/3782602#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782602#from=ios"
+          ]
+        },
+        {
+          "post_id": 69497,
+          "published": "2026-09-27T12:08:43+00:00",
+          "text": ">>에너지가 금리 영향에서 가장 자유로우며, 비철금속은 최악의 시점을 이미 지났을 가능성  (중국 국금증권)  •국금전략은 ‘강달러+고금리’ 환경에서 자금이 미국으로 빠르게 되돌아가면서 글로벌 비미국 자산이 압박을 받고 있다고 분석. 에너지는 인플레이션을 유발하는 독특한 특성 때문에 금리의 영향을 가장 적게 받는 자산이 되고 있음. •비철금속은 가장 비관적인 시점이 이미 지났을 가능성. 미중 정상회담 이후 무역마찰의 한계 충격이 가장 강했던 단계도 지나가고 있을 가능성이 있으며, 전통 소비재의 대미 수출 회복을 기대할수 있음  >国金策略：能源最能够摆脱利率干扰，有色金属可能已经过了最悲观的时点  https://wallstreetcn.com/articles/3782603#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782603#from=ios"
+          ]
+        },
+        {
+          "post_id": 69498,
+          "published": "2026-09-27T12:11:49+00:00",
+          "text": ">>데이터센터의 ‘정치화’가 단기 AI 투자 논리의 최대 장애물일 가능성 (중국 CITIC증권)  •미국 국채금리 급등으로 AI 자금조달에 대한 우려가 커지고 있으나, 주식·사모채권·자사주 매입에서 자본적지출로의 전환 등 다양한 자금조달 경로를 통해 2027년에는 7,400억 달러 이상의 자금을 조달할 수 있을 것으로 예상함. •진정한 우려는 정치 리스크로 판단. 텍사스에서 데이터센터 건설이 중단되고, NIMBY 정서도 확대되고 있음. 2026년 중간선거에서 민주당이 하원 다수당을 차지할 경우 연산능력 공급 및 인도 지연 리스크가 크게 높아질 수 있으며, 이는 단기적으로 AI 투자 논리의 최대 장애물이 될 가능성이 있음 >中信证券：数据中心的“政治化”或是短期AI叙事的最大障碍  https://wallstreetcn.com/articles/3782605#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782605#from=ios"
+          ]
+        },
+        {
+          "post_id": 69499,
+          "published": "2026-09-27T14:05:11+00:00",
+          "text": "•미국 트럼프 대통령 : 이란 전쟁은 곧 끝날 것이며, 이후 유가는 하락할 것. 어젯밤 우리는 호르무즈 해협에서 기록적인 규모의 석유를 운송 (중국언론) >美国总统特朗普：伊朗战争很快就会结束，届时油价将下跌。昨晚我们从霍尔木兹海峡抽取了创纪录数量的石油。 （来自华尔街见闻）",
+          "external_links": []
+        },
+        {
+          "post_id": 69501,
+          "published": "2026-09-27T21:42:15+00:00",
+          "text": "https://v.daum.net/v/20260928061252746",
+          "external_links": [
+            "https://v.daum.net/v/20260928061252746"
+          ]
+        },
+        {
+          "post_id": 69502,
+          "published": "2026-09-27T21:42:58+00:00",
+          "text": "~\"전 세계 발주량 75% 싹쓸이\"… 中 조선소, 대형 LNG선 '선건조 후매각' 초강수 ▶  기사 원문 보기: [글로벌이코노믹]   https://www.g-enews.com/article/Global-Biz/2026/09/2026092716115479330c8c1c064d_1",
+          "external_links": [
+            "https://www.g-enews.com/article/Global-Biz/2026/09/2026092716115479330c8c1c064d_1"
+          ]
+        },
+        {
+          "post_id": 69503,
+          "published": "2026-09-27T21:44:40+00:00",
+          "text": "https://v.daum.net/v/20260928063851076",
+          "external_links": [
+            "https://v.daum.net/v/20260928063851076"
+          ]
+        },
+        {
+          "post_id": 69504,
+          "published": "2026-09-27T22:53:41+00:00",
+          "text": ">>중국 폴리실리콘 거래 평균가격 톤당 4만 위안 돌파 •업계 자율규제 제안, 에너지 소비·효율 관련 3개 신규 국가표준 등의 영향으로 폴리실리콘 시장에서 가격이 크게 회복중. 약 2개월 만에 중국비철금속협회가 다시 주간 폴리실리콘 거래가격을 발표, n형 봉형 실리콘과 n형 입자형 실리콘의 평균 거래가격이 모두 톤당 4만 위안을 넘어섰음. 7월 말 가격 대비 톤당 약 1만 위안 상승 •업계 관계자에 따르면 이번 가격 상승의 핵심 동력은 공급 축소 기대. 현재 다운스트림 업체들은 실수요 중심의 구매와 적정 수준의 재고 보충을 진행하고 있으며, 대규모 집중 구매는 아직 이뤄지지 않고 있음. 업계 전문가들은 향후 가격 방향이 감산 실행 강도, 현물 거래의 지속 여부, 최종 수요 회복 정도에 달려 있다고 평가 (중국언론)",
+          "external_links": []
+        },
+        {
+          "post_id": 69505,
+          "published": "2026-09-27T22:59:54+00:00",
+          "text": "•중국 정부가 바이트댄스, 알리바바 등 중국 대표 빅테크 기업을 대상으로 엔비디아의 신형 칩 구매를 허용하는 방안 검토중 • 중국 공신부를 비롯한 규제 당국은 최근 기업들에게  엔비디아의 신형 워크스테이션용 GPU인 'RTX Pro 5500' 도입 계획 및 예상 주문 수량, 구체적인 사용 목적 등을 조사 • 베이징 당국의 이번 규제 완화 움직임은 미국 정부의 대중(對中) 수출 통제 조치 이후 중국 사업에 큰 차질을 빚어온 엔비디아에게 긍정적 신호 해석 • 이번에 중국 정부가 구매 허용을 검토 중인 RTX Pro 5500은 이달 초 공개된 제품으로, 중국 당국의 구매 승인이 확정될 경우 엔비디아는 중국 시장 매출을 일정 부분 회복할 통로를 확보하게 될 전망 >  https://www.reuters.com/business/retail-consumer/china-weighs-allowing-bytedance-alibaba-buy-new-nvidia-chips-information-reports-2026-09-27/",
+          "external_links": [
+            "https://www.reuters.com/business/retail-consumer/china-weighs-allowing-bytedance-alibaba-buy-new-nvidia-chips-information-reports-2026-09-27/"
+          ]
+        },
+        {
+          "post_id": 69506,
+          "published": "2026-09-27T23:03:41+00:00",
+          "text": "•  애플, 엔비디아, AMD, 퀄컴, 미디어텍 등이 AI·HPC 수요로 TSMC 2나노 공정 주문을 10~20% 추가 예약함에 따라  TSMC는 증설 일정을 대폭 앞당겨, 당초 2027년 목표였던 '월 12만 장' 생산 능력을 올해 말 조기 달성할 전망 •  대만 신주(2곳)와 가오슝(3곳)에서 사상 최초로 총 5개의 2나노 팹이 올해 동시 가동됨.  첫해 생산량은 과거 3나노 첫해 대비 45% 많으며, 2026~2028년 2나노 생산 능력의 연평균 성장률(CAGR)은 70%에 달할 것으로 예상 •  대만 난커 3나노 월 생산량은 올해 4분기 약 18만 장에서 2027년 20만~21만 장까지 확대될 전망이며, 기존 5나노 장비도 3나노용으로 전환 중 • 대만, 미국 애리조나(2027년 하반기 양산 목표), 일본 등 총 3곳에 신규 3나노 팹을 증설하며 글로벌 공급망을 강화 https://money.udn.com/money/story/5612/9780512?from=ednappsharing",
+          "external_links": [
+            "https://money.udn.com/money/story/5612/9780512?from=ednappsharing"
+          ]
+        },
+        {
+          "post_id": 69507,
+          "published": "2026-09-27T23:32:48+00:00",
+          "text": "TSMC 증설 수혜 관련 공급망 수혜주 • TSMC첨단 12인치(3나노) 팹 1곳당 건설 비용은 약 200억 달러에 달하며, 미국 현지 건설 시 250억 달러를 상회.총비용 중 생산 장비가 약 75%를 차지하고 클린룸·인프라·토지가 나머지를 차지함에 따라,  한탕·마크텍·크로마 등 TSMC 설비 및 장비 협력사들의 수혜가 전망 • AI 반도체가 연산·HBM·I/O·전력·방열을 모두 아우르는 '통합 패키징 시스템'으로 고도화되면서 패키징의 기술 난도와 가치가 급상승함. TSMC의 첨단 패키징 수요 폭증에 따른 생산량 초과분(오버플로우)이 일선 외주 후공정 업체로 이전되며,  ASE·킹위안전자·파워텍 등이 직접적인 반사이익을 얻고 있음 https://money.udn.com/money/story/5612/9779750?from=edn_hotestlist_storybottom&dark_mode=1",
+          "external_links": [
+            "https://money.udn.com/money/story/5612/9779750?from=edn_hotestlist_storybottom&dark_mode=1"
+          ]
+        },
+        {
+          "post_id": 69508,
+          "published": "2026-09-27T23:32:51+00:00",
+          "text": ">>국경절 장기 연휴 임박, 현금 보유하고 연휴를 보낼 것인가, 주식을 보유하고 연휴를 보낼 것인가? (광발증권)  •광발증권 전략팀은 과거 데이터를 통해 A주 시장의 ‘국경절 효과’를 분석. 과거 15년중 13년은 국경절 연휴 이후 2% 이상 반등, 상승 확률은 80%를 상회. 연휴 전 거래량이 25-30% 감소하는 것은 정상적인 현상이며, 연휴 이후에는 거래량이 빠르게 회복되는 경우가 많았음. •현재 시장은 7월 고점 대비 거래량이 50% 감소한 이후 안정된 상황으로, 이 시점에서 비중을 줄이면 오히려 기회를 놓칠 수 있음. 연휴 이후 첫 주에는 테크가 시장을 상회할 확률이 73%, AI 관련 촉매와 3분기 실적 호조를 감안할 때 이번 국경절 연휴가 4분기 투자 포지션을 구축하는 중요한 시점 >“持币过节”还是“持股过节”？  https://wallstreetcn.com/articles/3782601#from=ios",
+          "external_links": [
+            "https://wallstreetcn.com/articles/3782601#from=ios"
+          ]
+        },
+        {
+          "post_id": 69509,
+          "published": "2026-09-27T23:35:08+00:00",
+          "text": ">>국경절 장기 연휴 임박, 현금 보유하고 연휴를 보낼 것인가, 주식을 보유하고 연휴를 보낼 것인가? (광발증권)   •광발증권 전략팀은 과거 데이터를 통해 A주 시장의 ‘국경절 효과’를 분석. 과거 15년중 13년은 국경절 연휴 이후 2% 이상 반등, 상승 확률은 80%를 상회. 연휴 전 거래량이 25-30% 감소하는 것은 정상적인 현상이며, 연휴 이후에는 거래량이 빠르게 회복되는 경우가 많았음.  •현재 시장은 7월 고점 대비 거래량이 50% 감소한…\n>>중국 3분기 실적 전후가 연내 마지막 공격 기회, 기술주•에너지•금융 (중신증권)  •중신증권은 연내 A주 횡보장 전망을 유지하며, 지수의 연내 회복 가능성이 연중 저점 경신보다 높다고 판단. 이익 추세가 개선되고 거시 리스크가 이미 가시화된 가운데 투자심리도 부진해 큰 폭의 추가 조정 가능성은 낮다고 분석 •3분기 실적 발표 전후를 연내 마지막 공격 기회로 제시. 단기 신규 자금 유입이 제한적인 상황에서는 기술주 대형주, 자원·에너지화학, 금융 대형주 중심의 상승 구조가 펀더멘털과 유동성을 동시에 고려할 수 있다고 평가함. 시장 관망 국면에서는 AI+에너지화학 중심으로 대응할 것을 제시 >事实上，在盈利趋势向上、宏观风险显性化且情绪已经陷入低迷的情况下，指数出现大幅调整的可能性很小。同时，上证指数修复的条件并没有想象中苛刻，中信证券情景测试了上证指数年内修复的5种可能路径，在符合产业景气且考虑到短期增量资金有限的情况下，以科技龙头、资源能化和金融权重为主的上涨结构最能兼顾基本面和流动性。在市场犹豫期应保持乐观，配置上以AI+能化做应对。(来自科创板日报APP)",
+          "external_links": []
+        },
+        {
+          "post_id": 69510,
+          "published": "2026-09-27T23:39:15+00:00",
+          "text": ">>‘AI 에이전트 시대’의 은행 위기  (중국언론 인용)  •대형 PE Apollo의 수석 이코노미스트는 AI 에이전트가 가계의 현금을 전국 평균 금리 0.1% 계좌가 아닌 3~5% 금리를 제공하는 계좌로 자동 이동시키면서 은행의 뱅크런을 촉발할 가능성 상존. 이 경우 은행이 대규모 저비용 예금을 잃게 될 수 있음 •모든 가계가 AI 에이전트를 활용해 현금 잔고의 수익률을 최적화한다면, 은행은 대출 재원으로 활용해온 상당 부분의 저비용 예금을 잃을 수 있으며, 이는 전체 금융 시스템에도 문제가 될 수 있다고 설명",
+          "external_links": []
+        }
+      ],
+      "boundary": {
+        "post_id": 69472,
+        "published": "2026-09-26T23:29:08+00:00"
+      },
+      "unresolved_id_gaps": [
+        [
+          69500,
+          69500
+        ]
+      ],
+      "pending_after_cutoff": [
+        {
+          "post_id": 69511,
+          "published": "2026-09-27T23:41:34+00:00"
+        },
+        {
+          "post_id": 69512,
+          "published": "2026-09-27T23:42:31+00:00"
+        }
+      ],
+      "last_processed_id": 69510,
+      "last_processed_timestamp": "2026-09-27T23:39:15+00:00",
+      "latest_in_window_id": 69510,
+      "latest_in_window_timestamp": "2026-09-27T23:39:15+00:00",
+      "status": "FALLBACK_LIVE",
+      "newest": {
+        "post_id": 69512,
+        "published": "2026-09-27T23:42:31+00:00"
+      },
+      "latest_confirmed_id": 69512,
+      "latest_confirmed_timestamp": "2026-09-27T23:42:31+00:00",
+      "preferred_path": "telegram.me",
+      "no_new_item": false
+    }
+  ]
+}

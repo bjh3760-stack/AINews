@@ -1,0 +1,53 @@
+{
+  "format": "ainnews-migration-reconciliation-v1",
+  "exportedAt": "2026-12-07T02:39:00.475Z",
+  "source": {
+    "siteUrl": "https://ai-storage-intelligence.bjh3760.chatgpt.site/",
+    "siteVersion": 318,
+    "sourceCommitSha": "6c118036f0bb4c77979eacd291d974ffcb570918",
+    "liveDatabaseBindings": 0,
+    "liveDatabaseTables": 0,
+    "liveDatabaseRows": 0,
+    "sourceFileCount": 557,
+    "operationalStateFileCount": 423,
+    "snapshotCount": 180,
+    "uniqueDateCount": 96,
+    "news": 1382,
+    "marketResearch": 384,
+    "techBlogs": 765,
+    "total": 2531,
+    "searchIndexRecords": 2531,
+    "publishedLedgerUrls": 903,
+    "publishedLedgerTitleIdentities": 987
+  },
+  "targetBeforeMigration": {
+    "repository": "bjh3760-stack/AINews",
+    "branch": "main",
+    "commitSha": "a55b04140c752f9d11839d6ad025eadc570f7b0d",
+    "trackedFiles": 1
+  },
+  "targetAfterMigration": {
+    "branch": "main",
+    "sourceFilesExpected": 557,
+    "operationalStateFilesExpected": 423,
+    "snapshotCountExpected": 180,
+    "uniqueDateCountExpected": 96,
+    "news": 1382,
+    "marketResearch": 384,
+    "techBlogs": 765,
+    "total": 2531,
+    "searchIndexRecordsExpected": 2531,
+    "publishedLedgerUrlsExpected": 903,
+    "publishedLedgerTitleIdentitiesExpected": 987,
+    "sourceHashExceptions": [
+      ".gitignore is adjusted for the migration; its original content is source-original-gitignore.txt."
+    ],
+    "validation": "Compare counts and source file SHA-256 manifest after commit, excluding the documented .gitignore adjustment."
+  },
+  "notMigrated": [
+    "No live D1 rows existed to export.",
+    "ChatGPT Sites credentials and secret values are not committed; the Site environment-variable list was empty.",
+    "The two ChatGPT schedules remain attached to the original Site and are listed in site-runtime-inventory.json, not recreated in GitHub.",
+    "No dedicated current 72-hour ledger file was present; available historical ledger and comparison records are preserved in operational-state.tar.gz."
+  ]
+}

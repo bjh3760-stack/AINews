@@ -1,0 +1,263 @@
+{
+  "run_id": "20261006-1400",
+  "window": {
+    "start_kst": "2026-10-06T09:00:00+09:00",
+    "end_kst": "2026-10-06T14:00:00+09:00"
+  },
+  "anchor": {
+    "latest_successful_same_day_snapshot": "2026-10-06T09:00:00+09:00",
+    "live_version": 148
+  },
+  "checkpoints": [
+    {
+      "name": "STATE_LOAD",
+      "status": "PARTIAL",
+      "detail": "Site source unavailable; live snapshot and local recovery state loaded."
+    },
+    {
+      "name": "STALE_ASSESSMENT",
+      "status": "OK",
+      "detail": "Nine active feeds assessed against the 09:00 anchor."
+    },
+    {
+      "name": "BATCH_1_RECOVERY",
+      "status": "OK",
+      "completed": 4,
+      "retry_count": 0
+    },
+    {
+      "name": "BATCH_1_PERSIST",
+      "status": "PARTIAL",
+      "completed": 4,
+      "local_atomic": true,
+      "project_persisted": false
+    },
+    {
+      "name": "BATCH_2_RECOVERY",
+      "status": "OK",
+      "completed": 3,
+      "retry_count": 0
+    },
+    {
+      "name": "BATCH_2_PERSIST",
+      "status": "PARTIAL",
+      "completed": 3,
+      "local_atomic": true,
+      "project_persisted": false
+    },
+    {
+      "name": "BATCH_3_RECOVERY",
+      "status": "OK",
+      "completed": 2,
+      "retry_count": 0
+    },
+    {
+      "name": "BATCH_3_PERSIST",
+      "status": "PARTIAL",
+      "completed": 2,
+      "local_atomic": true,
+      "project_persisted": false
+    },
+    {
+      "name": "TELEGRAM_COVERAGE_ASSERT",
+      "status": "FAILED",
+      "terminal_coverage": "9/9",
+      "current_run_attempts": "9/9",
+      "local_checkpoint_persisted": "9/9",
+      "project_checkpoint_persisted": false
+    },
+    {
+      "name": "CONTENT_READY",
+      "status": "FAILED",
+      "reason": "STATE_PERSISTENCE_FAILED"
+    },
+    {
+      "name": "SITE_WRITE",
+      "status": "NOT_STARTED",
+      "reason": "Integrity gate preserved the existing live snapshot."
+    },
+    {
+      "name": "LIVE_READ",
+      "status": "OK",
+      "url": "https://ai-storage-intelligence.bjh3760.chatgpt.site",
+      "latest_visible_snapshot": "2026-10-06 09:00 KST",
+      "latest_visible_count": 9,
+      "target_14_snapshot_present": false,
+      "target_status": "NOT_LIVE_VERIFIED"
+    },
+    {
+      "name": "PUBLIC_PAYLOAD_VALIDATE",
+      "status": "OK",
+      "summary_bullets": 3,
+      "section_counts": {
+        "Main News": 5,
+        "China Sites + Tom's Hardware": 10,
+        "Tech Blog": 0,
+        "Global Market Research": 0
+      }
+    }
+  ],
+  "site_source_acquire_attempts": [
+    {
+      "attempt": 1,
+      "endpoint": "existing Site project source",
+      "payload": "same project credential",
+      "result": "transient prepare failure"
+    },
+    {
+      "attempt": 2,
+      "endpoint": "existing Site project source",
+      "payload": "same project credential",
+      "result": "Proxy CONNECT failure"
+    },
+    {
+      "attempt": 3,
+      "endpoint": "existing Site project source",
+      "payload": "same project credential",
+      "result": "Proxy CONNECT failure"
+    },
+    {
+      "attempt": 4,
+      "endpoint": "existing Site project source",
+      "payload": "same project credential",
+      "result": "Proxy CONNECT failure"
+    },
+    {
+      "attempt": 5,
+      "endpoint": "existing Site project source",
+      "payload": "same project credential",
+      "result": "Proxy CONNECT failure"
+    }
+  ],
+  "source_audit": {
+    "main_private_feeds": {
+      "raw_in_window": 28,
+      "news_like_ranked": 5,
+      "selected": 5,
+      "terminal_coverage": "9/9",
+      "current_run_attempts": "9/9",
+      "local_checkpoints": "9/9",
+      "project_checkpoint_persisted": false,
+      "status": "STATE_PERSISTENCE_FAILED"
+    },
+    "EET China": {
+      "raw_in_window": 25,
+      "body_verified": 25,
+      "relevant": 7,
+      "selected": 4,
+      "pre_window_boundary": true,
+      "status": "OK"
+    },
+    "Ijiwei": {
+      "raw_in_window": 8,
+      "body_verified": 8,
+      "relevant": 6,
+      "selected": 4,
+      "pre_window_boundary": true,
+      "rss_attempts": [
+        {
+          "attempt": 1,
+          "result": "HTTP 502"
+        },
+        {
+          "attempt": 2,
+          "result": "HTTP 200"
+        }
+      ],
+      "status": "OK"
+    },
+    "Tom's Hardware": {
+      "current_window": 0,
+      "prior_day_supplement_reviewed": 5,
+      "selected": 2,
+      "status": "OK"
+    },
+    "Tech Blog": {
+      "sources_reviewed": 19,
+      "selected": 0,
+      "status": "PARTIAL",
+      "gap": "Some roots returned synthetic unavailable or nonretryable not-found responses; official dated fallback surfaces established no in-window item."
+    },
+    "Global Market Research": {
+      "sources_reviewed": 4,
+      "selected": 0,
+      "status": "OK"
+    }
+  },
+  "ranking": [
+    {
+      "event": "Samsung MLCC server contract and backlog update",
+      "score": 88
+    },
+    {
+      "event": "Huawei Peerium and UnifiedBus architecture",
+      "score": 92
+    },
+    {
+      "event": "TEL hybrid bonding and memory roadmap",
+      "score": 91
+    },
+    {
+      "event": "CScale fault-tolerant optical interconnect funding",
+      "score": 87
+    },
+    {
+      "event": "Nittobo T-glass supply constraint",
+      "score": 84
+    },
+    {
+      "event": "Murata EOL and passive-component capacity constraint",
+      "score": 83
+    },
+    {
+      "event": "Google nuclear power agreement report",
+      "score": 82
+    },
+    {
+      "event": "TSMC capital expenditure forecast revision",
+      "score": 81
+    },
+    {
+      "event": "Schneider Electric acquisition of PTC",
+      "score": 79
+    },
+    {
+      "event": "NVIDIA and Groq transaction lawsuit",
+      "score": 73
+    }
+  ],
+  "dedup_exclusions": [
+    {
+      "event": "Reflection Beam open-weight model",
+      "reason": "same event selected in 2026-10-05 14:00 snapshot"
+    },
+    {
+      "event": "AI semiconductor financing report",
+      "reason": "same event selected in 2026-10-06 09:00 snapshot"
+    },
+    {
+      "event": "TSMC and TeraFab discussion",
+      "reason": "same event selected in 2026-10-04 snapshot"
+    },
+    {
+      "event": "Amazon data-center community fund reports",
+      "reason": "same event selected in 2026-10-04 snapshot"
+    },
+    {
+      "event": "Former OpenAI safety employee interview",
+      "reason": "rolling semantic duplicate of 2026-10-04 safety incident coverage"
+    }
+  ],
+  "routing": {
+    "date_only_global_and_tech_current_slot": 0,
+    "tom_prior_day_supplement_selected": 2
+  },
+  "public_payload": ".briefing-internal/20261006-1400-public-payload.json",
+  "sanitization": {
+    "status": "OK",
+    "hits": [],
+    "validation_errors": []
+  },
+  "final_status": "SITE_PUBLISH_CAPABILITY_UNAVAILABLE",
+  "failed_stage": "G CONTENT_READY — STATE_PERSISTENCE_FAILED; H SITE_ACQUIRE unavailable after 5 transient attempts"
+}

@@ -1,0 +1,26 @@
+{
+  "format": "ainnews-site-runtime-inventory-v1",
+  "siteUrl": "https://ai-storage-intelligence.bjh3760.chatgpt.site/",
+  "projectId": "appgprj_6a8f8ff56e48819182de0a5996952938",
+  "siteVersion": 318,
+  "sourceCommitSha": "6c118036f0bb4c77979eacd291d974ffcb570918",
+  "environmentVariableCount": 0,
+  "exportedCredentials": false,
+  "schedules": [
+    {
+      "id": "6b0537ec8564819089c2310a2d36de14",
+      "title": "9시 예약",
+      "enabled": true,
+      "timezone": "Asia/Seoul",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261127T095343Z\nRRULE:FREQ=DAILY;BYHOUR=8;BYMINUTE=45\nEND:VEVENT"
+    },
+    {
+      "id": "6b0538555f048190889c83ce3fb1791f",
+      "title": "16시 예약",
+      "enabled": true,
+      "timezone": "Asia/Seoul",
+      "schedule": "BEGIN:VEVENT\nDTSTART:20261127T095345Z\nRRULE:FREQ=DAILY;BYHOUR=16;BYMINUTE=0\nEND:VEVENT"
+    }
+  ],
+  "note": "This is a read-only inventory. Both schedules remain attached to the original ChatGPT Site and were not changed or deleted."
+}

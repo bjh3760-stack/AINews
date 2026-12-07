@@ -1,0 +1,61 @@
+{
+  "run_id": "2026-10-11-1400",
+  "window": {
+    "start": "2026-10-11T09:00:00+09:00",
+    "end": "2026-10-11T14:00:00+09:00",
+    "anchor": "2026-10-11-0900"
+  },
+  "stages": {
+    "A_TRIGGER_CONTEXT": "OK",
+    "B_SOURCE_AVAILABILITY": "PARTIAL",
+    "C_CANDIDATE_COLLECTION": "OK",
+    "D_TIME_FILTER": "OK",
+    "E_TECH_BLOG_COVERAGE": "OK",
+    "F_GLOBAL_RESEARCH_DEDUP": "OK",
+    "G_CONTENT_ASSEMBLY": "OK",
+    "H_SITE_WRITE_DEPLOY": "OK",
+    "I_LIVE_READ": "OK"
+  },
+  "source_notes": {
+    "eet_china": "최신 관련 본문의 게시 시각이 08:11 KST로 창 시작 전이었음",
+    "ijiwei": "일부 항목은 상대시각 불확실성 범위가 창 시작과 겹치거나 본문 검증이 완료되지 않아 보류했음",
+    "toms_hardware": "공식 아카이브의 최신 게시일이 2026-10-10이었음",
+    "tech_blogs": "19개 고정 출처에서 게시자 소유 표면을 확인했으며 창 안의 날짜·본문 검증 항목이 없었음",
+    "global_research": "4개 고정 출처에서 게시자 소유 표면을 확인했으며 창 안의 날짜·본문 검증 항목이 없었음"
+  },
+  "telegram_coverage": {
+    "current_run_attempts": 9,
+    "terminal_states": 9,
+    "checkpoints_persisted": 9,
+    "status": "OK"
+  },
+  "public_counts": {
+    "main_general": 1,
+    "main_china": 0,
+    "main_physical_ai_automotive": 0,
+    "tech_blog": 0,
+    "global_research": 0,
+    "total": 1
+  },
+  "main_debug_rankings": {
+    "general": [
+      {
+        "rank": 1,
+        "headline": "NVIDIA, Reflection AI 인수·추가 투자 방안 검토",
+        "source": "WallstreetCN",
+        "publication_time_kst": "2026-10-11T09:07:43+09:00",
+        "score": 88,
+        "scoring_reason": "AI 모델 기업 거래와 GPU 공급 결합 가능성으로 기술·생태계·상업 파급력이 큼",
+        "published": true
+      }
+    ],
+    "china": [],
+    "physical_ai_automotive": []
+  },
+  "integrity": {
+    "dedup": "PASS",
+    "routing": "PASS",
+    "public_sanitization": "PASS",
+    "style": "PASS"
+  }
+}

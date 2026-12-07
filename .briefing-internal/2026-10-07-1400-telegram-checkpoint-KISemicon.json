@@ -1,0 +1,52 @@
+{
+  "handle": "KISemicon",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/KISemicon",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4715,
+      "published": "2026-10-07T02:08:28+00:00",
+      "text": "",
+      "external_links": []
+    },
+    {
+      "post_id": 4716,
+      "published": "2026-10-07T02:08:58+00:00",
+      "text": "2026.10.07 11:00:23 기업명: LG전자(시가총액: 36조 6,490억) A066570 보고서명: 연결재무제표기준영업(잠정)실적(공정공시) 매출액 : 238,270억(예상치 : 241,181억/ -1%) 영업익 : 7,818억(예상치 : 10,259억/ -24%) 순이익 : -(예상치 : 5,774억) **최근 실적 추이** 2026.3Q 238,270억/ 7,818억/ - 2026.2Q 238,265억/ 15,791억/ 7,813억 2026.1Q 237,272억/ 16,737억/ 10,051억 2025.4Q 238,522억/ -1,090억/ -7,259억 2025.3Q 218,738억/ 6,889억/ 4,611억 공시링크:  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007800145 종목공시 :  https://www.awakeplus.co.kr/disclosure/066570",
+      "external_links": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007800145",
+        "https://www.awakeplus.co.kr/disclosure/066570"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4696,
+    "published": "2026-09-17T21:56:36+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4713,
+      4713
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4716,
+  "last_processed_timestamp": "2026-10-07T02:08:58+00:00",
+  "latest_in_window_id": 4716,
+  "latest_in_window_timestamp": "2026-10-07T02:08:58+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4716,
+    "published": "2026-10-07T02:08:58+00:00"
+  },
+  "latest_confirmed_id": 4716,
+  "latest_confirmed_timestamp": "2026-10-07T02:08:58+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

@@ -1,0 +1,8 @@
+{
+  "run_id": "2026-10-10-1400",
+  "batch": 3,
+  "status": "OK",
+  "completed_handles": ["joonsungkim", "HANAchina"],
+  "terminal_total": 9,
+  "checkpoint_persisted": true
+}

@@ -1,0 +1,148 @@
+{
+  "run_id": "2026-11-23-0900",
+  "generated_at_kst": "2026-11-23 09:02:39",
+  "validation": {
+    "ready": true,
+    "stage": "READY_TO_BUILD",
+    "problems": [],
+    "warnings": [
+      {
+        "code": "72H_COMPARE_SKIPPED_NO_LEDGER",
+        "detail": "No comparable 72-hour candidate ledger was available; exact URL/title checks against the published archive remain enabled"
+      }
+    ],
+    "comparison": {
+      "mode": "PUBLISHED_ARCHIVE_EXACT_URL_TITLE_ONLY",
+      "fullHistoryChecked": false
+    }
+  },
+  "structural_problems": [],
+  "payload": {
+    "target_position": 0,
+    "public_sections": [
+      "Main News",
+      "Tech Blog",
+      "Global Market Research"
+    ],
+    "executive_summary_bullets": 3,
+    "main_news": {
+      "total": 11,
+      "categories": {
+        "일반": 5,
+        "China": 3,
+        "Physical AI/Automotive": 3
+      }
+    },
+    "tech_blog": {
+      "total": 0,
+      "source_counts": {
+        "Samsung Semiconductor": 0,
+        "SK hynix": 0,
+        "Micron": 0,
+        "CXMT": 0,
+        "Kioxia": 0,
+        "Sandisk": 0
+      },
+      "source_rows": 6
+    },
+    "global_research": {
+      "total": 1,
+      "source_counts": {
+        "TrendForce": 1,
+        "Omdia": 0,
+        "SemiAnalysis": 0,
+        "TechInsights": 0
+      },
+      "source_rows": 4
+    },
+    "public_forbidden_hits": []
+  },
+  "archive": {
+    "prior_snapshot_count": 152,
+    "proposed_snapshot_count": 153,
+    "preserved_prior_hashes": true,
+    "target_hash": "ca72a88b2fa57c2687b3b6000df0d6d02f92db412a4ec9659adb1ca7499edb2c"
+  },
+  "deduplication": {
+    "status": "72H_COMPARE_SKIPPED_NO_LEDGER",
+    "semantic_72h_comparison_passed": false,
+    "exact_archive_url_title_comparison_passed": true
+  },
+  "telegram": {
+    "channels": [
+      {
+        "handle": "kwusa",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "chinadagudong",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "merITz_tech",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "china_kis",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "GlobalTechMoon",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "KISemicon",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "joonsungkim",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "HANAchina",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      },
+      {
+        "handle": "autoteamkorea",
+        "currentRunAttempted": true,
+        "checkpointPersisted": true,
+        "status": "FALLBACK_LIVE",
+        "tipVerified": true,
+        "datedBoundaryVerified": true
+      }
+    ]
+  },
+  "ready_to_build": true
+}

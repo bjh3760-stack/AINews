@@ -1,0 +1,75 @@
+{
+  "handle": "joonsungkim",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/joonsungkim",
+      "attempts": [
+        "1:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 5957,
+      "published": "2026-09-21T22:35:51+00:00",
+      "text": "📮 [메리츠증권 모빌리티 김준성] MOBILITY at a glance 2026.9.22 (화) 안녕하세요 메리츠증권 김준성입니다. 데일리 업데이트 드리겠습니다. (Daily:  https://han.gl/koDYd ) ▶  Boston Dynamics Opens Robotics Metaplant Application Center to Train Humanoid Robots for Manufacturing Tasks (Boston Dynamics) https://han.gl/XA0V0 - Boston Dynamics는 HMGMA에 로보틱스 메타플랜트 응용 센터(RMAC)를 출범하며 로보틱스 및 AI 전략의 다음 단계를 발표. RMAC는 아틀라스를 현대차그룹의 자동차 제조 공정에 직접 통합하기 위한 테스트베드 및 트레이닝 센터 역할 ▶  현대차·소프트뱅크, 보스턴다이내믹스 연구조직 'RAI' 매각 합의…美 CFIUS 심사 돌입 (더구루) https://han.gl/sVaVJ - 현대차그룹과 소프트뱅크가 ‘Robotics and AI Institute’ 매각에 합의하고 후속 절차에 돌입. 현대차그룹은 선행 연구 조직인 RAI를 분리하는 대신 BD에 대한 지배력을 높여 피지컬 AI 기술 개발과 로봇 양산·사업화에 역량을 집중할 것으로 예상됨 ▶  현대차그룹, '모베드' 판매 개시…시속 10㎞로 200㎜ 장애물 넘는다 (전자신문) https://han.gl/sOj2Y - 현대차그룹 로보틱스랩이 공식 홈페이지를 통해 모베드 주요 사양을 공개하고 판매에 돌입. 기업 고객 등 대상으로, 구매 수량과 배송 정보 등을 입력할 수 있는 서비스를 도입. 이는 3월 '모베드 얼라이언스'를 출범하고 판매 계획을 밝힌 지 6개월 만 ▶  기아, 車 브랜드 첫 국내 전기차 연간 판매 10만대 돌파 (전자신문) https://han.gl/74mTT - 기아에 따르면 9월 17일 기준 기아 전기차의 국내 누적 판매량은 100,118대. 이는 전년 동기 대비 120% 증가한 수치로, 국내외 완성차 브랜드를 통틀어 국내 시장에서 연간 전기차 판매량이 10만대를 넘어선 것은 기아가 처음 ▶  Tesla Full Self-Driving expands to another European country (Teslarati) https://han.gl/ecAHF - Tesla의 감독형 FSD는 체코 교통부가 네덜란드 RDW의 임시 형식 승인을 인정함에 따라 체코에 진출하게 되었음. 프라하 당국은 올해 초 여러 우려를 제기하며 네덜란드의 4월 승인을 자동으로 인정하는 것을 거부했으나, 기존 입장을 선회한 것 ▶  테슬라, 中 옵티머스 공급망 실사…\"휴머노이드 양산 접근 신호\" (연합뉴스) https://han.gl/ufBNk - 중국 매체 펑파이는 업계 소식통을 인용해 Tesla 로봇 팀이 지난주 관절 모듈, 액추에이터, 정밀구조 부품 등을 만드는 협력업체들에 대해 실사를 시작했다고 보도. 실사 대상 기업들은 대체로 Tesla 전기차에 부품을 공급한 적이 있는 곳들이라고 설명 ▶  오픈AI, 로봇 엔지니어에 최대 연봉 50만달러 제시…휴머노이드 개발 본격화 (디지털투데이) https://han.gl/pwUzp - OpenAI는 현재 채용 페이지에 로보틱스 관련 일자리 27건을 게시 중. 공시된 기본급은 주식보상을 제외하고 연 17.7만 달러~50만달러 수준. 이는 로봇 제어 소프트웨어만 개발하는 것이 아니라 실제 기계 제작 역량까지 내부에 쌓고 있음을 보여줌 ▶  자율주행차도 운전시험 필요하다?…美 정부, 안전성 평가기준 착수 (디지털투데이) https://han.gl/EPikS - NHTSA는 SAE와 함께 자율주행 시스템의 데이터 기반 성능기준 개발을 앞당기기 위한 컨소시엄 'ASCEND'를 출범. NHTSA는 기존 연방자동차안전기준(FMVSS)만으로는 새로운 형태의 자율주행차를 충분히 다루기 어렵다고 보고 있음 ▶  Einride to Build Next Autonomous Truck System on NVIDIA’s Hyperion (Electric Vehicle) https://han.gl/u4xhs - Einride는 Nvidia의 Drive Hyperion 플랫폼을 기반으로 차세대 자율주행 시스템을 구축할 것이라고 밝힘. 이번 협력은 Nvidia가 레벨 4 자율주행을 위해 레퍼런스 아키텍처로 설명하는 기술의 적용 범위를 대형 화물 운송 영역으로 확장하는 것 ▶  미국 車업계 \"중국차 美 공장 허용 말라\" (한국경제) https://han.gl/N3u47 - WSJ에 따르면 자동차산업단체연합은 지난주 트럼프 대통령에게 보낸 서한에서 중국 완성차 업체가 미국에서 차량을 판매·수입하거나 생산하지 못하게 하는 정책을 유지해 달라고 요구. 딜러 등 자동차 유통업 종사자도 뜻을 같이하였음 ▶  중국산에 맞서… 신흥국도 ‘자체 전기차’ 키운다 (국민일보) https://han.gl/YVOQL - 베트남·튀르키예·사우디아라비아·멕시코·모로코 등 신흥국 시장에서 ‘자국산 전기차’를 집중 육성하려는 움직임이 본격화되는 중. 이는 중국산 전기차에 맞서 자체 브랜드와 생산기반을 확보하려는 산업 정책이 맞물린 영향 업무에 도움이 되시길 바랍니다. 감사합니다. * 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+      "external_links": [
+        "https://han.gl/koDYd",
+        "https://han.gl/XA0V0",
+        "https://han.gl/sVaVJ",
+        "https://han.gl/sOj2Y",
+        "https://han.gl/74mTT",
+        "https://han.gl/ecAHF",
+        "https://han.gl/ufBNk",
+        "https://han.gl/pwUzp",
+        "https://han.gl/EPikS",
+        "https://han.gl/u4xhs",
+        "https://han.gl/N3u47",
+        "https://han.gl/YVOQL"
+      ]
+    },
+    {
+      "post_id": 5958,
+      "published": "2026-09-22T22:39:50+00:00",
+      "text": "📮 [메리츠증권 모빌리티 김준성] MOBILITY at a glance 2026.9.23 (수) 안녕하세요 메리츠증권 김준성입니다. 데일리 업데이트 드리겠습니다. (Daily:  https://han.gl/wzcE9 ) ▶  새만금청, 현대차 '5.8조' AI 데이터센터 건축심의 착수 (뉴시스) https://han.gl/KJEF7 - 새만금개발청이 새만금 국가산업단지 1산단 7공구에 들어설 현대차그룹의 AI 데이터센터 건축심의에 착수했다고 밝힘. 결과는 10월 중 나올 예정으로, 새만금청은 심의 결과를 토대로 연내 건축허가와 산단 입주 절차를 신속히 마무리할 방침 ▶  구글 고정밀지도 반출 검토 임박…추석 뒤 '이행안' 제출하나 (전자신문) https://han.gl/dbUuf - Google의 고정밀지도 국외 반출 절차가 이르면 이달 내 본격화할 전망. 업계에서는 Google이 가지고 나가는 고정밀지도 데이터가 자율주행 학습 등 당초 목적 외 용도로 활용되지 않는지 면밀히 검증할 체계가 필요하다고 강조 ▶  중고차값 떨어지는데 테슬라는 ‘역주행’…모델Y 4%대↑ (매경이코노미) https://han.gl/lynOX - 9월 중고차 시장이 약보합세를 보인 가운데 친환경 차종의 가격 상승이 두드러짐. 특히 Tesla의 인기는 시세 오름세로 드러났는데, 구형 모델의 FSD 기능 도입과 신차 시장의 높은 판매 인기가 중고차 시세 강세에도 영향을 미쳤다는 분석 ▶  카카오, 카카오모빌리티 美 ADR 상장 제동…TPG 회수 미뤄질까 (머니투데이) https://han.gl/OrEDL - 카카오는 카카오모빌리티의 미국 ADR 상장 추진에 반대하기로 결정했다고 공시.  카카오의 일반주주에게 불리하거나 회사에 실익이 없을 수도 있다는 판단에서이며, 재무적 투자자의 투자회수 필요성 자체를 부정하는 건 아니라며 선을 그음 ▶  Mercedes-Benz signs deal to put Wayve AI Driver in cars within 2 years (Electrek) https://han.gl/FfTMi - Mercedes-Benz가 Wayve와 계약을 체결하고, 향후 출시될 차량에 Wayve의 ‘AI Driver’를 탑재하기로 함. 통합 작업은 향후 2년 내에 시작될 예정. 이번 계약은 Wayve의 E2E 자율주행 AI가 프리미엄 세그먼트 양산차에 적용되는 최초의 사례 ▶  Mercedes warns two German plants could close unless costs drop (Automotive News) https://han.gl/GuBJm - Mercedes-Benz가 비용 절감을 이뤄내지 못할 경우 독일 내 공장 두 곳이 폐쇄될 수 있다고 직원들에게 경고. 미하엘 쉬베 생산 총괄은 비용 절감 조치에 실패할 경우 \"독일 내 조립 공장 한 곳과 파워트레인 공장 한 곳을 폐쇄해야 할 것\"이라고 밝힘 ▶  올해만 30% 폭락하더니 결국…\"이제 우량주 아냐\" 유럽 최대 자동차업체의 굴욕 (아시아경제) https://han.gl/h3aG2 - 유럽 최대 자동차업체 Volkswagen이 유로존 대표 우량주 지수인 유로스톡스50 주가지수에서 15년 만에 퇴출당함. 중국 업체와의 경쟁 심화와 판매 부진, 대규모 구조조정에 따른 비용 부담이 겹친 것이 원인으로 꼽히는 상황 ▶  BYD launches mass hiring at its largest production base as output ramps up, exports surge (CnEVPost) https://han.gl/aVh3k - BYD가 조립 라인 업그레이드 이후 생산을 본격적으로 확대하기 위해 최대 규모의 제조 거점에서 수천 명의 근로자를 채용 중. 시안에 위치한 여러 BYD 공장은 여러 사업 부문에 걸쳐 동시에 대규모 채용을 진행 중이며, 8,000명이 넘는 인력을 모집 ▶  Li Auto chip unit said to pursue first funding round at $2.2 billion pre-money valuation (CnEVPost) https://han.gl/FZ14s - Li Auto의 칩 자회사가 약 150억 위안(약 22.2억 달러)의 pre-money valuation를 기준으로 첫 외부 투자 유치 절차를 밟는 중. 이는 지난 7월 반도체 법인 설립 이후 반도체 사업의 독립적인 운영을 추진하기 위한 Li Auto의 최근 행보 ▶  China’s GAC looks to add car production capacity in Europe (Automotive News) https://han.gl/C7EED - GAC(광저우자동차그룹)가 프랑스와 같은 주요 시장에서 대규모 차량 출시 계획을 뒷받침하기 위해 유럽 내 생산 능력을 확충할 목표를 가지고 있다고 밝힘. GAC는 이미 핀란드, 그리스, 폴란드, 포르투갈, 스페인, 영국으로 진출 지역을 넓힌 상황 ▶  휴머노이드 걷고 뛰기 다음은 ‘손’ 경쟁… 中 유니트리, 800만원대 로봇 손 공개 (디지털타임스) https://han.gl/bE57Z - Unitree가 휴머노이드용 로봇 손 'Dex5-S'를 공개. 사람 손과 비슷한 크기이며 22개의 모터로 22자유도를 구현하면서도 무게를 620g으로 줄임. 기본형과 프로 모델로 출시되는데, 기본형 가격은 3만9900위안(약 810만원)부터 시작 업무에 도움이 되시길 바랍니다. 감사합니다. * 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+      "external_links": [
+        "https://han.gl/wzcE9",
+        "https://han.gl/KJEF7",
+        "https://han.gl/dbUuf",
+        "https://han.gl/lynOX",
+        "https://han.gl/OrEDL",
+        "https://han.gl/FfTMi",
+        "https://han.gl/GuBJm",
+        "https://han.gl/h3aG2",
+        "https://han.gl/aVh3k",
+        "https://han.gl/FZ14s",
+        "https://han.gl/C7EED",
+        "https://han.gl/bE57Z"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 5939,
+    "published": "2026-09-01T07:14:08+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      5941,
+      5941
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 5958,
+  "last_processed_timestamp": "2026-09-22T22:39:50+00:00",
+  "latest_in_window_id": 5958,
+  "latest_in_window_timestamp": "2026-09-22T22:39:50+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 5958,
+    "published": "2026-09-22T22:39:50+00:00"
+  },
+  "latest_confirmed_id": 5958,
+  "latest_confirmed_timestamp": "2026-09-22T22:39:50+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

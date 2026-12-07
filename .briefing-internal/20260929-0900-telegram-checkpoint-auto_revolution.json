@@ -1,0 +1,63 @@
+{
+  "handle": "auto_revolution",
+  "paths": [
+    {
+      "url": "https://telegram.me/s/auto_revolution",
+      "attempts": [
+        "1:URLError",
+        "2:OK"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "post_id": 4675,
+      "published": "2026-09-28T22:43:02+00:00",
+      "text": "[다올투자증권 자동차 유지웅] 09/29(화) 데일리NEWS [완성차] ■현대차보다 4만대 더 판 기아 https://buly.kr/C0ChrMX ■올 국내 전기차 판매 90% 급증…美는 중고시장 불티 https://buly.kr/8TtYF3T ■공정위, 현대차-GS글로벌 '전기버스 리베이트' 무혐의 결론 https://buly.kr/4mfde0r ■현대차·기아, 美 RV 판매 1500만 대 돌파 https://buly.kr/1xB6N6 [부품/타이어] ■한국타이어, 폭스바겐 아틀라스에 신차용 타이어 공급…북미 SUV 공략 확대 https://buly.kr/7FUFNk4 ■넥센타이어, 2027년형 쏘렌토 하이브리드에 20인치 타이어 공급 https://buly.kr/3u5qkFf [배터리/2차전지] ■中 공세 막히자 K배터리 반격…美 전력난이 주가 반등 불씨 https://buly.kr/9XO68ES ■EV서 ESS로, NCM서 LFP로…K배터리 공급망 '대이동' 시작됐다 https://buly.kr/AF383Ye ■GM, 차세대 배터리 전초기지 가동…한국산 장비가 원동력 https://buly.kr/6XpDSFs ■모두 북미 LFP-ESS시장 옮겨타는데, 에코프로비엠만 여전히 소극적...북미 ESS '탈출구' 아닌가? https://buly.kr/jcD5Wg [글로벌] ■픽업트럭부터 가동 중단된 공장까지: 완성차 업체들, 방산 열풍에서 활로를 모색 https://buly.kr/E7Bndb9 ■환경단체, '이란 사태발 디젤 가격 급등으로 주요 EU 시장에서 전기 트럭이 디젤 트럭보다 저렴해졌다' 발표 https://buly.kr/FLb6VTB ■닛산, 오는 11월 미국서 하이브리드 '로그' 출시 예정…미주 지역 의장 밝혀 https://buly.kr/1GMU2H1 ■니오(NIO), 지리자동차와 배터리 스왑(교환) 협력 체결…타 완성차 업체 합류에도 열려 있어 https://buly.kr/7QP0Mqb * 위 내용은 보도된 사실의 단순요약으로 별도의 컴플라이언스 절차 없이 제공됩니다",
+      "external_links": [
+        "https://buly.kr/C0ChrMX",
+        "https://buly.kr/8TtYF3T",
+        "https://buly.kr/4mfde0r",
+        "https://buly.kr/1xB6N6",
+        "https://buly.kr/7FUFNk4",
+        "https://buly.kr/3u5qkFf",
+        "https://buly.kr/9XO68ES",
+        "https://buly.kr/AF383Ye",
+        "https://buly.kr/6XpDSFs",
+        "https://buly.kr/jcD5Wg",
+        "https://buly.kr/E7Bndb9",
+        "https://buly.kr/FLb6VTB",
+        "https://buly.kr/1GMU2H1",
+        "https://buly.kr/7QP0Mqb"
+      ]
+    }
+  ],
+  "boundary": {
+    "post_id": 4655,
+    "published": "2026-09-16T00:47:48+00:00"
+  },
+  "unresolved_id_gaps": [
+    [
+      4663,
+      4663
+    ],
+    [
+      4666,
+      4666
+    ]
+  ],
+  "pending_after_cutoff": [],
+  "last_processed_id": 4675,
+  "last_processed_timestamp": "2026-09-28T22:43:02+00:00",
+  "latest_in_window_id": 4675,
+  "latest_in_window_timestamp": "2026-09-28T22:43:02+00:00",
+  "status": "FALLBACK_LIVE",
+  "newest": {
+    "post_id": 4675,
+    "published": "2026-09-28T22:43:02+00:00"
+  },
+  "latest_confirmed_id": 4675,
+  "latest_confirmed_timestamp": "2026-09-28T22:43:02+00:00",
+  "preferred_path": "telegram.me",
+  "no_new_item": false
+}

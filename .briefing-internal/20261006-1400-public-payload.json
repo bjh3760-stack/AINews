@@ -1,0 +1,141 @@
+{
+  "date": "2026-10-06",
+  "snapshot": "14:00 KST",
+  "executive_summary": [
+    "AI 인프라의 병목이 가속기에서 T-glass·MLCC·광 인터커넥트까지 확장되고 있다.",
+    "Huawei의 Peerium·UnifiedBus와 TEL의 Hybrid Bonding 로드맵은 대규모 AI 시스템 경쟁이 칩 단품보다 Memory·SSD·Network를 한 시스템으로 묶는 아키텍처 경쟁으로 이동했음을 보여준다.",
+    "ADAS 규제 강화와 휴머노이드 부품 조달 문제는 Physical AI 상용화가 Safety·Compliance·양산 공급망에 함께 좌우됨을 보여준다."
+  ],
+  "sections": [
+    {
+      "name": "Main News",
+      "count": 9,
+      "articles": [
+        {
+          "rank": 1,
+          "category": "China AI / Industry",
+          "source": "Ijiwei",
+          "title": "Huawei, CPU·NPU·Memory·SSD를 동등 연결하는 Peerium·UnifiedBus 공개",
+          "summary": "Huawei는 nested parallelism, unified memory addressing, peer interconnect를 결합해 최대 백만 개 processor를 하나의 computer처럼 운용하는 Peerium architecture를 설명했다. UnifiedBus는 CPU·NPU·memory·SSD·NIC·switch를 동등한 peer로 연결하며, 25.6만 card 규모 Atlas 950 cluster가 배치·시험 중이라고 밝혔다.",
+          "ai": "Peerium, UnifiedBus",
+          "memory": "Atlas 950, SSD",
+          "nand": "Scale-up",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.ijiwei.com/n/1115507"
+        },
+        {
+          "rank": 1,
+          "category": "Memory / HBM / DRAM",
+          "source": "EET China",
+          "title": "TEL, NAND·DRAM·HBM Hybrid Bonding과 AI 제조 로드맵 제시",
+          "summary": "Tokyo Electron의 장비 로드맵은 NAND의 wafer-to-wafer hybrid bonding 양산 확대, DRAM cell·periphery 다중 적층, HBM의 micro-bump에서 hybrid bonding 전환을 제시했다. HBF·CIM·ReRAM·PCRAM·FeRAM과 함께 저온 etch, vapor cleaning, AI 기반 제조 최적화도 핵심 장비 기회로 꼽았다.",
+          "ai": "Hybrid Bonding, HBM",
+          "memory": "NAND, DRAM",
+          "nand": "TEL",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.eet-china.com/mp/a528970.html"
+        },
+        {
+          "rank": 2,
+          "category": "DC / Network / Power",
+          "source": "업계정보",
+          "title": "삼성전기, 북미 CPU·AI 가속기 서버용 MLCC 2,856억원 공급 계약",
+          "summary": "삼성전기가 2027년 한 해 동안 북미 주요 CPU·AI 가속기 공급업체의 서버에 들어갈 MLCC를 2,856억원 규모로 공급하는 계약을 공시했다. 후속 분석은 AI용 capacitor 수주잔고를 MLCC 약 2.4조원과 silicon capacitor 약 1.5조원, 합계 약 3.9조원으로 추산하며 이전 계약보다 ASP도 높아졌다고 설명했다.",
+          "ai": "MLCC, AI 서버",
+          "memory": "삼성전기, 수주잔고",
+          "nand": "수동부품",
+          "automotive": "",
+          "priority": "High"
+        },
+        {
+          "rank": 3,
+          "category": "DC / Network / Power",
+          "source": "Ijiwei",
+          "title": "CScale, NVIDIA·Intel Capital 참여 1.45억달러 Series C 유치",
+          "summary": "CScale은 integrated laser와 system-level fault tolerance를 결합한 AI scale-up 광 인터커넥트 개발을 위해 1.45억달러를 조달했다. 단일 laser 장애에도 data flow가 지속되도록 설계하며 2028년 chip 출하를 목표로 한다.",
+          "ai": "CScale, 광 인터커넥트",
+          "memory": "NVIDIA, Intel Capital",
+          "nand": "Fault Tolerance",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.ijiwei.com/n/1115504"
+        },
+        {
+          "rank": 4,
+          "category": "DC / Network / Power",
+          "source": "업계정보",
+          "title": "Nittobo, AI용 T-glass 수요가 공급을 웃돌아 설비 풀가동",
+          "summary": "Nittobo 경영진은 첨단 반도체 기판에 쓰이는 저열팽창 T-glass 수요가 공급 능력을 넘어섰고 관련 설비가 완전 가동 중이라고 설명했다. 2030년 이후 수요를 예측하기 어렵다고 할 만큼 AI 데이터센터향 고성능 유리섬유 수급이 빠듯해졌다.",
+          "ai": "T-glass, ABF 기판",
+          "memory": "Nittobo, AI 데이터센터",
+          "nand": "공급병목",
+          "automotive": "",
+          "priority": "High"
+        },
+        {
+          "rank": 5,
+          "category": "DC / Network / Power",
+          "source": "업계정보",
+          "title": "Murata 범용 MLCC EOL 통지…Yageo·Walsin 생산능력도 매진",
+          "summary": "Murata가 범용 MLCC에 3년 유예기간을 둔 EOL 통지를 내면서 대체 수요가 대만 업체로 이동하고 있다는 보도가 나왔다. Yageo와 Walsin의 MLCC 생산능력은 이미 소진됐고, Yageo는 tantalum capacitor 생산능력을 30% 늘린 뒤에도 전량 판매된 것으로 전해졌다.",
+          "ai": "Murata, Yageo",
+          "memory": "MLCC, Tantalum",
+          "nand": "부품공급망",
+          "automotive": "",
+          "priority": "High"
+        },
+        {
+          "rank": 1,
+          "category": "Physical AI / Automotive",
+          "source": "EET China",
+          "title": "중국 스마트카 해외 진출, UN R155·R156·R171과 지역 데이터 요건이 병목",
+          "summary": "유럽 진출 차량은 cyber security, software update, driver involvement와 failure handling을 다루는 UN R155·R156·R171 및 강화된 Euro NCAP 요구를 충족해야 한다. 현지 map·frequency·eCall·server·data anonymization·storage 요건도 별도 통합해야 해 동일 hardware platform의 지역별 software·인증 대응력이 핵심이 됐다.",
+          "ai": "ADAS, UN R155",
+          "memory": "UN R156, UN R171",
+          "nand": "데이터 거버넌스",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.eet-china.com/mp/a528966.html"
+        },
+        {
+          "rank": 2,
+          "category": "Physical AI / Automotive",
+          "source": "EET China",
+          "title": "중국, 충돌 직전 ADAS 이탈 논란에 위험완화·접관 책임 기준 강화",
+          "summary": "보도는 충돌 약 10m 전 운전자 보조 기능이 해제된 사례를 계기로 마지막 순간 control handoff의 안전 책임을 짚었다. GB 47955-2026은 2027년 1월부터 driver monitoring과 risk mitigation을 강화하고, GB 44721-2026은 L3·L4의 operating domain과 takeover 책임 기준을 구체화할 예정이다.",
+          "ai": "ADAS, GB 47955",
+          "memory": "GB 44721, DMS",
+          "nand": "Event Data",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.eet-china.com/mp/a528964.html"
+        },
+        {
+          "rank": 3,
+          "category": "Physical AI / Automotive",
+          "source": "EET China",
+          "title": "휴머노이드 소량 주문이 드러낸 공급망 경제성의 한계",
+          "summary": "휴머노이드 startup의 관절 motor 10세트 주문이 대형 supplier의 최소 경제 규모와 맞지 않아 배정받기 어려운 사례가 소개됐다. 공급망 관계자들은 핵심 부품 생태계가 안정되려면 산업용 기준 최소 만 대 수준의 물량이 필요하다고 설명했다.",
+          "ai": "Humanoid, Motor",
+          "memory": "Supply Chain, 양산",
+          "nand": "Physical AI",
+          "automotive": "",
+          "priority": "High",
+          "url": "https://www.eet-china.com/mp/a528954.html"
+        }
+      ]
+    },
+    {
+      "name": "Tech Blog",
+      "count": 0,
+      "articles": []
+    },
+    {
+      "name": "Global Market Research",
+      "count": 0,
+      "articles": []
+    }
+  ]
+}

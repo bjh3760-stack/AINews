@@ -1,0 +1,12 @@
+{
+  "format": "ainnews-live-database-overview-v1",
+  "siteUrl": "https://ai-storage-intelligence.bjh3760.chatgpt.site/",
+  "siteVersion": 318,
+  "sourceCommitSha": "6c118036f0bb4c77979eacd291d974ffcb570918",
+  "bindings": [],
+  "tables": [],
+  "exportedRows": 0,
+  "environmentVariableCount": 0,
+  "secretValuesExported": false,
+  "note": "Sites read_database_overview returned no live D1 bindings or tables. Persisted news and operational state are file-backed and are exported separately in this repository."
+}
