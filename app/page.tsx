@@ -16,7 +16,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { briefings } from "@/data/briefings";
+import { briefings } from "@/data/combined-briefings";
 import { getArticleTags, type TaggableArticle } from "@/lib/article-tags";
 import {
   getPublicExecutiveSummary,
