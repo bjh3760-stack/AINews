@@ -1,4 +1,4 @@
-import { briefings, type Briefing } from "@/data/briefings";
+import { briefings, type Briefing } from "@/data/combined-briefings";
 import { getArticleTags } from "@/lib/article-tags";
 import {
   getPublicArticleText,
