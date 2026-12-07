@@ -1,8 +1,26 @@
-# vinext-starter
+# AI Tech Daily Brief · Storage Intelligence
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+Migrated source and archived briefing data for the AI Tech Daily Brief site.
+
+## GitHub Pages
+
+Pushing to `main` builds and deploys the browser-based archive to
+https://bjh3760-stack.github.io/AINews/. The Pages build uses a static export;
+the briefings and integrated search are included in the published files. Only
+`dist/client/` is published, so repository exports and operational files are
+not part of the website artifact.
+
+GitHub Pages serves a snapshot. It does not run the ChatGPT Site runtime,
+server-side APIs, or the original scheduled jobs. Updating the Pages copy
+requires a new commit and deployment. The original ChatGPT Site and its 09:00
+and 16:00 schedules remain separate and unchanged.
+
+GitHub Actions workflow: `.github/workflows/deploy-pages.yml`.
+
+## Source Runtime
+
+The source continues to use [vinext](https://github.com/cloudflare/vinext),
+with optional Cloudflare D1 and Drizzle support for the original runtime.
 
 ## Prerequisites
 

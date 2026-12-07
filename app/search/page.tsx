@@ -1,10 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
 import { ArrowUpRight, FileSearch, Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { SiteHeader } from "@/components/site-header";
+import { SiteLink } from "@/components/site-link";
 import {
   buildSearchIndex,
   searchArticles,
@@ -106,9 +106,9 @@ export default function SearchPage() {
                       {item.tags.map((tag) => <span key={tag}>#{tag}</span>)}
                     </div>
                   </div>
-                  <Link className="briefing-backlink" href={`/?briefing=${item.briefingId}#news`}>
+                  <SiteLink className="briefing-backlink" href={`/?briefing=${item.briefingId}#news`}>
                     해당 브리핑 보기
-                  </Link>
+                  </SiteLink>
                 </div>
               </article>
             ))}

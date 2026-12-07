@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+declare const __GITHUB_PAGES__: boolean;
+
+const faviconPath = __GITHUB_PAGES__ ? "/AINews/favicon.svg" : "/favicon.svg";
+
 export const metadata: Metadata = {
   title: "AI Tech Daily Brief | Storage Intelligence",
   description:
@@ -9,8 +13,8 @@ export const metadata: Metadata = {
     "codex-preview": "development",
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: faviconPath,
+    shortcut: faviconPath,
   },
 };
 
