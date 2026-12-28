@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-28-1600",
+  "date": "2026.12.28",
+  "dateLabel": "12.28",
+  "weekday": "월",
+  "time": "16:00",
+  "window": "수집 구간 2026.12.28 08:40 ~ 2026.12.28 16:00 KST",
+  "status": "LIVE",
+  "capacitySignal": 1,
+  "bandwidthSignal": 2,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "도쿄대가 TSV 없이 메모리 다이 48개를 쌓는 기술을 시연함. 범용 DRAM을 고대역폭 메모리에 사용하는 방안을 제시함.",
+    "XPENG이 대형 화물차용 레벨 4 제어기 공동 개발을 추진함. Turing 칩의 차량 내 추론 지원 범위는 최대 300억 파라미터임.",
+    "BYD는 주행 작업에 필요한 전문가만 호출해 동시 연산량을 줄이는 MoE-B6를 차량에 적용함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "category": "일반",
+      "title": "도쿄대, 실리콘 관통전극 없이 메모리 다이 48개 적층",
+      "summary": "도쿄대 연구진이 실리콘 관통전극(TSV) 없이 다이 48개를 쌓는 기술을 시연함. 범용 DRAM 다이를 고대역폭 메모리에 활용해 비용을 낮추는 것이 목표임.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html",
+      "companies": [
+        "University of Tokyo"
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "일반",
+      "title": "삼성전자, Exynos 2700의 NPU 내부 메모리와 데이터 전송 경로 개선",
+      "summary": "삼성전자는 Exynos 2700에서 AP 위에 DRAM을 쌓던 구조를 두 칩을 나란히 배치하는 방식으로 바꿈. NPU 내부 저장 구조와 데이터 전송 경로를 개선해 연산 성능은 최대 33%, 전력 효율은 최대 50% 향상됐다고 밝힘.",
+      "source": "Ijiwei",
+      "url": "https://www.ijiwei.com/n/1162070",
+      "companies": [
+        "삼성전자"
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "일반",
+      "title": "인도, 1조 파라미터 AI 모델 개발사 최소 2곳 지원 추진",
+      "summary": "인도 정부가 자국 개발사 최소 두 곳에서 각각 1조 파라미터 규모의 AI 모델을 개발하도록 지원할 계획임. 학습용 가속기 구매량과 저장 용량은 공개되지 않음.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261228VL203/government-ceo-nuclear.html",
+      "companies": [
+        "인도 정부"
+      ]
+    },
+    {
+      "rank": 4,
+      "category": "China",
+      "title": "Beken Corporation, BK7259에서 CPU·GPU·NPU가 메모리를 공유하는 구조 공개",
+      "summary": "BK7259는 Wi-Fi 6 MCU에 Arm Ethos-U65 NPU와 영상 처리 기능을 통합함. 회사 측은 CPU·GPU·NPU가 메모리를 공유하며 기기 내 3D 얼굴 인식에 약 200ms가 걸린다고 설명함.",
+      "source": "Ijiwei",
+      "url": "https://www.ijiwei.com/n/1158551",
+      "companies": [
+        "Beken Corporation",
+        "Arm"
+      ]
+    },
+    {
+      "rank": 5,
+      "category": "Physical AI/Automotive",
+      "title": "XPENG, Turing 칩으로 대형 화물차용 L4 제어기 공동 개발 추진",
+      "summary": "XPENG의 반도체 계열사 등 3사가 간선 물류와 제한 구역에서 사용할 레벨 4 자율주행 제어기 개발에 협력하기로 함. XPENG에 따르면 Turing 칩 한 개의 유효 연산 성능은 750 TOPS이며 차량에서 최대 300억 파라미터 모델을 구동할 수 있음.",
+      "source": "Ijiwei",
+      "url": "https://www.ijiwei.com/n/1162013",
+      "companies": [
+        "XPENG"
+      ]
+    },
+    {
+      "rank": 6,
+      "category": "Physical AI/Automotive",
+      "title": "BYD, 작업별로 전문가를 선택하는 MoE-B6를 차량에 적용",
+      "summary": "BYD는 주행 상황에 필요한 전문가만 호출해 동시 연산량을 줄이는 MoE-B6를 주행 보조 시스템 C에 적용함. 클라우드에서 사용하는 교사 모델은 C용 70억, A·B용 300억 파라미터임. 차량용 추론 모델 크기는 별도로 밝히지 않음.",
+      "source": "Ijiwei",
+      "url": "https://www.ijiwei.com/n/1162016",
+      "companies": [
+        "BYD"
+      ]
+    },
+    {
+      "rank": 7,
+      "category": "Physical AI/Automotive",
+      "title": "Primax Electronics와 Foxconn Technology, 일본 외식업용 로봇 공동 개발",
+      "summary": "두 회사가 일본 식당 등에서 사용할 서비스 로봇을 대만에서 공동 개발하기로 함. 2027년 양산을 목표로 하며 로봇의 연산 칩과 메모리 사양은 공개되지 않음.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261224PD233/primax-foxconn-ftc-production-2027.html",
+      "companies": [
+        "Primax Electronics",
+        "Foxconn Technology"
+      ]
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
