@@ -133,6 +133,10 @@ export default function Home() {
   const techBlogSourceRows = currentSourcePolicy
     ? [techBlogSources]
     : [techBlogSources.slice(0, 6), techBlogSources.slice(6, 12), techBlogSources.slice(12)];
+  // New scheduled payloads already contain reviewed public copy, including attribution.
+  const reviewed = selected.id >= "2026-12-28-0900";
+  const displayTitle = reviewed ? (text: string) => text : getPublicArticleTitle;
+  const displaySummary = reviewed ? (text: string) => text : getPublicArticleSummary;
   const dates = Array.from(new Set(briefings.map((briefing) => briefing.date)));
   const visibleItems = useMemo(() => getVisibleItems(selected.items), [selected.items]);
   const groupFilters = ["전체", ...newsGroups];
@@ -344,14 +348,14 @@ export default function Home() {
                                     href={item.url}
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label={`${getPublicArticleTitle(item.title, item.source)} 원문 열기`}
+                                    aria-label={`${displayTitle(item.title, item.source)} 원문 열기`}
                                   >
-                                    {getPublicArticleTitle(item.title, item.source)}
+                                    {displayTitle(item.title, item.source)}
                                   </a>
                                 ) : (
-                                  <strong className="story-title-text">{getPublicArticleTitle(item.title, item.source)}</strong>
+                                  <strong className="story-title-text">{displayTitle(item.title, item.source)}</strong>
                                 )}
-                                <p>{getPublicArticleSummary(item.summary, item.source)}</p>
+                                <p>{displaySummary(item.summary, item.source)}</p>
                                 <ArticleTags item={item} />
                               </TableCell>
                             </TableRow>
@@ -432,11 +436,11 @@ export default function Home() {
                                     href={item.url}
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label={`${getPublicArticleTitle(item.title, item.source)} 원문 열기`}
+                                    aria-label={`${displayTitle(item.title, item.source)} 원문 열기`}
                                   >
-                                    {getPublicArticleTitle(item.title, item.source)}
+                                    {displayTitle(item.title, item.source)}
                                   </a>
-                                  <p>{getPublicArticleSummary(item.summary, item.source)}</p>
+                                  <p>{displaySummary(item.summary, item.source)}</p>
                                   <ArticleTags item={item} />
                                 </TableCell>
                               </TableRow>
@@ -501,11 +505,11 @@ export default function Home() {
                                     href={item.url}
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label={`${getPublicArticleTitle(item.title, item.source)} 원문 열기`}
+                                    aria-label={`${displayTitle(item.title, item.source)} 원문 열기`}
                                   >
-                                    {getPublicArticleTitle(item.title, item.source)}
+                                    {displayTitle(item.title, item.source)}
                                   </a>
-                                  <p>{getPublicArticleSummary(item.summary, item.source)}</p>
+                                  <p>{displaySummary(item.summary, item.source)}</p>
                                   <ArticleTags item={item} />
                                 </TableCell>
                               </TableRow>
