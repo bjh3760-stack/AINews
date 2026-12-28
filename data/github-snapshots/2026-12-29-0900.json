@@ -1,0 +1,192 @@
+{
+  "id": "2026-12-29-0900",
+  "date": "2026.12.29",
+  "dateLabel": "12.29",
+  "weekday": "화",
+  "time": "09:00",
+  "window": "수집 구간 2026.12.28 16:00 ~ 2026.12.29 08:40 KST",
+  "status": "LIVE",
+  "capacitySignal": 1,
+  "bandwidthSignal": 1,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "SK hynix가 DRAM을 GPU 위에 직접 쌓는 sHBM 시제품을 2027년에 선보일 계획이라고 WallstreetCN이 보도함.",
+    "DeepSeek가 NVIDIA에 이어 Huawei 칩도 AI 모델 훈련에 사용하기 시작했다고 DIGITIMES가 전함.",
+    "GIGABYTE가 최대 128GB 통합 메모리를 지원하는 AI TOP AERO 미니 PC를 CES 2027에서 공개할 예정임."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "SK hynix, GPU 위에 DRAM 직접 쌓는 sHBM 시제품 추진",
+      "summary": "WallstreetCN에 따르면 SK hynix는 DRAM을 GPU 위에 직접 쌓아 전송 거리를 줄이는 sHBM 시제품을 2027년에 선보일 계획임. 청주 P&T6에 성능 검증용 장비를 발주한 것으로 전해짐.",
+      "source": "WallstreetCN",
+      "companies": [
+        "SK hynix"
+      ],
+      "category": "일반",
+      "url": "https://wallstreetcn.com/articles/3789055"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic, 미국 데이터센터 10년 직접 임대 계약 보도",
+      "summary": "WallstreetCN에 따르면 Anthropic은 Fluidstack의 기존 임대 기간이 끝난 뒤 Cipher Digital의 텍사스 데이터센터를 10년간 직접 임차하기로 함. 추가 계약의 예상 매출은 약 52억 달러임.",
+      "source": "WallstreetCN",
+      "companies": [
+        "Anthropic",
+        "Cipher Digital",
+        "Fluidstack"
+      ],
+      "category": "일반",
+      "url": "https://wallstreetcn.com/articles/3789074"
+    },
+    {
+      "rank": 3,
+      "title": "SpaceX, GB300 22만 개로 3.6조 파라미터 모델 훈련 착수설",
+      "summary": "업계에서 SpaceX가 NVIDIA GB300 GPU 22만 개를 동원해 3.6조 파라미터 모델 학습에 착수했다는 주장이 나옴. 실제 투입 대수와 학습 개시 여부는 독립적으로 확인되지 않음.",
+      "source": "업계동향",
+      "companies": [
+        "SpaceX",
+        "NVIDIA"
+      ],
+      "category": "일반"
+    },
+    {
+      "rank": 4,
+      "title": "SpaceX, 1.8조 파라미터 Grok 4.8 출시설",
+      "summary": "SpaceX가 반복 연산 구조를 적용한 1.8조 파라미터 모델 Grok 4.8을 12월 29일 공개할 수 있다는 관측이 나옴. 모델 사양과 공개 시점은 미확정임.",
+      "source": "업계동향",
+      "companies": [
+        "SpaceX"
+      ],
+      "category": "일반"
+    },
+    {
+      "rank": 5,
+      "title": "Linux 7.5 초기 시험에서 AMD Strix Halo 성능 개선",
+      "summary": "AMD Strix Halo에서 Linux 7.5를 시험한 결과 일부 합성 벤치마크 성능이 최대 35% 개선됨. 비교적 가벼운 게임의 개선 폭은 약 3%로 작업에 따라 차이가 컸음.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "AMD"
+      ],
+      "category": "일반",
+      "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump"
+    },
+    {
+      "rank": 6,
+      "title": "Moore Threads, Huagang 기반 Lushan GPU 예고",
+      "summary": "Moore Threads는 Huagang 아키텍처를 적용한 Lushan에 하드웨어 광선 추적 기능을 탑재할 예정임. 회사가 제시한 전작 대비 성능은 대형 게임에서 15배, 광선 추적에서 50배로 독립 측정 결과는 아직 없음.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "Moore Threads"
+      ],
+      "category": "China",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate"
+    },
+    {
+      "rank": 7,
+      "title": "DeepSeek, Huawei 칩으로 AI 모델 훈련 시작",
+      "summary": "DIGITIMES에 따르면 DeepSeek는 AI 모델 훈련에 NVIDIA 칩과 함께 Huawei 칩을 사용하기 시작함. 두 회사 칩의 투입 비중과 훈련 성능 차이는 공개되지 않음.",
+      "source": "DIGITIMES",
+      "companies": [
+        "NVIDIA",
+        "Huawei",
+        "DeepSeek"
+      ],
+      "category": "China",
+      "url": "https://www.digitimes.com/news/a20261228VL209/deepseek-huawei-chips-ipo-training.html"
+    },
+    {
+      "rank": 8,
+      "title": "Moonshot AI, Kimi K3.2 Flash의 Huawei 칩 구동 지원",
+      "summary": "연합인포맥스에 따르면 Moonshot AI는 Kimi K3.2 Flash를 Huawei 제품을 포함한 중국산 반도체에서도 구동할 수 있다고 밝힘. 구체적인 칩 모델별 처리량은 확인되지 않음.",
+      "source": "연합인포맥스",
+      "companies": [
+        "Huawei",
+        "Moonshot AI"
+      ],
+      "category": "China",
+      "url": "https://v.daum.net/v/20261228163147071"
+    },
+    {
+      "rank": 9,
+      "title": "미 국방부, CXMT를 중국 군사기업 명단에서 제외",
+      "summary": "미국 국방부가 중국 DRAM 제조사 CXMT를 중국 군사기업 명단에서 제외하는 공지를 냈음. 향후 재지정 가능성은 남아 있음.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "CXMT"
+      ],
+      "category": "China",
+      "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+    },
+    {
+      "rank": 10,
+      "title": "42dot, 내년 자율주행 개발 가속 방침",
+      "summary": "업계에 따르면 현대차그룹은 NVIDIA 기반 레벨 2+와 2++ 차량을 각각 2028년 상반기와 하반기에 양산할 계획임. 자체 ATRIA AI 기반 레벨 2++ 차량은 2029년 하반기를 목표로 함.",
+      "source": "업계동향",
+      "companies": [
+        "42dot",
+        "Hyundai Motor",
+        "NVIDIA"
+      ],
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 11,
+      "title": "현대차, NVIDIA와 자체 ATRIA AI 도심 비교 주행 계획",
+      "summary": "업계에 따르면 현대차그룹은 NVIDIA 자율주행 시스템과 42dot의 ATRIA AI를 실제 도심 도로에서 비교할 계획임. 두 시스템의 주행 성능을 비교한 결과는 아직 공개되지 않음.",
+      "source": "업계동향",
+      "companies": [
+        "Hyundai Motor",
+        "NVIDIA",
+        "42dot"
+      ],
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 12,
+      "title": "Tesla, 개인 구매자에 첫 Cybercab 인도 발표",
+      "summary": "Tesla는 12월 23일 첫 개인 구매자에게 Cybercab을 인도했다고 발표함. 개인 소유 차량을 활용하는 로보택시 사업 모델을 시험할 계기가 됨.",
+      "source": "DIGITIMES",
+      "companies": [
+        "Tesla"
+      ],
+      "category": "Physical AI/Automotive",
+      "url": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html"
+    },
+    {
+      "rank": 13,
+      "title": "Tesla, 스웨덴에서 TAD 배포 개시 보도",
+      "summary": "Tesla가 스웨덴에서 주행 보조 시스템 TAD 배포를 시작했다는 소식이 전해짐. 유럽연합 차원의 형식 승인 절차는 진행 중인 것으로 알려짐.",
+      "source": "업계동향",
+      "companies": [
+        "Tesla"
+      ],
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 14,
+      "title": "Tesla 로보택시 주행거리 증가",
+      "summary": "업계에서 Tesla 로보택시의 무인 주행거리가 최근 두 달간 주당 약 20%씩 늘었다는 추정이 나옴. 운행 지역별 실적과 차량당 주행거리는 확인되지 않음.",
+      "source": "업계동향",
+      "companies": [
+        "Tesla"
+      ],
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": [
+    {
+      "rank": 1,
+      "title": "CES 2027, GIGABYTE의 최대 128GB 통합 메모리 AI 미니 PC 전시 예고",
+      "summary": "TrendForce에 따르면 GIGABYTE는 CES 2027에서 AI TOP AERO 미니 PC를 전시할 예정임. NVIDIA와 MediaTek이 공동 개발한 RTX Spark N1X 칩을 탑재하고 최대 128GB의 통합 메모리를 지원함.",
+      "source": "TrendForce",
+      "companies": [
+        "GIGABYTE",
+        "NVIDIA",
+        "MediaTek"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/"
+    }
+  ]
+}
