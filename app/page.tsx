@@ -27,19 +27,6 @@ import {
 } from "@/lib/source-display";
 import { SiteHeader } from "@/components/site-header";
 
-const categoryShort: Record<string, string> = {
-  일반: "일반",
-  China: "China",
-  "Physical AI/Automotive": "Physical AI/Automotive",
-  "AI Model / Agent": "AI·Agent",
-  "GPU / ASIC / Compute": "GPU·ASIC",
-  "DC / Network / Power": "DC·Network",
-  "Memory / HBM / DRAM": "Memory",
-  "Storage / NAND / SSD": "Storage",
-  "China AI / Industry": "China AI",
-  "Physical AI / Automotive": "Physical AI/Automotive",
-};
-
 const newsGroups = ["일반", "China", "Physical AI/Automotive"] as const;
 
 const getNewsGroup = (category: string) => {
@@ -334,7 +321,7 @@ export default function Home() {
                         </colgroup>
                         <TableHeader>
                           <TableRow>
-                            <TableHead>Category / Source</TableHead>
+                            <TableHead>Source</TableHead>
                             <TableHead>Title / 핵심 내용</TableHead>
                           </TableRow>
                         </TableHeader>
@@ -342,7 +329,6 @@ export default function Home() {
                           {filteredItems.map((item) => (
                             <TableRow key={`${selected.id}-${item.newsGroup}-${item.category}-${item.displayRank}-${item.url ?? item.title}`}>
                               <TableCell className="source-cell">
-                                <span>{categoryShort[item.category]}</span>
                                 {isPublicArticleUrl(item.url) ? (
                                   <a href={item.url} target="_blank" rel="noreferrer">
                                     {getPublicSourceName(item.source)}
@@ -350,7 +336,6 @@ export default function Home() {
                                 ) : (
                                   <strong>{getPublicSourceName(item.source)}</strong>
                                 )}
-                                <ArticlePublicationDate value={item.publicationDate} />
                               </TableCell>
                               <TableCell className="story-cell">
                                 {isPublicArticleUrl(item.url) ? (
