@@ -10,10 +10,10 @@ the briefings and integrated search are included in the published files. Only
 `dist/client/` is published, so repository exports and operational files are
 not part of the website artifact.
 
-GitHub Pages serves a snapshot. It does not run the ChatGPT Site runtime,
-server-side APIs, or the original scheduled jobs. Updating the Pages copy
-requires a new commit and deployment. The original ChatGPT Site and its 09:00
-and 16:00 schedules remain separate and unchanged.
+GitHub Pages is the only publication destination for new briefings. The
+09:00 and 16:00 KST jobs run externally and write validated public JSON
+to `data/github-snapshots/`. Previous ChatGPT Site posts remain archived.
+Verify both the Actions result and the live page after each update.
 
 GitHub Actions workflow: `.github/workflows/deploy-pages.yml`.
 

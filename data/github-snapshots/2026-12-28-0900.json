@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-28-0900",
+  "date": "2026.12.28",
+  "dateLabel": "12.28",
+  "weekday": "월",
+  "time": "09:00",
+  "window": "수집 구간 2026.12.27 16:00 ~ 2026.12.28 08:40 KST",
+  "status": "LIVE",
+  "capacitySignal": 2,
+  "bandwidthSignal": 3,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "ASUS가 2U 서버에서 E3.S SSD 32개를 PCIe 스위치 없이 CPU에 직접 연결함. 드라이브마다 PCIe 6.0 레인 4개를 할당함.",
+    "China Mobile의 베이징 AI 센터가 Moore Threads GPU로 1,500P 규모의 연산 자원을 구축함. 가동 첫 달에 수요가 공급 한도에 도달했다고 전해짐.",
+    "Qualcomm의 Dragonwing IQ10 로봇 플랫폼은 최대 700 TOPS의 연산 성능과 UFS 4.0을 지원함. 실제 저장 용량은 공개 자료에서 확인되지 않음."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "category": "일반",
+      "title": "ASUS, PCIe 6.0 케이블로 SSD 32개를 AMD EPYC CPU에 직접 연결",
+      "source": "Tom's Hardware",
+      "companies": [
+        "ASUS",
+        "AMD"
+      ],
+      "summary": "ASUS의 RS720A-E14B-R32U는 AMD EPYC 프로세서의 PCIe 6.0 레인 192개 중 128개를 전면 E3.S SSD 32개에 할당함. MCIO·MXIO 케이블로 스위치를 생략했으며, 드라이브당 약 30GB/s를 합한 960GB/s는 이론상 대역폭임.",
+      "priority": "High",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
+    },
+    {
+      "rank": 2,
+      "category": "일반",
+      "title": "Foxconn·Wistron·GIGABYTE, 자체 AI 연산센터 구축",
+      "source": "CTEE",
+      "companies": [
+        "Foxconn",
+        "Wistron",
+        "GIGABYTE"
+      ],
+      "summary": "CTEE에 따르면 Wistron은 대만 타이난에 10MW 시설을 완공하고 2027년 1분기까지 연산 장비를 설치할 계획임. Foxconn은 가오슝에서 5MW 클러스터를 운영 중이며 GIGABYTE는 4MW 센터에서 내년 7월 GPU 임대를 시작할 예정임.",
+      "priority": "High",
+      "url": "https://www.ctee.com.tw/news/20261228700062-439901"
+    },
+    {
+      "rank": 3,
+      "category": "일반",
+      "title": "Omdia, NVIDIA의 HBM 수요 비중 43% 전망",
+      "source": "업계동향",
+      "companies": [
+        "Omdia",
+        "NVIDIA"
+      ],
+      "summary": "Omdia 전망을 인용한 업계 소식에 따르면 전체 HBM 수요에서 NVIDIA가 차지하는 비중은 2025년 71%에서 2026년 57%, 2027년 43%로 낮아질 것으로 예상됨. 고객 구성에 관한 전망으로 NVIDIA의 절대 구매량 변화는 확인되지 않음.",
+      "priority": "High"
+    },
+    {
+      "rank": 4,
+      "category": "일반",
+      "title": "NVIDIA, 첨단 AI 모델 개발과 GPU 임대 계획 공개",
+      "source": "Tom's Hardware",
+      "companies": [
+        "NVIDIA"
+      ],
+      "summary": "NVIDIA는 최종 사용처가 불분명한 경우 장비 소유권을 유지하고 고객에게 임대할 계획이라고 밝힘. 일부 장비는 폐기 시점까지 추적할 방침이며 언어·로봇 등 분야의 자체 첨단 모델 개발 계획도 공개함.",
+      "priority": "Medium",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"
+    },
+    {
+      "rank": 5,
+      "category": "China",
+      "title": "China Mobile 베이징 AI 센터, Moore Threads GPU로 첫 달 가동 한도 도달",
+      "source": "ijiwei",
+      "companies": [
+        "China Mobile",
+        "Moore Threads"
+      ],
+      "summary": "ijiwei에 따르면 China Mobile은 베이징 징신 센터 1단계에 Moore Threads MTT S5000 GPU를 배치해 1,500P 규모의 연산 자원을 확보함. 하루 토큰 생성량은 GLM-5.4 계열 기준 약 100억 개이며 강화학습 작업이 부하의 65%를 차지함.",
+      "priority": "High",
+      "url": "https://www.ijiwei.com/n/1161935"
+    },
+    {
+      "rank": 6,
+      "category": "China",
+      "title": "MiniMax M4, 55nm AI 가속기 설계 후 FPGA에서 검증",
+      "source": "Tom's Hardware",
+      "companies": [
+        "MiniMax"
+      ],
+      "summary": "MiniMax의 M4가 연구진이 정한 구조를 바탕으로 어텐션 가속기의 회로 기술 코드와 테스트를 작성하고 설계 도구를 실행함. 특정 작업에서 최대 7.86배의 에너지 효율을 주장했으며 검증은 FPGA 단계로 실제 55nm 칩 측정값은 공개되지 않음.",
+      "priority": "Medium",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+    },
+    {
+      "rank": 7,
+      "category": "China",
+      "title": "Baidu, 우주 컴퓨팅용 Kunlun 칩의 방사선 내성 개선 연구",
+      "source": "업계동향",
+      "companies": [
+        "Baidu"
+      ],
+      "summary": "업계 소식에 따르면 Baidu Intelligent Cloud가 우주 컴퓨팅 업체들과 Kunlun 반도체의 방사선 내성을 높이는 연구를 진행 중임. 공동 검증은 2027년 하반기에 시작할 계획이며 내방사선 성능 수치는 미공개임.",
+      "priority": "Medium"
+    },
+    {
+      "rank": 8,
+      "category": "China",
+      "title": "미국 대통령, 대중 반도체 수출통제법 서명 없이 발효 허용",
+      "source": "연합뉴스",
+      "companies": [
+        "미국 정부"
+      ],
+      "summary": "연합뉴스에 따르면 미국 대통령이 대중 반도체 수출통제 법안에 서명하겠다는 기존 입장을 바꿨음. 법안 진행은 허용하겠다고 밝혀 거부권을 행사하지 않을 가능성을 시사함.",
+      "priority": "Medium",
+      "url": "https://v.daum.net/v/20261228065323838"
+    },
+    {
+      "rank": 9,
+      "category": "Physical AI/Automotive",
+      "title": "Qualcomm Dragonwing IQ10, 최대 700 TOPS로 로봇 센서 12개 직접 연결",
+      "source": "CTEE",
+      "companies": [
+        "Qualcomm"
+      ],
+      "summary": "CTEE가 소개한 로봇용 참조 설계는 카메라와 라이다 12개를 직접 연결해 인식·추론·경로 계획을 처리함. Qualcomm 사양서상 IQ10은 최대 18개 Oryon 코어와 700 TOPS의 NPU(INT8 희소 연산), UFS 4.0 Gear 5를 지원함.",
+      "priority": "High",
+      "url": "https://www.ctee.com.tw/news/20261228700035-439901"
+    },
+    {
+      "rank": 10,
+      "category": "Physical AI/Automotive",
+      "title": "XPENG, 휴머노이드 IRON 기업용 출시 준비",
+      "source": "CnEVPost",
+      "companies": [
+        "XPENG"
+      ],
+      "summary": "CnEVPost에 따르면 XPENG은 휴머노이드 IRON의 하드웨어 설계와 양산을 전담할 책임자를 배치함. 2027년 1월 하드웨어 양산과 2분기 기업 고객 대상 출시를 목표로 하고 있음.",
+      "priority": "Medium",
+      "url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/"
+    },
+    {
+      "rank": 11,
+      "category": "Physical AI/Automotive",
+      "title": "Verne·Pony.ai·Uber, 베를린 로보택시 시험 계획",
+      "source": "업계동향",
+      "companies": [
+        "Verne",
+        "Pony.ai",
+        "Uber"
+      ],
+      "summary": "업계 소식에 따르면 Verne과 Pony.ai, Uber가 독일 베를린에서 로보택시 서비스를 준비 중임. 첫 비상업 시험 주행 목표는 2027년 봄이며 유료 서비스 개시 일정은 확인되지 않음.",
+      "priority": "Medium"
+    },
+    {
+      "rank": 12,
+      "category": "Physical AI/Automotive",
+      "title": "Audi·CARIAD, 독일 고속도로 레벨 4 시험 승인",
+      "source": "전자신문",
+      "companies": [
+        "Audi",
+        "CARIAD"
+      ],
+      "summary": "독일 연방자동차청은 Audi와 CARIAD의 레벨 4 자율주행 시스템에 아우토반 시험을 허용함. 시험 속도는 시속 130km 이하이며 운전자는 요청 후 120초 이내에 제어권을 인수할 수 있어야 함. 양산 적용에는 별도 승인이 필요함.",
+      "priority": "Medium",
+      "url": "https://www.etnews.com/20261225000044"
+    },
+    {
+      "rank": 13,
+      "category": "Physical AI/Automotive",
+      "title": "BYD, Horizon Robotics에 신주와 워런트로 최대 7.8억 홍콩달러 투자 추진",
+      "source": "ijiwei",
+      "companies": [
+        "BYD",
+        "Horizon Robotics"
+      ],
+      "summary": "BYD와 Horizon Robotics가 차량용 반도체와 지능형 주행 등을 포함하는 5년 협력 계약을 체결함. BYD의 신주 인수 예정액은 약 3.9억 홍콩달러이며 워런트를 전부 행사하면 총투자액은 약 7.8억 홍콩달러에 달함.",
+      "priority": "Medium",
+      "url": "https://www.ijiwei.com/n/1161923"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
