@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-30-0900",
+  "date": "2026.12.30",
+  "dateLabel": "12.30",
+  "weekday": "수",
+  "time": "09:00",
+  "window": "수집 구간 2026.12.29 16:00 ~ 2026.12.30 08:40 KST",
+  "status": "LIVE",
+  "capacitySignal": 3,
+  "bandwidthSignal": 2,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "Yole Group은 AI 추론용 고대역폭 NAND가 스택당 HBM의 8~16배 용량을 제공할 수 있다고 전망함.",
+    "JD.com은 로봇·무인차·드론 관제센터를 가동하고 5년간 1천만 시간 이상의 실세계 데이터를 수집할 계획임.",
+    "Moore Threads는 GPU 256개를 연결한 C256 기반의 10만 GPU 훈련 클러스터 설계를 공개함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "Yole Group, 추론용 고대역폭 NAND의 스택당 용량을 HBM의 8~16배로 전망",
+      "summary": "전자신문에 따르면 Yole Group은 읽기 중심 AI 추론에서 고대역폭 NAND(HBN)가 HBM과 SSD 사이의 용량 격차를 줄일 것으로 봄. 다만 2032년에도 같은 용량을 생산하는 데 기존 NAND 대비 약 6배의 웨이퍼가 필요할 것으로 추산함.",
+      "companies": [
+        "Yole Group",
+        "Sandisk",
+        "SK hynix",
+        "삼성전자"
+      ],
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261229000216",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "title": "Meta, Crux AI의 2027년 Google TPU 연산 용량 대부분 임차 합의 보도",
+      "summary": "Reuters는 Meta가 Google과 Blackstone이 투자한 Crux AI의 2027년 TPU 연산 용량 대부분을 빌리기로 했다고 보도함. 임차 대상은 Crux AI가 확보한 물량으로, 구체적인 칩 수와 계약 금액은 공개되지 않음.",
+      "companies": [
+        "Meta",
+        "Crux AI",
+        "Google",
+        "Blackstone"
+      ],
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "title": "SK hynix sHBM, GPU와 수만 개 접점을 연결할 하이브리드 본딩이 과제",
+      "summary": "Economic Daily News는 GPU 위에 DRAM을 쌓는 sHBM에서 좁은 면적에 수만 개의 입출력 접점을 배치하려면 미세 돌기를 없앤 하이브리드 본딩이 필요하다고 분석함. TSMC가 이종 칩 통합을 맡을 가능성을 제시했으며 수주 여부는 미확정임.",
+      "companies": [
+        "SK hynix",
+        "TSMC"
+      ],
+      "source": "Economic Daily News",
+      "url": "https://money.udn.com/money/story/5612/9969677?from=ednappsharing",
+      "category": "일반"
+    },
+    {
+      "rank": 4,
+      "title": "Counterpoint Research, 맞춤형 AI 칩의 2028년 메모리 수요를 2024년의 35배로 전망",
+      "summary": "서울경제에 따르면 Counterpoint Research는 추론 서비스에서 대화가 길어질수록 키·값 캐시가 커져 고용량 HBM 수요가 늘 것으로 봄. 2028년 맞춤형 AI 칩용 메모리에서 HBM3E 비중은 56.3%로 예상함.",
+      "companies": [
+        "Counterpoint Research",
+        "삼성전자",
+        "SK hynix"
+      ],
+      "source": "서울경제",
+      "url": "https://en.sedaily.com/business/2026/12/29/ai-chip-memory-demand-to-surge-35-fold-shifting-hbm-race-to",
+      "category": "일반"
+    },
+    {
+      "rank": 5,
+      "title": "삼성전자·SK hynix, 평택 V9·청주 V10 NAND 전환투자 논의",
+      "summary": "ZDNet Korea에 따르면 2027년 기존 NAND 생산라인의 공정 전환 규모는 월 웨이퍼 투입 기준 삼성전자 평택 P2·P3가 7만~8만 장, SK hynix 청주 M15가 약 2만 장으로 거론됨. 장비 발주와 투자 규모는 협의 중임.",
+      "companies": [
+        "삼성전자",
+        "SK hynix"
+      ],
+      "source": "ZDNet Korea",
+      "url": "https://zdnet.co.kr/view/?no=20261229101708",
+      "category": "일반"
+    },
+    {
+      "rank": 6,
+      "title": "Moore Threads, 로컬 AI용 S180에 96GB 메모리와 768비트 버스 적용",
+      "summary": "Tom’s Hardware에 따르면 Moore Threads는 S180에 메모리 칩 16개를 연결해 96GB를 구성함. 회사가 제시한 대역폭은 920GB/s임. 두 GPU 다이를 한 패키지에 결합한 것으로 보이나 연결 방식은 공개되지 않음.",
+      "companies": [
+        "Moore Threads"
+      ],
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "category": "China"
+    },
+    {
+      "rank": 7,
+      "title": "JD.com, 로봇·무인차·드론 관제센터 가동…5년간 1천만 시간 이상 데이터 수집 계획",
+      "summary": "WallstreetCN에 따르면 JD.com은 로봇·무인차·드론을 각각 관리하는 글로벌 관제센터 3곳을 가동함. 향후 5년간 로봇 300만 대, 무인차 100만 대, 드론 10만 대를 구매하고 실세계 작업 데이터를 수집할 계획임.",
+      "companies": [
+        "JD.com"
+      ],
+      "source": "WallstreetCN",
+      "url": "https://wallstreetcn.com/articles/3789133",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 8,
+      "title": "NIO, 주변 교통 흐름을 예측해 경로를 정하는 NWM 3.0 배포",
+      "summary": "GlobalChinaEV에 따르면 NIO는 차량 센서 데이터로 주변 움직임을 미리 시뮬레이션하는 월드 모델을 80만 명 이상에게 배포하기 시작함. NIO가 발표한 NWM 2.5 대비 차량 제어 지연 감소율은 54%, 복잡한 상황에서 운전자 개입 감소율은 40%임.",
+      "companies": [
+        "NIO"
+      ],
+      "source": "GlobalChinaEV",
+      "url": "https://www.globalchinaev.com/post/how-nios-nwm-3-0-world-model-predicts-the-road-and-plans-faster",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 9,
+      "title": "AGIBOT, 전신 103자유도 휴머노이드 NORA 공개",
+      "summary": "WallstreetCN에 따르면 AGIBOT은 키 174cm, 무게 49kg의 NORA에 힘줄을 모사한 MyoDrive 구동계와 SlimJet 일체형 관절을 적용함. 상용 모델 출시 목표는 2027년임.",
+      "companies": [
+        "AGIBOT"
+      ],
+      "source": "WallstreetCN",
+      "url": "https://wallstreetcn.com/livenews/3222469?ivk=1",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 10,
+      "title": "중국, 고성능 4족 보행 로봇과 바퀴·다리 결합형 로봇 수출 허가제 시행",
+      "summary": "로봇신문에 따르면 중국은 12월 29일부터 성능 기준에 해당하는 로봇을 수출할 때 사전 허가를 받도록 함. 통제 대상 기종으로 전환할 수 없는 일반 이족 보행 휴머노이드는 대체로 적용 대상에서 제외됨.",
+      "companies": [
+        "중국 상무부",
+        "중국 해관총서"
+      ],
+      "source": "irobotnews.com",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50334",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 11,
+      "title": "Tesla, 사우디아라비아에서 감독형 FSD 출시 준비",
+      "summary": "Tesla North에 따르면 Tesla는 사우디아라비아에 운전자 감독이 필요한 FSD를 도입할 계획임. 출시되면 중동에서 개인 차량 소유자가 해당 기능을 이용할 수 있는 첫 시장이 될 수 있으며 일정과 가격은 미정임.",
+      "companies": [
+        "Tesla"
+      ],
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/28/tesla-fsd-saudi-arabia-rollout-soon/",
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": [
+    {
+      "rank": 1,
+      "title": "Moore Threads, GPU 256개를 연결한 C256 기반 10만 GPU 훈련 클러스터 설계 공개",
+      "summary": "TrendForce에 따르면 Moore Threads는 수랭식 C256 슈퍼노드를 연결해 KUAE 3.0을 최대 10만 GPU 규모로 확장하는 설계를 제시함. 목표 연산 성능은 최대 240 EFLOPS이며 해당 규모의 상용 환경 검증은 아직 이뤄지지 않음.",
+      "companies": [
+        "Moore Threads"
+      ],
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap/"
+    }
+  ]
+}
