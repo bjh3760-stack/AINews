@@ -32,7 +32,7 @@
     {
       "rank": 2,
       "title": "Meta, Crux AI의 2027년 Google TPU 연산 용량 대부분 임차 합의 보도",
-      "summary": "Reuters는 Meta가 Google과 Blackstone이 투자한 Crux AI의 2027년 TPU 연산 용량 대부분을 빌리기로 했다고 보도함. 임차 대상은 Crux AI가 확보한 물량으로, 구체적인 칩 수와 계약 금액은 공개되지 않음.",
+      "summary": "Meta가 Google과 Blackstone이 투자한 Crux AI의 2027년 TPU 연산 용량 대부분을 빌리기로 했다고 Reuters가 보도함. 임차 대상은 Crux AI가 확보한 물량으로, 구체적인 칩 수와 계약 금액은 공개되지 않음.",
       "companies": [
         "Meta",
         "Crux AI",
@@ -46,7 +46,7 @@
     {
       "rank": 3,
       "title": "SK hynix sHBM, GPU와 수만 개 접점을 연결할 하이브리드 본딩이 과제",
-      "summary": "Economic Daily News는 GPU 위에 DRAM을 쌓는 sHBM에서 좁은 면적에 수만 개의 입출력 접점을 배치하려면 미세 돌기를 없앤 하이브리드 본딩이 필요하다고 분석함. TSMC가 이종 칩 통합을 맡을 가능성을 제시했으며 수주 여부는 미확정임.",
+      "summary": "GPU 위에 DRAM을 쌓는 sHBM에서 좁은 면적에 수만 개의 입출력 접점을 배치하려면 미세 돌기를 없앤 하이브리드 본딩이 필요하다고 Economic Daily News가 분석함. TSMC가 이종 칩 통합을 맡을 가능성을 제시했으며 수주 여부는 미확정임.",
       "companies": [
         "SK hynix",
         "TSMC"
