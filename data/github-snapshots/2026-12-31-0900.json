@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-31-0900",
+  "date": "2026.12.31",
+  "dateLabel": "12.31",
+  "weekday": "목",
+  "time": "09:00",
+  "window": "수집 구간 2026.12.30 16:00 ~ 2026.12.31 08:40 KST",
+  "status": "LIVE",
+  "capacitySignal": 2,
+  "bandwidthSignal": 3,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "LastKV가 30억 파라미터 모델의 128K 토큰 시험에서 KV 캐시를 36GiB에서 3.75GiB로 줄였음. 기존 모델에 적용하려면 재학습이 필요함.",
+    "Innosilicon이 로직 위에 DRAM을 쌓은 칩을 전시함. 제시된 최대 대역폭은 32TB/s로, 실측 조건은 공개되지 않았음.",
+    "Apple의 AI 안경 특허는 장면이 바뀔 때만 사진을 찍고 영상 벡터와 시각·위치를 저장하는 방식을 제안함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "LastKV, 128K 토큰 시험에서 KV 캐시를 36GiB에서 3.75GiB로 축소",
+      "summary": "University of Wisconsin–Madison과 Adobe 연구진은 오래된 입력 구간의 마지막 계층 KV를 모든 계층이 공유하도록 설계함. 30억 파라미터 모델에서 얻은 결과로, 기존 모델은 재학습이 필요하며 속도 개선은 긴 세션이 많을 때 두드러짐.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "Adobe"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "title": "Musk, NVIDIA Blackwell 120만 개 이상 가동 중이라고 밝혀",
+      "summary": "Musk는 가동 중인 Blackwell 가운데 100만 개가 GB300이라고 밝힘. 전체 물량이 SpaceX의 Memphis 데이터센터에 설치됐는지는 확인되지 않았음.",
+      "source": "WallstreetCN",
+      "companies": [
+        "SpaceX",
+        "NVIDIA"
+      ],
+      "url": "https://wallstreetcn.com/articles/3789263",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "title": "Frore, Broadcom의 3kW급 XPU에 맞춰 냉각수 흐름 재설계",
+      "summary": "Broadcom의 3.5D XDSiP는 로직을 수직으로 쌓고 HBM을 최대 12스택까지 결합함. Frore의 LiquidJet 냉각판은 냉각수를 발열 밀도가 높은 영역에 먼저 보내 적층으로 집중된 열을 제거함.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "Frore Systems",
+        "Broadcom"
+      ],
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "category": "일반"
+    },
+    {
+      "rank": 4,
+      "title": "Apple AI 안경 특허, 영상 대신 벡터와 위치를 저장해 물건 검색",
+      "summary": "시야가 바뀌거나 물체가 움직일 때 사진을 찍어 영상 벡터로 변환하고 시각·위치와 함께 저장하는 방식임. Siri로 물건을 마지막으로 본 위치를 찾는 구상으로 실제 제품 적용은 미확정임.",
+      "source": "ijiwei",
+      "companies": [
+        "Apple"
+      ],
+      "url": "https://www.laoyaoba.com/n/1163432",
+      "category": "일반"
+    },
+    {
+      "rank": 5,
+      "title": "HBM·서버 DDR5 생산 우선 배정으로 모바일 DRAM 공급 여력 축소",
+      "summary": "Sigmaintell은 AI 서버용 메모리로 생산 자원이 이동하면서 모바일 DRAM 공급이 빠듯해졌다고 분석함. Apple이 삼성전자의 약 30% 공급가 인상안을 수용한 것으로 보도됨.",
+      "source": "WallstreetCN",
+      "companies": [
+        "삼성전자",
+        "Apple",
+        "SK hynix"
+      ],
+      "url": "https://wallstreetcn.com/articles/3789232",
+      "category": "일반"
+    },
+    {
+      "rank": 6,
+      "title": "Innosilicon, 최대 대역폭 32TB/s를 제시한 DRAM 온 로직 칩 전시",
+      "summary": "Innosilicon은 TSMC 행사에서 연산 다이 위에 DRAM을 적층한 것으로 보이는 제품을 전시함. 회사는 실제 고객용 제품이라고 설명했으나 고객과 용도는 공개하지 않았고 대역폭 수치도 독립 검증되지 않았음.",
+      "source": "Tom's Hardware",
+      "companies": [
+        "Innosilicon",
+        "TSMC"
+      ],
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "category": "China"
+    },
+    {
+      "rank": 7,
+      "title": "삼성전자·SK hynix 중국 공장 장비 반입 허가 갱신 지연 보도",
+      "summary": "12월 30일 기준 미국의 내년도 장비 반입 승인이 나오지 않은 것으로 보도됨. 연내 갱신되지 않으면 1월부터 규제 대상 장비와 부품을 반입할 때 건별 허가가 필요함.",
+      "source": "한국경제",
+      "companies": [
+        "삼성전자",
+        "SK hynix"
+      ],
+      "url": "https://v.daum.net/v/20261230174132858",
+      "category": "China"
+    },
+    {
+      "rank": 8,
+      "title": "SmartAIF, AI 에이전트의 접근·모델 호출·작업 실행을 분리해 통제",
+      "summary": "SmartAIF는 세 종류의 게이트웨이로 접근 권한과 모델 상호작용, 작업 실행을 각각 관리함. 신원부터 데이터·모델까지 여섯 영역에서 작업을 감사하고 행동 이력을 추적함.",
+      "source": "ijiwei",
+      "companies": [
+        "SmartAIF"
+      ],
+      "url": "https://www.laoyaoba.com/n/1163099",
+      "category": "China"
+    },
+    {
+      "rank": 9,
+      "title": "Zhipu 등 중국 AI 모델 업체, 자국 가속기에 맞춰 모델 최적화",
+      "summary": "중국 AI 모델 업체들이 알고리즘 개선과 대규모 클러스터 협업으로 해외 가속기 의존도를 낮추고 있음. 보도에 따르면 Zhipu가 올해 구축한 1GW급 연산센터에는 중국산 AI 칩만 사용됐음.",
+      "source": "工商時報",
+      "companies": [
+        "Zhipu"
+      ],
+      "url": "https://www.ctee.com.tw/news/20261230702096-430804",
+      "category": "China"
+    },
+    {
+      "rank": 10,
+      "title": "ByteDance, Seedance 추론에 검색·추천용 구형 칩 활용",
+      "summary": "Doubao 측은 새로 확보한 Ascend 950을 주로 Seedance 추론에 쓴다는 보도를 부인함. 영상 생성 모델의 추론에는 기존 검색·추천용 칩과 저사양 가속기를 주로 사용한다고 설명함.",
+      "source": "ijiwei",
+      "companies": [
+        "ByteDance",
+        "Huawei"
+      ],
+      "url": "https://www.laoyaoba.com/n/1163474",
+      "category": "China"
+    },
+    {
+      "rank": 11,
+      "title": "1X 가정용 로봇 인도 개시 보도",
+      "summary": "1X Technologies가 NVIDIA Jetson Thor를 탑재한 가정용 휴머노이드 NEO의 초기 고객 인도를 시작한 것으로 전해짐. 초기 사용 경험을 반영해 성능을 개선하고 2027년 양산을 추진할 계획임.",
+      "source": "업계동향",
+      "companies": [
+        "1X Technologies",
+        "NVIDIA"
+      ],
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": [
+    {
+      "rank": 1,
+      "title": "Google TPU 생산량, 2027년 NVIDIA AI GPU에 근접할 전망",
+      "summary": "TrendForce는 OpenAI와 Anthropic의 신규 주문이 Google TPU 수요를 뒷받침한다고 전함. 공급망 제약을 반영한 Ming-Chi Kuo의 2027년 TPU 출하 전망은 800만~900만 개이며 실제 생산 실적은 아직 확정되지 않았음.",
+      "source": "TrendForce",
+      "companies": [
+        "Google",
+        "NVIDIA",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "url": "https://www.trendforce.com/news/2026/12/30/news-google-closes-in-on-nvidia-with-2027-tpu-production-reportedly-to-match-the-chip-giants-ai-gpu-volumes/"
+    }
+  ]
+}
