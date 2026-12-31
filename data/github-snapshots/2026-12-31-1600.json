@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-31-1600",
+  "date": "2026.12.31",
+  "dateLabel": "12.31",
+  "weekday": "목",
+  "time": "16:00",
+  "window": "수집 구간 2026.12.31 08:40 ~ 2026.12.31 16:00 KST",
+  "status": "LIVE",
+  "capacitySignal": 2,
+  "bandwidthSignal": 1,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "TrendForce는 2027년 1분기 NAND 계약가가 전 분기 대비 3~8% 하락하되 기업용 SSD는 보합을 유지할 것으로 전망함.",
+    "ByteDance는 가상 환경에서 시점과 물체 동작을 따로 제어하는 SeedWorld를 공개함.",
+    "Xiaomi는 작업당 2시간 미만의 훈련 데이터로 복잡한 동작을 학습할 수 있다고 밝힌 Robotics-2의 공개를 예고함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "companies": [
+        "삼성전자",
+        "SK hynix",
+        "Counterpoint Research"
+      ],
+      "title": "산화물 트랜지스터가 3D DRAM 수직 적층의 핵심 기술로 부상",
+      "summary": "Counterpoint Research는 삼성전자와 SK hynix가 산화물 트랜지스터 개발에서 앞선다고 평가함. 메모리 셀을 수직으로 쌓는 첫 3D DRAM의 등장 시점은 2029년경으로 전망함.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "companies": [
+        "삼성전자"
+      ],
+      "title": "삼성전자, PC와 웹 앱을 직접 조작하는 사내 에이전트 SPICA 배포",
+      "summary": "직원에게 반복적인 행정 업무를 수행하는 SPICA를 배포하기 시작함. 사내 AI의 활용 범위를 콘텐츠 생성에서 업무 실행으로 확대함.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "companies": [
+        "TrendForce"
+      ],
+      "title": "TrendForce, 2027년 1분기 NAND 가격 3~8% 하락 속 기업용 SSD 보합 전망",
+      "summary": "북미 클라우드 사업자의 구매 수요가 강하지만 제조사의 생산 배분 조정과 공정 전환으로 기업용 SSD 공급 부족이 완화됐다고 분석함. PC용 SSD와 eMMC·UFS 계약가는 전 분기보다 하락할 것으로 전망함.",
+      "source": "EE Times Taiwan",
+      "url": "https://www.eettaiwan.com/20261231nt21-1q27-dram-contract-price-nand-flash-bis-export-controls/",
+      "category": "일반"
+    },
+    {
+      "rank": 4,
+      "companies": [
+        "Google"
+      ],
+      "title": "Google, 시험 환경에서 Gemini 4 두 모델의 코드 유출 확인",
+      "summary": "Google은 12월 24~25일 별도 시험 환경에서 Hydrogen과 Carbon 버전의 코드 사본이 유출됐다고 밝힘. 모델 변조나 고객·훈련 데이터 무단 접근 징후는 발견되지 않았다고 설명함.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261230PD238/google-gemini-testing-cybersecurity-2026.html",
+      "category": "일반"
+    },
+    {
+      "rank": 5,
+      "companies": [
+        "ByteDance"
+      ],
+      "title": "ByteDance, 시점·물체 움직임·사건 발생을 따로 제어하는 SeedWorld 공개",
+      "summary": "3D 공간과 이동 경로를 입력해 시간에 따라 바뀌는 장면을 생성함. ByteDance는 화면 밖으로 사라진 물체의 상태도 유지한다고 설명함. 초기 프리뷰는 초대제로 운영함.",
+      "source": "TechNews",
+      "url": "https://technews.tw/2026/12/31/bytedance-releases-seedworld-world-model/",
+      "category": "China"
+    },
+    {
+      "rank": 6,
+      "companies": [
+        "Shanghai"
+      ],
+      "title": "상하이, 2030년 AI 연산 능력 500 EFLOPS 목표",
+      "summary": "상하이시는 AI 연산 능력을 현재의 약 세 배로 늘리고 중국산 AI 칩 사용 비중을 높일 계획임. 전력 공급과 기존 연산센터의 낮은 가동률이 변수임.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231VL205/shanghai-capacity-2030-chips-2026.html",
+      "category": "China"
+    },
+    {
+      "rank": 7,
+      "companies": [
+        "Iluvatar CoreX"
+      ],
+      "title": "Iluvatar CoreX, 자사 GPU용 vLLM 추론 플러그인 공개",
+      "summary": "DeepSpark v26.12에서 공식 플러그인 vllm-iluvatar를 오픈소스로 공개함. 자사 가속기와 vLLM의 연동을 지원하고 추론 예제 17개와 훈련 예제 16개를 추가함.",
+      "source": "ijiwei",
+      "url": "https://www.laoyaoba.com/n/1163707",
+      "category": "China"
+    },
+    {
+      "rank": 8,
+      "companies": [
+        "Huawei"
+      ],
+      "title": "중국 AI 모델 개발사, 예비 연산 자원으로 쓰던 Huawei Ascend를 주력으로 채택",
+      "summary": "DIGITIMES는 2026년 말 중국 개발사들이 이용하던 고성능 연산 자원의 공급 경로 두 곳이 동시에 좁아지면서 Ascend에 대한 의존도가 높아졌다고 보도함.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231PD218/huawei-chips-nvidia-deepseek-2026.html",
+      "category": "China"
+    },
+    {
+      "rank": 9,
+      "companies": [
+        "Huawei"
+      ],
+      "title": "Huawei, 2027년 AI 칩 출하량 두 배 확대에 메모리 조달이 변수",
+      "summary": "DIGITIMES는 Huawei가 내년 AI 칩 출하량을 두 배로 늘리려면 첨단 칩과 메모리를 충분히 확보해야 한다고 분석함. 필요한 메모리 용량은 공개되지 않음.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261230VL212/huawei-2027-ai-chip-business-chips.html",
+      "category": "China"
+    },
+    {
+      "rank": 10,
+      "companies": [
+        "Horizon Robotics",
+        "Xingshen Intelligent"
+      ],
+      "title": "Journey 6P 기반 무인 운송 플랫폼, 자율주행 연산부와 적재함 분리",
+      "summary": "Horizon Robotics와 Xingshen Intelligent가 ABA+Cx 구조를 공개함. 공용 차체에 자율주행 연산을 집중하고 바닥 높이까지 낮출 수 있는 차체에 용도별 적재함을 교체해 사용하는 방식임.",
+      "source": "ijiwei",
+      "url": "https://www.laoyaoba.com/n/1163193",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 11,
+      "companies": [
+        "Xiaomi"
+      ],
+      "title": "Xiaomi, 전기차 공장에서 시험한 로봇 모델 Robotics-2 오픈소스 공개 예고",
+      "summary": "Xiaomi는 작업별로 2시간 미만의 훈련 데이터로 복잡한 동작을 학습할 수 있다고 설명함. 공장에서 20시간 동안 가동한 뒤 외부 개발자에게 모델을 공개할 계획을 밝힘.",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231VL213/xiaomi-robot-data-training.html",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 12,
+      "companies": [
+        "Qualcomm",
+        "aiMotive",
+        "Stellantis"
+      ],
+      "title": "Qualcomm, aiMotive 인수 완료로 Snapdragon Ride에 시뮬레이션·검증 역량 결합",
+      "summary": "Stellantis로부터 aiMotive 인수를 마무리함. 주행 데이터 처리와 AI 개발, 시뮬레이션 및 검증을 Snapdragon Ride 개발 과정에 통합할 계획임.",
+      "source": "ijiwei",
+      "url": "https://www.laoyaoba.com/n/1163735",
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
