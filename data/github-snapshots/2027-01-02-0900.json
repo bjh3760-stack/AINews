@@ -1,0 +1,102 @@
+{
+  "id": "2027-01-02-0900",
+  "date": "2027.01.02",
+  "dateLabel": "01.02",
+  "weekday": "토",
+  "time": "09:00",
+  "window": "수집 구간 2027.01.01 16:00 ~ 2027.01.02 08:40 KST",
+  "status": "LIVE",
+  "capacitySignal": 2,
+  "bandwidthSignal": 1,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "SK hynix가 AI 추론 비용을 낮추기 위해 DRAM과 NAND의 성능·비용 격차를 메울 크로스포인트 메모리의 집적도 향상을 연구 중임.",
+    "China Mobile의 AI 칩 5만 2,160장 규모 슈퍼노드 입찰에서 최종 후보 7곳이 모두 Huawei 칩을 사용한 것으로 보도됨.",
+    "DrivingBench 폐쇄 코스 시험에서 범용 AI 모델이 실차를 제어했으나 Gemini의 주행 명령 간격은 평균 약 2분 30초에 달함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "SK hynix, AI 추론용 크로스포인트 메모리 집적도 향상 연구",
+      "summary": "데이터센터 추론 비용을 낮추기 위해 DRAM보다 저렴하고 NAND보다 빠른 메모리를 목표로 함. 공개된 연구 개요에는 목표 용량과 지연시간 수치가 제시되지 않음.",
+      "companies": [
+        "SK hynix"
+      ],
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "title": "Windfall 드라이버로 M4 MacBook Air에 외장 GPU 연결해 추론 속도 개선",
+      "summary": "Jeff Geerling이 RTX PRO 6000을 연결하고 Llama 3.2 3B에 같은 프롬프트를 입력하자 생성 속도가 초당 47토큰에서 221토큰으로 상승함. 단일 기기와 모델을 사용한 시연 결과임.",
+      "companies": [
+        "Apple",
+        "NVIDIA"
+      ],
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "title": "AMD 드라이버에서 차세대 GPU의 셰이더 엔진 상한 12개로 표시",
+      "summary": "Adrenalin 26.12.1에서 GFX13의 셰이더 엔진 상한이 GFX12의 6개에서 12개로 늘어남. 기존 엔진당 연산 유닛 16개를 적용하면 최대 192개로 계산되나 AMD가 실제 제품 구성을 확정하지는 않음.",
+      "companies": [
+        "AMD"
+      ],
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "category": "일반"
+    },
+    {
+      "rank": 4,
+      "title": "CalcLM, 계산기 저장장치에서 1MB 미만 모델을 읽어 오프라인 코드 생성",
+      "summary": "TI-84 Plus CE에서 프로그램용 RAM 약 150KB의 제약을 줄이기 위해 표시 색상을 줄이고 화면 메모리 일부를 활용함. 수학 공식을 코드로 작성할 수 있지만 공식을 잘못 선택하는 오류도 관찰됨.",
+      "companies": [
+        "Texas Instruments"
+      ],
+      "source": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+      "category": "일반"
+    },
+    {
+      "rank": 5,
+      "title": "China Mobile AI 슈퍼노드 입찰 최종 후보 7곳 모두 Huawei 칩 사용",
+      "summary": "헤럴드경제는 AI 칩 5만 2,160장 규모의 슈퍼노드 조달 입찰에서 최종 후보 7곳이 모두 Huawei 칩을 제안했다고 보도함. 최종 낙찰과 실제 공급량은 확인되지 않음.",
+      "companies": [
+        "China Mobile",
+        "Huawei"
+      ],
+      "source": "헤럴드경제",
+      "url": "https://v.daum.net/v/20270102070132307",
+      "category": "China"
+    },
+    {
+      "rank": 6,
+      "title": "DrivingBench, Gemini가 카메라 영상으로 실차 조향과 속도를 제어해 폐쇄 코스 완주",
+      "summary": "Tesla Model 3를 이용한 두 번째 시험에서 범용 모델 8개 중 Gemini만 완주함. 약 141m 코스의 최단 기록은 26분으로, 운전석에 안전 요원이 동승한 저속 시험임.",
+      "companies": [
+        "Google",
+        "Axiom Math",
+        "Tesla"
+      ],
+      "source": "TechNews",
+      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 7,
+      "title": "Tesla Cybercab 개인 소유자, 고속도로 회피와 악천후 운행 제한 공개",
+      "summary": "Marques Brownlee는 인도 당시 최고 시속 50마일과 폭우 시 운행 제한을 안내받았다고 밝힘. 구체적인 속도와 기온 기준은 계약서에 명시되지 않아 전체 차량에 적용되는지는 불확실함.",
+      "companies": [
+        "Tesla"
+      ],
+      "source": "TechNews",
+      "url": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/",
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
