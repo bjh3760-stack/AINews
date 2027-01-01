@@ -41,15 +41,16 @@ test("strips legacy source/date prefixes identically for pre-2026-12-28-0900 bri
   );
 });
 
-test("enforces single-pass normalization: Home and search-index normalize once, SearchPage renders pre-normalized fields directly", async () => {
-  const [homePage, searchPage, searchIndex] = await Promise.all([
+test("enforces single-pass normalization: Home ArticleTable and search-index normalize once, SearchPage renders pre-normalized fields directly", async () => {
+  const [homePage, articleTable, searchPage, searchIndex] = await Promise.all([
     readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../components/article-table.tsx", import.meta.url), "utf8"),
     readFile(new URL("../app/search/page.tsx", import.meta.url), "utf8"),
     readFile(new URL("../lib/search-index.ts", import.meta.url), "utf8"),
   ]);
 
   for (const [label, source] of [
-    ["app/page.tsx", homePage],
+    ["components/article-table.tsx", articleTable],
     ["lib/search-index.ts", searchIndex],
   ]) {
     assert.match(source, /\bgetDisplayArticleTitle\b/, `${label} must call getDisplayArticleTitle`);
@@ -63,5 +64,5 @@ test("enforces single-pass normalization: Home and search-index normalize once, 
   assert.doesNotMatch(searchPage, /\bgetDisplayArticleSummary\b/);
   assert.match(searchPage, /<h2>\{item\.title\}<\/h2>/);
   assert.match(searchPage, /<p>\{item\.summary\}<\/p>/);
-  assert.doesNotMatch(homePage, /const reviewed = selected\.id >=/, "cutoff must live in lib/source-display.ts");
+  assert.doesNotMatch(homePage, /const reviewed = selected\.id >=/, "cutoff must live in lib/public-display-constants.mjs");
 });

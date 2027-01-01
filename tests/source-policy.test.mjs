@@ -1,41 +1,45 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import {
+  APPROVED_GLOBAL_RESEARCH_SOURCES,
+  APPROVED_TECH_BLOG_SOURCES,
+  LEGACY_TECH_BLOG_SOURCES,
+} from "../lib/public-display-constants.mjs";
 
 test("narrows only Tech Blog and keeps Main News plus Global Market Research visible", async () => {
-  const page = await readFile(new URL("../app/page.tsx", import.meta.url), "utf8");
-  const css = await readFile(new URL("../app/globals.css", import.meta.url), "utf8");
+  const [page, selectors, filterBar, css] = await Promise.all([
+    readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../lib/briefing-selectors.ts", import.meta.url), "utf8"),
+    readFile(new URL("../components/filter-bar.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../app/globals.css", import.meta.url), "utf8"),
+  ]);
   const expectedTechOrder = [
     "Samsung Semiconductor", "SK hynix", "Micron", "CXMT", "Kioxia", "Sandisk",
   ];
-  const start = page.indexOf("const approvedTechBlogSources = [");
-  const end = page.indexOf("];", start);
-  const techSourceBlock = page.slice(start, end);
 
-  let cursor = -1;
-  for (const source of expectedTechOrder) {
-    const next = techSourceBlock.indexOf(`\"${source}\"`);
-    assert.ok(next > cursor, `${source} must follow the requested order`);
-    cursor = next;
-  }
-  assert.doesNotMatch(techSourceBlock, /Tom's Hardware/);
+  assert.deepEqual([...APPROVED_TECH_BLOG_SOURCES], expectedTechOrder);
+  assert.deepEqual([...APPROVED_GLOBAL_RESEARCH_SOURCES], [
+    "TrendForce", "Omdia", "SemiAnalysis", "TechInsights",
+  ]);
+  assert.ok(!APPROVED_TECH_BLOG_SOURCES.includes("Tom's Hardware"));
+  assert.ok(!APPROVED_TECH_BLOG_SOURCES.some((s) => /Oracle|Alibaba|ZhipuAI/.test(s)));
+  assert.equal(APPROVED_TECH_BLOG_SOURCES.length, 6);
+  assert.equal(LEGACY_TECH_BLOG_SOURCES.length, 16);
 
-  assert.match(page, /const legacyTechBlogSources = \[/);
-  assert.match(page, /usesCurrentSourcePolicy\(briefing\) \? approvedTechBlogSources : legacyTechBlogSources/);
+  assert.match(selectors, /usesCurrentSourcePolicy\(briefing\)\s*\?\s*approvedTechBlogSources\s*:\s*legacyTechBlogSources/);
+  assert.match(selectors, /currentSourcePolicy\s*\?\s*\[techBlogSources\]/);
+  assert.match(selectors, /techBlogSources\.slice\(0, 6\)/);
+  assert.match(selectors, /techBlogSources\.slice\(6, 12\)/);
+  assert.match(selectors, /techBlogSources\.slice\(12\)/);
   assert.match(page, /<h2>Tech Blog<\/h2>/);
   assert.match(page, /<h2>AI·Memory·Storage 주요 뉴스<\/h2>/);
   assert.match(page, /<h2>글로벌 시장조사<\/h2>/);
   assert.doesNotMatch(page, /!currentSourcePolicy && <section className="news-section" id="news">/);
   assert.doesNotMatch(page, /!currentSourcePolicy && <section className="news-section market-research-section">/);
-  assert.match(page, /currentSourcePolicy\s*\?\s*\[techBlogSources\]/);
-  assert.match(page, /techBlogSources\.slice\(0, 6\)/);
-  assert.match(page, /techBlogSources\.slice\(6, 12\)/);
-  assert.match(page, /techBlogSources\.slice\(12\)/);
-  assert.match(page, /rowIndex > 0/);
-  assert.match(page, /className="tech-blog-filter-spacer"/);
+  assert.match(filterBar, /rowIndex > 0/);
+  assert.match(filterBar, /className="tech-blog-filter-spacer"/);
   assert.match(css, /\.tech-blog-filter-spacer\s*\{[^}]*visibility:\s*hidden/s);
-  assert.doesNotMatch(techSourceBlock, /Oracle|Alibaba|ZhipuAI/);
-  assert.equal(expectedTechOrder.length, 6);
 });
 
 test("limits the desktop archive to a scrollable viewport", async () => {

@@ -1,3 +1,10 @@
+import {
+  PROHIBITED_PUBLIC_DOMAINS,
+  REVIEWED_PUBLIC_COPY_START,
+} from "./public-display-constants.mjs";
+
+export { REVIEWED_PUBLIC_COPY_START };
+
 export function getPublicArticleText(value: string) {
   return value.replace(/\s{2,}/g, " ").trim();
 }
@@ -94,8 +101,6 @@ export function getPublicSourceName(source: string) {
   return source.trim() || "원출처 미확인";
 }
 
-export const REVIEWED_PUBLIC_COPY_START = "2026-12-28-0900";
-
 export function isReviewedPublicBriefing(briefingId: string) {
   return briefingId.localeCompare(REVIEWED_PUBLIC_COPY_START) >= 0;
 }
@@ -144,8 +149,7 @@ export function isPublicArticleUrl(value?: string): value is string {
   try {
     const parsed = new URL(trimmed);
     const hostname = parsed.hostname.toLowerCase().replace(/\.$/, "");
-    const prohibitedDomains = ["t.me", "telegram.me", "telemetr.io", "tgstat.com", "tg.me"];
-    const prohibited = prohibitedDomains.some((domain) => hostname === domain || hostname.endsWith(`.${domain}`));
+    const prohibited = PROHIBITED_PUBLIC_DOMAINS.some((domain) => hostname === domain || hostname.endsWith(`.${domain}`));
     return !prohibited && (parsed.protocol === "http:" || parsed.protocol === "https:");
   } catch {
     return false;
