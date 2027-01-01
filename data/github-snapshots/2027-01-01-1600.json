@@ -1,0 +1,67 @@
+{
+  "id": "2027-01-01-1600",
+  "date": "2027.01.01",
+  "dateLabel": "01.01",
+  "weekday": "금",
+  "time": "16:00",
+  "window": "수집 구간 2027.01.01 08:40 ~ 2027.01.01 16:00 KST",
+  "status": "LIVE",
+  "capacitySignal": 1,
+  "bandwidthSignal": 1,
+  "technologySignal": 3,
+  "executiveSummary": [
+    "중국 L2 보조주행 표준은 시스템 작동·해제와 충돌 위험을 기록 대상으로 명시함. 기록 용량과 보존 기간은 보도에서 확인되지 않음.",
+    "SpaceX는 Grok 5 Beta로 한 세션에서 누적 2만 9천 개 에이전트를 조율한 코딩 사례를 공개함.",
+    "Tesla는 Optimus Gen 3가 탑재 카메라와 자체 연산으로 물체를 분류하는 영상을 공개함."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "SpaceX, Grok 5 Beta로 한 세션에서 누적 2만 9천 개 에이전트 조율",
+      "summary": "SpaceX 시연에서 에이전트들이 코드 450만 줄을 작성해 맨해튼의 건물 4만 5천여 동을 가상 공간에 재현함. 에이전트 수는 세션 전체 누적치이며 동시 실행 규모는 공개되지 않음.",
+      "companies": [
+        "SpaceX"
+      ],
+      "source": "WallstreetCN",
+      "url": "https://wallstreetcn.com/articles/3789368",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic, AI로 프리필 커널을 AMD MI355X에 이식한 사례 공개",
+      "summary": "TechNews는 Anthropic이 지난해 11월 소개한 사례를 분석함. Claude Mythos Preview가 연산 커널 대부분을 작성하거나 이식해 약 사흘 만에 모델의 입력 처리 단계를 AMD GPU에서 구동함. CUDA 대비 성능은 확인되지 않음.",
+      "companies": [
+        "Anthropic",
+        "AMD",
+        "NVIDIA"
+      ],
+      "source": "TechNews",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "title": "Tesla, Optimus Gen 3의 카메라 기반 이동·물품 분류 시연",
+      "summary": "Tesla는 탑재 카메라와 로봇 내부 AI 연산으로 공을 차고 소파를 옮기며 식료품을 분류했다고 설명함. 원격 조작 없이 수행했다는 설명은 독립적으로 검증되지 않음.",
+      "companies": [
+        "Tesla"
+      ],
+      "source": "WallstreetCN",
+      "url": "https://wallstreetcn.com/articles/3789360",
+      "category": "Physical AI/Automotive"
+    },
+    {
+      "rank": 4,
+      "title": "중국, L2 보조주행 시스템 작동·해제와 충돌 위험 기록 의무화",
+      "summary": "Ijiwei에 따르면 1월 1일 시행된 GB 47955-2026은 사고 원인과 결함 조사에 필요한 이벤트 기록을 요구함. 신규 형식승인 차량에는 대부분의 요건이 적용되며 기존 승인 차량의 일부 기록 요건은 2028년까지 유예됨.",
+      "companies": [
+        "중국 국가표준"
+      ],
+      "source": "Ijiwei",
+      "url": "https://www.laoyaoba.com/n/1164373",
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
