@@ -29,7 +29,7 @@
     {
       "rank": 2,
       "title": "Anthropic, AI로 프리필 커널을 AMD MI355X에 이식한 사례 공개",
-      "summary": "TechNews는 Anthropic이 지난해 11월 소개한 사례를 분석함. Claude Mythos Preview가 연산 커널 대부분을 작성하거나 이식해 약 사흘 만에 모델의 입력 처리 단계를 AMD GPU에서 구동함. CUDA 대비 성능은 확인되지 않음.",
+      "summary": "Anthropic이 지난해 11월 소개한 GPU 전환 사례임. Claude Mythos Preview가 연산 커널 대부분을 작성하거나 이식해 약 사흘 만에 모델의 입력 처리 단계를 AMD GPU에서 구동함. CUDA 대비 성능은 확인되지 않음.",
       "companies": [
         "Anthropic",
         "AMD",
