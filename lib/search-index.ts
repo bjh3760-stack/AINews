@@ -1,7 +1,8 @@
 import { briefings, type Briefing } from "@/data/combined-briefings";
 import { getArticleTags } from "@/lib/article-tags";
 import {
-  getPublicArticleText,
+  getDisplayArticleSummary,
+  getDisplayArticleTitle,
   getPublicSourceName,
   isPublicArticleUrl,
 } from "@/lib/source-display";
@@ -56,8 +57,8 @@ export function buildSearchIndex(source: Briefing[] = briefings) {
       section: "주요 뉴스",
       category: item.category,
       source: getPublicSourceName(item.source),
-      title: getPublicArticleText(item.title),
-      summary: getPublicArticleText(item.summary),
+      title: getDisplayArticleTitle(briefing.id, item.title, item.source),
+      summary: getDisplayArticleSummary(briefing.id, item.summary, item.source),
       url: isPublicArticleUrl(item.url) ? item.url : undefined,
       tags: getArticleTags(item),
       rank: item.rank,
@@ -71,8 +72,8 @@ export function buildSearchIndex(source: Briefing[] = briefings) {
       section: "글로벌 시장조사",
       category: "Global Research",
       source: item.source,
-      title: getPublicArticleText(item.title),
-      summary: getPublicArticleText(item.summary),
+      title: getDisplayArticleTitle(briefing.id, item.title, item.source),
+      summary: getDisplayArticleSummary(briefing.id, item.summary, item.source),
       url: isPublicArticleUrl(item.url) ? item.url : undefined,
       tags: getArticleTags(item),
       rank: item.rank,
@@ -86,8 +87,8 @@ export function buildSearchIndex(source: Briefing[] = briefings) {
       section: "Tech Blog",
       category: "Tech Channel",
       source: item.source,
-      title: getPublicArticleText(item.title),
-      summary: getPublicArticleText(item.summary),
+      title: getDisplayArticleTitle(briefing.id, item.title, item.source),
+      summary: getDisplayArticleSummary(briefing.id, item.summary, item.source),
       url: isPublicArticleUrl(item.url) ? item.url : undefined,
       tags: getArticleTags(item),
       rank: item.rank,

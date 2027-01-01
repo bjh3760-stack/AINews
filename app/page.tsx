@@ -20,8 +20,8 @@ import { briefings } from "@/data/combined-briefings";
 import { getArticleTags, type TaggableArticle } from "@/lib/article-tags";
 import {
   getPublicExecutiveSummary,
-  getPublicArticleTitle,
-  getPublicArticleSummary,
+  getDisplayArticleTitle,
+  getDisplayArticleSummary,
   getPublicSourceName,
   isPublicArticleUrl,
 } from "@/lib/source-display";
@@ -133,10 +133,10 @@ export default function Home() {
   const techBlogSourceRows = currentSourcePolicy
     ? [techBlogSources]
     : [techBlogSources.slice(0, 6), techBlogSources.slice(6, 12), techBlogSources.slice(12)];
-  // New scheduled payloads already contain reviewed public copy, including attribution.
-  const reviewed = selected.id >= "2026-12-28-0900";
-  const displayTitle = reviewed ? (text: string) => text : getPublicArticleTitle;
-  const displaySummary = reviewed ? (text: string) => text : getPublicArticleSummary;
+  const displayTitle = (text: string, source?: string) =>
+    getDisplayArticleTitle(selected.id, text, source);
+  const displaySummary = (text: string, source?: string) =>
+    getDisplayArticleSummary(selected.id, text, source);
   const dates = Array.from(new Set(briefings.map((briefing) => briefing.date)));
   const visibleItems = useMemo(() => getVisibleItems(selected.items), [selected.items]);
   const groupFilters = ["전체", ...newsGroups];

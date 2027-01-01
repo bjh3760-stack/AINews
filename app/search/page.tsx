@@ -10,11 +10,7 @@ import {
   searchArticles,
   type SearchSection,
 } from "@/lib/search-index";
-import {
-  getPublicArticleTitle,
-  getPublicArticleSummary,
-  isPublicArticleUrl,
-} from "@/lib/source-display";
+import { isPublicArticleUrl } from "@/lib/source-display";
 
 const searchIndex = buildSearchIndex();
 const sectionFilters: Array<"전체" | SearchSection> = [
@@ -92,14 +88,14 @@ export default function SearchPage() {
                 <div className="search-result-body">
                   {isPublicArticleUrl(item.url) ? (
                     <a href={item.url} target="_blank" rel="noreferrer">
-                      <h2>{getPublicArticleTitle(item.title, item.source)}</h2>
+                      <h2>{item.title}</h2>
                       <ArrowUpRight size={18} aria-hidden="true" />
                     </a>
                   ) : (
-                    <h2>{getPublicArticleTitle(item.title, item.source)}</h2>
+                    <h2>{item.title}</h2>
                   )}
                   <div className="search-source">{item.source}</div>
-                  <p>{getPublicArticleSummary(item.summary, item.source)}</p>
+                  <p>{item.summary}</p>
                   <div className="article-tags search-tags" aria-label="기사 태그">
                     <strong>#Tag</strong>
                     <div>

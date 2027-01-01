@@ -94,6 +94,32 @@ export function getPublicSourceName(source: string) {
   return source.trim() || "원출처 미확인";
 }
 
+export const REVIEWED_PUBLIC_COPY_START = "2026-12-28-0900";
+
+export function isReviewedPublicBriefing(briefingId: string) {
+  return briefingId.localeCompare(REVIEWED_PUBLIC_COPY_START) >= 0;
+}
+
+export function getDisplayArticleTitle(
+  briefingId: string,
+  value: string,
+  source?: string,
+) {
+  return isReviewedPublicBriefing(briefingId)
+    ? getPublicArticleText(value)
+    : getPublicArticleTitle(value, source);
+}
+
+export function getDisplayArticleSummary(
+  briefingId: string,
+  value: string,
+  source?: string,
+) {
+  return isReviewedPublicBriefing(briefingId)
+    ? getPublicArticleText(value)
+    : getPublicArticleSummary(value, source);
+}
+
 // Collection, ranking, deduplication, and coverage notes are internal audit data.
 // They must never enter the public executive summary, even if a future payload
 // builder accidentally includes them.

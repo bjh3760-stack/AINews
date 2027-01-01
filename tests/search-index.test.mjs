@@ -19,7 +19,7 @@ after(async () => {
 test("indexes every collected article", async () => {
   const [{ buildSearchIndex }, { briefings }] = await Promise.all([
     vite.ssrLoadModule("/lib/search-index.ts"),
-    vite.ssrLoadModule("/data/briefings.ts"),
+    vite.ssrLoadModule("/data/combined-briefings.ts"),
   ]);
   const expected = briefings.reduce(
     (total, briefing) => total + briefing.items.length + briefing.marketResearch.length + briefing.techBlogs.length,
@@ -27,6 +27,97 @@ test("indexes every collected article", async () => {
   );
 
   assert.equal(buildSearchIndex().length, expected);
+});
+
+test("matches Home and Search title/summary dynamically across all briefings with section/unique-ID invariants and supports future slots", async () => {
+  const [{ buildSearchIndex, searchArticles }, { briefings }, { getDisplayArticleTitle, getDisplayArticleSummary }] = await Promise.all([
+    vite.ssrLoadModule("/lib/search-index.ts"),
+    vite.ssrLoadModule("/data/combined-briefings.ts"),
+    vite.ssrLoadModule("/lib/source-display.ts"),
+  ]);
+
+  // Preserve minimum baseline without hardcoding an upper bound that breaks on future slots.
+  const MIN_BASELINE_BRIEFINGS = 190;
+  assert.ok(briefings.length >= MIN_BASELINE_BRIEFINGS, `expected >= ${MIN_BASELINE_BRIEFINGS} briefings, got ${briefings.length}`);
+  assert.equal(new Set(briefings.map((b) => b.id)).size, briefings.length, "briefing IDs must be unique");
+
+  const index = buildSearchIndex(briefings);
+  const byId = new Map(index.map((record) => [record.id, record]));
+  assert.equal(byId.size, index.length, "search record IDs must be unique");
+
+  let expectedNews = 0;
+  let expectedResearch = 0;
+  let expectedBlogs = 0;
+  for (const briefing of briefings) {
+    briefing.items.forEach((item, idx) => {
+      const record = byId.get(`${briefing.id}-news-${idx}`);
+      assert.ok(record, `missing search record for ${briefing.id}-news-${idx}`);
+      assert.equal(record.section, "주요 뉴스");
+      assert.equal(record.title, getDisplayArticleTitle(briefing.id, item.title, item.source));
+      assert.equal(record.summary, getDisplayArticleSummary(briefing.id, item.summary, item.source));
+      expectedNews += 1;
+    });
+    briefing.marketResearch.forEach((item, idx) => {
+      const record = byId.get(`${briefing.id}-research-${idx}`);
+      assert.ok(record, `missing search record for ${briefing.id}-research-${idx}`);
+      assert.equal(record.section, "글로벌 시장조사");
+      assert.equal(record.title, getDisplayArticleTitle(briefing.id, item.title, item.source));
+      assert.equal(record.summary, getDisplayArticleSummary(briefing.id, item.summary, item.source));
+      expectedResearch += 1;
+    });
+    briefing.techBlogs.forEach((item, idx) => {
+      const record = byId.get(`${briefing.id}-blog-${idx}`);
+      assert.ok(record, `missing search record for ${briefing.id}-blog-${idx}`);
+      assert.equal(record.section, "Tech Blog");
+      assert.equal(record.title, getDisplayArticleTitle(briefing.id, item.title, item.source));
+      assert.equal(record.summary, getDisplayArticleSummary(briefing.id, item.summary, item.source));
+      expectedBlogs += 1;
+    });
+  }
+
+  assert.equal(index.length, expectedNews + expectedResearch + expectedBlogs);
+  assert.equal(index.filter((r) => r.section === "주요 뉴스").length, expectedNews);
+  assert.equal(index.filter((r) => r.section === "글로벌 시장조사").length, expectedResearch);
+  assert.equal(index.filter((r) => r.section === "Tech Blog").length, expectedBlogs);
+
+  // Latest & legacy recall checks
+  assert.ok(searchArticles(index, "MI355X", "주요 뉴스").some((r) => r.briefingId === "2027-01-01-1600"));
+  assert.ok(searchArticles(index, "GB 47955-2026", "주요 뉴스").some((r) => r.briefingId === "2027-01-01-1600" && r.summary.startsWith("Ijiwei에 따르면")));
+  assert.ok(searchArticles(index, "TPU v8 ABF", "주요 뉴스").some((r) => r.briefingId === "2026-10-05-1400"));
+
+  // Synthetic next-slot briefing (N+1) must index cleanly with zero hardcoded count or ID collisions
+  const syntheticNext = {
+    id: "2099-12-31-1600",
+    date: "2099.12.31",
+    dateLabel: "12.31",
+    weekday: "목",
+    time: "16:00",
+    window: "수집 구간 2099.12.31 08:40 ~ 2099.12.31 16:00 KST",
+    status: "LIVE",
+    capacitySignal: 1,
+    bandwidthSignal: 2,
+    technologySignal: 3,
+    executiveSummary: ["HBM4E 16-Hi 패키징 공정 테스트 결과 공개."],
+    items: [
+      {
+        rank: 1,
+        title: "SK hynix, HBM4E 16-Hi 열압착 본딩 사양 공개",
+        summary: "TechNews는 SK hynix의 차세대 HBM4E 16-Hi 적층 패키징 기술을 보도함.",
+        companies: ["SK hynix"],
+        source: "TechNews",
+        url: "https://technews.tw/2099/12/31/sk-hynix-hbm4e-16hi/",
+        category: "일반",
+      },
+    ],
+    techBlogs: [],
+    marketResearch: [],
+  };
+  const nextIndex = buildSearchIndex([syntheticNext, ...briefings]);
+  assert.equal(nextIndex.length, index.length + 1);
+  assert.equal(new Set(nextIndex.map((r) => r.id)).size, nextIndex.length);
+  const nextHit = searchArticles(nextIndex, "HBM4E 16-Hi", "주요 뉴스").find((r) => r.briefingId === "2099-12-31-1600");
+  assert.ok(nextHit);
+  assert.equal(nextHit.summary, getDisplayArticleSummary("2099-12-31-1600", syntheticNext.items[0].summary, "TechNews"));
 });
 
 test("searches title, body, source, and tags with section filters", async () => {

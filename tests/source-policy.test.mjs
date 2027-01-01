@@ -27,8 +27,8 @@ test("narrows only Tech Blog and keeps Main News plus Global Market Research vis
   assert.match(page, /<h2>글로벌 시장조사<\/h2>/);
   assert.doesNotMatch(page, /!currentSourcePolicy && <section className="news-section" id="news">/);
   assert.doesNotMatch(page, /!currentSourcePolicy && <section className="news-section market-research-section">/);
-  assert.match(page, /techBlogSources\.slice\(0, 4\)/);
-  assert.match(page, /techBlogSources\.slice\(4\)/);
+  assert.match(page, /currentSourcePolicy\s*\?\s*\[techBlogSources\]/);
+  assert.match(page, /techBlogSources\.slice\(0, 6\)/);
   assert.match(page, /techBlogSources\.slice\(6, 12\)/);
   assert.match(page, /techBlogSources\.slice\(12\)/);
   assert.match(page, /rowIndex > 0/);
