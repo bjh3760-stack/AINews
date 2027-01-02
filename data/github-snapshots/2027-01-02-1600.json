@@ -1,0 +1,57 @@
+{
+  "id": "2027-01-02-1600",
+  "date": "2027.01.02",
+  "dateLabel": "01.02",
+  "weekday": "토",
+  "time": "16:00",
+  "window": "수집 구간 2027.01.02 08:40 ~ 2027.01.02 16:00 KST",
+  "status": "LIVE",
+  "capacitySignal": 1,
+  "bandwidthSignal": 0,
+  "technologySignal": 2,
+  "executiveSummary": [
+    "TechNews는 NVIDIA의 2027년 저전력 메모리 초기 배정량이 수요의 60%에 그쳐 Vera Rubin의 시스템 메모리 용량 축소 결정에 영향을 미쳤다고 보도함.",
+    "실물 로봇 평가에서 Astra의 성공률이 DM1-Flash보다 높았지만, 시간당 완료한 작업 수는 DM1-Flash가 약 11배 많았음."
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "title": "NVIDIA, 저전력 메모리 공급 제약으로 Vera Rubin의 SOCAMM 용량 절반으로 조정 보도",
+      "summary": "TechNews가 인용한 TrendForce의 지난해 6월 자료에 따르면 메모리 3사의 2027년 초기 배정량은 NVIDIA 수요의 60% 수준이었음. 보도에서 다룬 용량은 시스템 DRAM이며 SSD 탑재량 변화는 확인되지 않음.",
+      "companies": [
+        "NVIDIA",
+        "TrendForce"
+      ],
+      "source": "TechNews",
+      "url": "https://finance.technews.tw/2027/01/02/taiwan-memory-chipmakers-face-six-major-challenges/",
+      "category": "일반"
+    },
+    {
+      "rank": 2,
+      "title": "SemiAnalysis 평가에서 Grok 5와 Claude Opus 5.6의 분야별 점수 차이 확인",
+      "summary": "보안 과제에서 Grok 5는 59.3%, Claude Opus 5.6은 11.1%를 기록함. 금융 과제에서는 각각 11.1%, 5.6%에 그쳤으며 이 결과만으로 모델 학습 방식은 판별하기 어려움.",
+      "companies": [
+        "SemiAnalysis",
+        "xAI",
+        "Anthropic"
+      ],
+      "source": "WallstreetCN",
+      "url": "https://wallstreetcn.com/articles/3789392",
+      "category": "일반"
+    },
+    {
+      "rank": 3,
+      "title": "실물 로봇 과제에서 Astra는 성공률, DM1-Flash는 시간당 처리량 우세",
+      "summary": "별도 예시 없이 진행한 실물 로봇 시험 178개에서 Astra의 성공률은 74.16%, DM1-Flash는 62.92%였음. 시간당 완료한 작업은 Astra 2.26건, DM1-Flash 24.86건으로 처리 속도에서 차이가 났음.",
+      "companies": [
+        "OpenAI",
+        "DM1-Flash"
+      ],
+      "source": "Cailian Press",
+      "url": "https://api3.cls.cn/share/article/2579424?app=cailianpress&os=ios&sv=8.8.6",
+      "category": "Physical AI/Automotive"
+    }
+  ],
+  "techBlogs": [],
+  "marketResearch": []
+}
