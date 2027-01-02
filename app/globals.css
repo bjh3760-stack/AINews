@@ -336,8 +336,8 @@ footer > span { font-family: var(--font-mono); }
 .search-empty-state span { margin-top: 7px; color: #8492a5; font-size: 14px; }
 
 @media (max-width: 860px) {
-  .app-grid { grid-template-columns: 1fr; }
-  .archive-rail { position: sticky; top: 70px; z-index: 30; height: auto; overflow: visible; padding: 13px 16px; border-right: 0; border-bottom: 1px solid #d4deea; }
+  .app-grid { grid-template-columns: minmax(0, 1fr); }
+  .archive-rail { position: sticky; top: 70px; z-index: 30; min-width: 0; height: auto; overflow: visible; padding: 13px 16px; border-right: 0; border-bottom: 1px solid #d4deea; }
   .archive-heading { display: none; }
   .archive-rail nav { display: flex; gap: 10px; max-height: none; margin: 0; padding-right: 0; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
   .archive-date { flex: none; display: flex; align-items: center; gap: 7px; }
