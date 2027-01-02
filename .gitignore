@@ -4,6 +4,8 @@ node_modules/
 .sites-runtime/
 .vinext/
 dist/
+data/generated/
+public/data/
 
 # Keep local credentials out of GitHub.
 .env

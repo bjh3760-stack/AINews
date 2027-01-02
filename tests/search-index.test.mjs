@@ -236,3 +236,43 @@ test("reconciles Sep 21–23 Main and Global snapshots without duplicate URLs", 
   assert.ok(repaired[3].items.some((item) => item.title.startsWith("DapuStor")));
   assert.ok(!repaired[4].items.some((item) => item.title.startsWith("DapuStor")));
 });
+
+test("generated split public data and compact search-index.json preserve 100% of briefings and articles", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const [{ briefings }, { buildSearchIndex, hydrateSearchRecords, searchArticles }] = await Promise.all([
+    vite.ssrLoadModule("/data/combined-briefings.ts"),
+    vite.ssrLoadModule("/lib/search-index.ts"),
+  ]);
+
+  const homeBootstrap = JSON.parse(await readFile(new URL("../data/generated/home-bootstrap.json", import.meta.url), "utf8"));
+  const searchBootstrap = JSON.parse(await readFile(new URL("../data/generated/search-bootstrap.json", import.meta.url), "utf8"));
+  const compactIndex = JSON.parse(await readFile(new URL("../public/data/search-index.json", import.meta.url), "utf8"));
+
+  assert.equal(homeBootstrap.manifest.length, briefings.length);
+  assert.equal(searchBootstrap.initialRecords.length, 40);
+  const expectedIndex = buildSearchIndex(briefings);
+  assert.equal(searchBootstrap.totalCount, expectedIndex.length);
+  assert.equal(compactIndex.length, expectedIndex.length);
+
+  // Verify every single monthly bundle sums to all briefings with zero internal window traces
+  const months = [...new Set(homeBootstrap.manifest.map((m) => m.month))];
+  let restoredCount = 0;
+  for (const month of months) {
+    const raw = await readFile(new URL(`../public/data/months/${month}.json`, import.meta.url), "utf8");
+    assert.ok(!raw.includes("72H_COMPARE_SKIPPED_NO_LEDGER"), `internal marker leaked into ${month}.json`);
+    const bundle = JSON.parse(raw);
+    restoredCount += Object.keys(bundle).length;
+  }
+  assert.equal(restoredCount, briefings.length);
+
+  // Hydrated compact search index matches expected records 100% and finds both latest & oldest stories
+  const hydrated = hydrateSearchRecords(compactIndex);
+  assert.equal(hydrated.length, expectedIndex.length);
+  for (let i = 0; i < hydrated.length; i += 1) {
+    assert.equal(hydrated[i].id, expectedIndex[i].id);
+    assert.equal(hydrated[i].title, expectedIndex[i].title);
+    assert.equal(hydrated[i].summary, expectedIndex[i].summary);
+  }
+  assert.ok(searchArticles(hydrated, "MI355X", "주요 뉴스").some((r) => r.briefingId === "2027-01-01-1600"));
+  assert.ok(searchArticles(hydrated, "DapuStor", "주요 뉴스").length > 0);
+});

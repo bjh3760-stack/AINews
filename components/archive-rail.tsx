@@ -2,6 +2,8 @@
 
 import { Archive, CalendarDays, Clock3 } from "lucide-react";
 
+declare const __GITHUB_PAGES__: boolean | undefined;
+
 export type ArchiveRailEntry = {
   id: string;
   date: string;
@@ -14,10 +16,12 @@ type ArchiveRailProps = {
   entries: readonly ArchiveRailEntry[];
   selectedId: string;
   onSelect: (id: string) => void;
+  getHref?: (id: string) => string;
 };
 
-export function ArchiveRail({ entries, selectedId, onSelect }: ArchiveRailProps) {
+export function ArchiveRail({ entries, selectedId, onSelect, getHref }: ArchiveRailProps) {
   const dates = Array.from(new Set(entries.map((entry) => entry.date)));
+  const useNativeLinks = typeof __GITHUB_PAGES__ !== "undefined" && __GITHUB_PAGES__ && typeof getHref === "function";
 
   return (
     <aside className="archive-rail">
@@ -40,19 +44,43 @@ export function ArchiveRail({ entries, selectedId, onSelect }: ArchiveRailProps)
             <div className="time-list">
               {entries
                 .filter((entry) => entry.date === date)
-                .map((entry) => (
-                  <button
-                    key={entry.id}
-                    className={entry.id === selectedId ? "time-tab active" : "time-tab"}
-                    onClick={() => onSelect(entry.id)}
-                    aria-pressed={entry.id === selectedId}
-                  >
-                    <span className="timeline-dot" />
-                    <Clock3 size={13} />
-                    <strong>{entry.time}</strong>
-                    <small>{entry.publicItemCount}건</small>
-                  </button>
-                ))}
+                .map((entry) => {
+                  const isSelected = entry.id === selectedId;
+                  const className = isSelected ? "time-tab active" : "time-tab";
+                  const content = (
+                    <>
+                      <span className="timeline-dot" />
+                      <Clock3 size={13} />
+                      <strong>{entry.time}</strong>
+                      <small>{entry.publicItemCount}건</small>
+                    </>
+                  );
+
+                  if (useNativeLinks) {
+                    return (
+                      <a
+                        key={entry.id}
+                        href={getHref(entry.id)}
+                        className={className}
+                        aria-current={isSelected ? "page" : undefined}
+                      >
+                        {content}
+                      </a>
+                    );
+                  }
+
+                  return (
+                    <button
+                      key={entry.id}
+                      type="button"
+                      className={className}
+                      onClick={() => onSelect(entry.id)}
+                      aria-pressed={isSelected}
+                    >
+                      {content}
+                    </button>
+                  );
+                })}
             </div>
           </section>
         ))}

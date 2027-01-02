@@ -1,16 +1,15 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Clock3, Radio, Sparkles } from "lucide-react";
 import { ArchiveRail } from "@/components/archive-rail";
 import { MainNewsTable, SectionArticleTable } from "@/components/article-table";
 import { FilterBar, MultiRowFilterBar } from "@/components/filter-bar";
 import { SiteHeader } from "@/components/site-header";
-import { briefings } from "@/data/combined-briefings";
+import homeBootstrapData from "@/data/generated/home-bootstrap.json";
 import {
   activeResearchSources,
   getActiveResearchItems,
-  getLatestBriefing,
   getNewsGroupCounts,
   getPublicItemCount,
   getResearchCounts,
@@ -21,33 +20,135 @@ import {
   techSourcesFor,
   usesCurrentSourcePolicy,
 } from "@/lib/briefing-selectors";
+import type { BriefingManifestEntry, PublicBriefing } from "@/lib/briefing-types";
+import {
+  getCachedBriefing,
+  getPublicBasePath,
+  loadBriefingById,
+  seedBriefingCache,
+} from "@/lib/public-data-client";
 import { getPublicExecutiveSummary } from "@/lib/source-display";
+
+declare const __GITHUB_PAGES__: boolean | undefined;
 
 const researchSources = ["전체", ...activeResearchSources];
 const groupFilters = ["전체", ...newsGroups];
-const latestBriefing = getLatestBriefing(briefings);
+
+const homeBootstrap = homeBootstrapData as {
+  latestBriefing: PublicBriefing;
+  manifest: BriefingManifestEntry[];
+};
+const latestBriefing = homeBootstrap.latestBriefing;
+const manifest = homeBootstrap.manifest;
+
+seedBriefingCache(latestBriefing);
 
 export default function Home() {
   const [selectedId, setSelectedId] = useState(latestBriefing.id);
+  const [selected, setSelected] = useState<PublicBriefing>(latestBriefing);
+  const [loadingId, setLoadingId] = useState<string | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [newsGroup, setNewsGroup] = useState("전체");
   const [researchSource, setResearchSource] = useState("전체");
   const [techBlogSource, setTechBlogSource] = useState("전체");
+  const requestSeqRef = useRef(0);
 
-  const selected = briefings.find((briefing) => briefing.id === selectedId) ?? briefings[0];
+  const loadTargetBriefing = useCallback(async (id: string, scrollHash?: string) => {
+    setSelectedId(id);
+    setNewsGroup("전체");
+    setResearchSource("전체");
+    setTechBlogSource("전체");
+    setLoadError(null);
+
+    const cached = getCachedBriefing(id);
+    if (cached) {
+      setSelected(cached);
+      setLoadingId(null);
+      if (scrollHash === "#news" && typeof document !== "undefined") {
+        document.getElementById("news")?.scrollIntoView();
+      }
+      return;
+    }
+
+    const seq = ++requestSeqRef.current;
+    setLoadingId(id);
+    try {
+      const loaded = await loadBriefingById(id, manifest);
+      if (requestSeqRef.current !== seq) return;
+      if (loaded) {
+        setSelected(loaded);
+        if (scrollHash === "#news" && typeof document !== "undefined") {
+          window.requestAnimationFrame(() => {
+            document.getElementById("news")?.scrollIntoView();
+          });
+        }
+      } else {
+        setLoadError("선택한 브리핑 데이터를 찾지 못했습니다.");
+      }
+    } catch {
+      if (requestSeqRef.current !== seq) return;
+      setLoadError("과거 브리핑 데이터를 불러오지 못했습니다. 다시 시도해 주세요.");
+    } finally {
+      if (requestSeqRef.current === seq) {
+        setLoadingId(null);
+      }
+    }
+  }, []);
+
+  useEffect(() => {
+    const syncFromUrl = () => {
+      const path = window.location.pathname.replace(/\/+$/, "");
+      const isHomePath = path === "" || path === "/AINews";
+      if (!isHomePath) return;
+      const params = new URLSearchParams(window.location.search);
+      const requestedId = params.get("briefing");
+      if (requestedId && manifest.some((entry) => entry.id === requestedId)) {
+        void loadTargetBriefing(requestedId, window.location.hash);
+      } else {
+        void loadTargetBriefing(latestBriefing.id, window.location.hash);
+      }
+    };
+
+    const initialRequested = new URLSearchParams(window.location.search).get("briefing");
+    if (
+      (initialRequested && initialRequested !== latestBriefing.id && manifest.some((entry) => entry.id === initialRequested))
+      || window.location.hash === "#news"
+    ) {
+      syncFromUrl();
+    }
+
+    const isGitHubPages = typeof __GITHUB_PAGES__ !== "undefined" && __GITHUB_PAGES__;
+    if (isGitHubPages) {
+      return undefined;
+    }
+
+    window.addEventListener("popstate", syncFromUrl);
+    return () => window.removeEventListener("popstate", syncFromUrl);
+  }, [loadTargetBriefing]);
+
+  const getBriefingHref = useCallback((id: string) => {
+    const basePath = getPublicBasePath();
+    return id === latestBriefing.id
+      ? `${basePath}/`
+      : `${basePath}/?briefing=${encodeURIComponent(id)}`;
+  }, []);
+
+  const selectBriefing = (id: string) => {
+    const nextUrl = getBriefingHref(id);
+    const isGitHubPages = typeof __GITHUB_PAGES__ !== "undefined" && __GITHUB_PAGES__;
+    if (typeof window !== "undefined") {
+      if (isGitHubPages) {
+        window.location.assign(nextUrl);
+        return;
+      }
+      window.history.pushState({ briefingId: id }, "", nextUrl);
+    }
+    void loadTargetBriefing(id);
+  };
+
   const currentSourcePolicy = usesCurrentSourcePolicy(selected);
   const activeTechBlogSources = techSourcesFor(selected);
   const techBlogSourceRows = getTechBlogSourceRows(selected);
-
-  const archiveEntries = useMemo(
-    () => briefings.map((briefing) => ({
-      id: briefing.id,
-      date: briefing.date,
-      weekday: briefing.weekday,
-      time: briefing.time,
-      publicItemCount: getPublicItemCount(briefing),
-    })),
-    [],
-  );
 
   const visibleItems = useMemo(() => getVisibleItems(selected.items), [selected.items]);
   const groupCounts = useMemo(() => getNewsGroupCounts(visibleItems), [visibleItems]);
@@ -79,30 +180,16 @@ export default function Home() {
 
   const publicItemCount = getPublicItemCount(selected);
 
-  useEffect(() => {
-    const requestedId = new URLSearchParams(window.location.search).get("briefing");
-    if (requestedId && briefings.some((briefing) => briefing.id === requestedId)) {
-      const frame = window.requestAnimationFrame(() => setSelectedId(requestedId));
-      return () => window.cancelAnimationFrame(frame);
-    }
-  }, []);
-
-  const selectBriefing = (id: string) => {
-    setSelectedId(id);
-    setNewsGroup("전체");
-    setResearchSource("전체");
-    setTechBlogSource("전체");
-  };
-
   return (
     <main className="briefing-app">
       <SiteHeader active="briefings" />
 
       <div className="app-grid">
         <ArchiveRail
-          entries={archiveEntries}
-          selectedId={selected.id}
+          entries={manifest}
+          selectedId={selectedId}
           onSelect={selectBriefing}
+          getHref={getBriefingHref}
         />
 
         <section className="main-panel">
@@ -116,6 +203,24 @@ export default function Home() {
               <p>AI · Memory · Storage Intelligence</p>
             </div>
           </div>
+
+          {loadingId && (
+            <div className="briefing-load-status loading" role="status" aria-live="polite">
+              브리핑({loadingId})을 불러오는 중입니다...
+            </div>
+          )}
+          {loadError && (
+            <div className="briefing-load-status error" role="alert">
+              <span>{loadError}</span>
+              <button
+                type="button"
+                className="status-retry-btn"
+                onClick={() => void loadTargetBriefing(selectedId, typeof window !== "undefined" ? window.location.hash : undefined)}
+              >
+                다시 시도
+              </button>
+            </div>
+          )}
 
           <div className="briefing-layout">
             <div className="primary-column">
