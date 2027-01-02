@@ -14,7 +14,7 @@ const vite = await createServer({
   configFile: false,
   root,
   resolve: { alias: { "@": root } },
-  server: { middlewareMode: true },
+  server: { middlewareMode: true, hmr: false },
 });
 
 after(async () => {
@@ -35,51 +35,78 @@ async function readCssTree(directory) {
   return contents.join("\n");
 }
 
-test("emits the catalog's animation and scrolling utilities", async () => {
+test("emits required AINews layout, archive, search, and responsive mobile CSS utilities", async () => {
   const css = await readCssTree(path.join(root, "dist"));
 
-  assert.match(css, /--tw-enter-opacity/);
-  assert.match(css, /scrollbar-width:\s*thin/);
-  assert.match(css, /scrollbar-width:\s*none/);
-  assert.match(css, /scrollbar-gutter:\s*stable/);
-  assert.match(css, /scroll-fade-reveal-b/);
-  assert.match(css, /mask-image:/);
-  assert.match(css, /tw-shimmer/);
-  assert.match(css, /prefers-reduced-motion:\s*reduce/);
+  assert.match(css, /\.briefing-app\b/);
+  assert.match(css, /\.archive-rail\b/);
+  assert.match(css, /\.tech-blog-filter-spacer\b/);
+  assert.match(css, /\.search-shell\b/);
+  assert.match(css, /\.search-load-more\b/);
+  assert.match(css, /@media\s*\((?:max-width:|width<=)/);
 });
 
-test("forwards progress semantics to the primitive", async () => {
-  const { Progress } = await vite.ssrLoadModule("/components/ui/progress.tsx");
-  const html = renderToStaticMarkup(React.createElement(Progress, { value: 37 }));
+test("renders used Input and Table UI primitives cleanly", async () => {
+  const [{ Input }, { Table, TableBody, TableCell, TableRow }] = await Promise.all([
+    vite.ssrLoadModule("/components/ui/input.tsx"),
+    vite.ssrLoadModule("/components/ui/table.tsx"),
+  ]);
 
-  assert.match(html, /aria-valuenow="37"/);
-  assert.match(html, /aria-valuetext="37%"/);
-  assert.match(html, /data-state="loading"/);
+  const inputHtml = renderToStaticMarkup(
+    React.createElement(Input, { type: "search", placeholder: "HBM4" }),
+  );
+  assert.match(inputHtml, /data-slot="input"/);
+  assert.match(inputHtml, /placeholder="HBM4"/);
+
+  const tableHtml = renderToStaticMarkup(
+    React.createElement(
+      Table,
+      null,
+      React.createElement(
+        TableBody,
+        null,
+        React.createElement(
+          TableRow,
+          null,
+          React.createElement(TableCell, null, "TrendForce"),
+        ),
+      ),
+    ),
+  );
+  assert.match(tableHtml, /data-slot="table"/);
+  assert.match(tableHtml, /TrendForce/);
 });
 
-test("emits chart themes for the starter's media dark mode", async () => {
-  const { ChartStyle } = await vite.ssrLoadModule("/components/ui/chart.tsx");
-  const html = renderToStaticMarkup(
-    React.createElement(ChartStyle, {
-      id: "contract",
-      config: {
-        latency: { theme: { light: "#ffffff", dark: "#000000" } },
-      },
+test("renders ArchiveRail and FilterBar deterministically", async () => {
+  const [{ ArchiveRail }, { FilterBar }] = await Promise.all([
+    vite.ssrLoadModule("/components/archive-rail.tsx"),
+    vite.ssrLoadModule("/components/filter-bar.tsx"),
+  ]);
+
+  const railHtml = renderToStaticMarkup(
+    React.createElement(ArchiveRail, {
+      entries: [
+        { id: "2027-01-01-1600", date: "2027.01.01", weekday: "금", time: "16:00", publicItemCount: 4 },
+      ],
+      selectedId: "2027-01-01-1600",
+      onSelect: () => {},
     }),
   );
+  assert.match(railHtml, /1 snapshots/);
+  assert.match(railHtml, /2027\.01\.01/);
+  assert.match(railHtml, /16:00/);
 
-  assert.match(html, /\[data-chart=contract\]/);
-  assert.match(html, /@media \(prefers-color-scheme: dark\)/);
-  assert.doesNotMatch(html, /\.dark/);
-});
-
-test("renders sidebar skeletons deterministically", async () => {
-  const { SidebarMenuSkeleton } = await vite.ssrLoadModule(
-    "/components/ui/sidebar.tsx",
+  const filterHtml = renderToStaticMarkup(
+    React.createElement(FilterBar, {
+      className: "category-filter",
+      ariaLabel: "뉴스 상위 그룹 필터",
+      options: ["전체", "일반", "China"],
+      selected: "전체",
+      totalCount: 4,
+      counts: { 일반: 3, China: 1 },
+      onSelect: () => {},
+    }),
   );
-  const first = renderToStaticMarkup(React.createElement(SidebarMenuSkeleton));
-  const second = renderToStaticMarkup(React.createElement(SidebarMenuSkeleton));
-
-  assert.equal(first, second);
-  assert.match(first, /--skeleton-width:70%/);
+  assert.match(filterHtml, /전체 · 4/);
+  assert.match(filterHtml, /China · 1/);
 });

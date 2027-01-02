@@ -33,7 +33,7 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Validate public release policy (changed paths and snapshots)
+      - name: Validate public-only repository policy (strict)
         run: |
           CHANGED_FILE=$(mktemp)
           TREE_FILE=$(mktemp)
@@ -52,12 +52,12 @@ jobs:
               --changed-files-file "$CHANGED_FILE" \
               --require-changed-files \
               --tree-json "$TREE_FILE" \
-              --path-mode transition
+              --path-mode strict
           else
             node scripts/validate-public-release.mjs \
               --snapshots-dir data/github-snapshots \
               --tree-json "$TREE_FILE" \
-              --path-mode transition
+              --path-mode strict
           fi
           rm -f "$CHANGED_FILE" "$TREE_FILE"
 
