@@ -9,9 +9,6 @@ export const metadata: Metadata = {
   title: "AI Tech Daily Brief | Storage Intelligence",
   description:
     "09:00·14:00·16:00 KST AI, memory, and storage technology briefing archive.",
-  other: {
-    "codex-preview": "development",
-  },
   icons: {
     icon: faviconPath,
     shortcut: faviconPath,

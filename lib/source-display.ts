@@ -142,7 +142,7 @@ export function getPublicExecutiveSummary(summaries: readonly string[]) {
     .filter(Boolean);
 }
 
-export function isPublicArticleUrl(value?: string): value is string {
+export function isPublicArticleUrl(value?: string | null): value is string {
   const trimmed = value?.trim();
   if (!trimmed) return false;
 

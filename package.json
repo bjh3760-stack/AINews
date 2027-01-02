@@ -8,13 +8,16 @@
   "scripts": {
     "dev": "npm run build:data && vite",
     "build:data": "node scripts/generate-public-data.mjs",
+    "build:data:check": "node scripts/generate-public-data.mjs --check-fresh",
+    "archive:prototype": "node scripts/export-monthly-archive-prototype.mjs",
     "build": "npm run build:data && bash scripts/build-verified.sh",
+    "build:pages-ci": "npm run build:data:check && bash scripts/build-verified.sh",
     "start": "vinext start",
     "validate:public": "node scripts/validate-public-release.mjs",
-    "test:public-policy": "node --test tests/public-snapshot-policy.test.mjs tests/source-display-consistency.test.mjs tests/briefing-selectors.test.mjs tests/briefing-guard.test.mjs tests/source-policy.test.mjs tests/briefings-runtime-order.test.mjs",
-    "test:pages:prebuild": "npm run validate:public && npm run build:data && npm run test:public-policy && node --test tests/search-index.test.mjs tests/article-tags.test.mjs",
+    "test:public-policy": "node --test tests/public-snapshot-policy.test.mjs tests/source-display-consistency.test.mjs tests/briefing-selectors.test.mjs tests/briefing-guard.test.mjs tests/source-policy.test.mjs tests/briefings-runtime-order.test.mjs tests/p5-be-modularization.test.mjs tests/p5-d-archive-prototype.test.mjs",
+    "test:pages:prebuild": "npm run validate:public && npm run build:data && npm run test:public-policy && node --test tests/search-index.test.mjs tests/article-tags.test.mjs tests/p5-a-tiered-search.test.mjs",
     "test:pages:postbuild": "node --test tests/ui-components.test.mjs && node scripts/validate-public-release.mjs --dist-dir dist/client",
-    "test:pages": "npm run test:pages:prebuild && GITHUB_PAGES=true npm run build && npm run test:pages:postbuild",
+    "test:pages": "npm run test:pages:prebuild && GITHUB_PAGES=true npm run build:pages-ci && npm run test:pages:postbuild",
     "lint": "bash scripts/sites-env.sh -- eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {

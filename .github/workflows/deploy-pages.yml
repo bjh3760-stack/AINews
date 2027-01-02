@@ -68,7 +68,7 @@ jobs:
         run: npm run test:pages:prebuild
 
       - name: Build static site
-        run: npm run build
+        run: npm run build:pages-ci
         env:
           GITHUB_PAGES: "true"
 

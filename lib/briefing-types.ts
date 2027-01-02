@@ -55,4 +55,5 @@ export type BriefingManifestEntry = {
   status: string;
   publicItemCount: number;
   month: string;
+  monthFile?: string;
 };

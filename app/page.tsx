@@ -1,12 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Clock3, Radio, Sparkles } from "lucide-react";
 import { ArchiveRail } from "@/components/archive-rail";
 import { MainNewsTable, SectionArticleTable } from "@/components/article-table";
 import { FilterBar, MultiRowFilterBar } from "@/components/filter-bar";
+import { LoadStatusBanner } from "@/components/load-status-banner";
 import { SiteHeader } from "@/components/site-header";
 import homeBootstrapData from "@/data/generated/home-bootstrap.json";
+import { useBriefingLoader } from "@/hooks/use-briefing-loader";
 import {
   activeResearchSources,
   getActiveResearchItems,
@@ -21,15 +23,8 @@ import {
   usesCurrentSourcePolicy,
 } from "@/lib/briefing-selectors";
 import type { BriefingManifestEntry, PublicBriefing } from "@/lib/briefing-types";
-import {
-  getCachedBriefing,
-  getPublicBasePath,
-  loadBriefingById,
-  seedBriefingCache,
-} from "@/lib/public-data-client";
+import { seedBriefingCache } from "@/lib/public-data-client";
 import { getPublicExecutiveSummary } from "@/lib/source-display";
-
-declare const __GITHUB_PAGES__: boolean | undefined;
 
 const researchSources = ["전체", ...activeResearchSources];
 const groupFilters = ["전체", ...newsGroups];
@@ -45,106 +40,30 @@ seedBriefingCache(latestBriefing);
 
 export default function Home() {
   const [selectedId, setSelectedId] = useState(latestBriefing.id);
-  const [selected, setSelected] = useState<PublicBriefing>(latestBriefing);
-  const [loadingId, setLoadingId] = useState<string | null>(null);
-  const [loadError, setLoadError] = useState<string | null>(null);
   const [newsGroup, setNewsGroup] = useState("전체");
   const [researchSource, setResearchSource] = useState("전체");
   const [techBlogSource, setTechBlogSource] = useState("전체");
-  const requestSeqRef = useRef(0);
 
-  const loadTargetBriefing = useCallback(async (id: string, scrollHash?: string) => {
-    setSelectedId(id);
+  const resetFilters = useCallback(() => {
     setNewsGroup("전체");
     setResearchSource("전체");
     setTechBlogSource("전체");
-    setLoadError(null);
-
-    const cached = getCachedBriefing(id);
-    if (cached) {
-      setSelected(cached);
-      setLoadingId(null);
-      if (scrollHash === "#news" && typeof document !== "undefined") {
-        document.getElementById("news")?.scrollIntoView();
-      }
-      return;
-    }
-
-    const seq = ++requestSeqRef.current;
-    setLoadingId(id);
-    try {
-      const loaded = await loadBriefingById(id, manifest);
-      if (requestSeqRef.current !== seq) return;
-      if (loaded) {
-        setSelected(loaded);
-        if (scrollHash === "#news" && typeof document !== "undefined") {
-          window.requestAnimationFrame(() => {
-            document.getElementById("news")?.scrollIntoView();
-          });
-        }
-      } else {
-        setLoadError("선택한 브리핑 데이터를 찾지 못했습니다.");
-      }
-    } catch {
-      if (requestSeqRef.current !== seq) return;
-      setLoadError("과거 브리핑 데이터를 불러오지 못했습니다. 다시 시도해 주세요.");
-    } finally {
-      if (requestSeqRef.current === seq) {
-        setLoadingId(null);
-      }
-    }
   }, []);
 
-  useEffect(() => {
-    const syncFromUrl = () => {
-      const path = window.location.pathname.replace(/\/+$/, "");
-      const isHomePath = path === "" || path === "/AINews";
-      if (!isHomePath) return;
-      const params = new URLSearchParams(window.location.search);
-      const requestedId = params.get("briefing");
-      if (requestedId && manifest.some((entry) => entry.id === requestedId)) {
-        void loadTargetBriefing(requestedId, window.location.hash);
-      } else {
-        void loadTargetBriefing(latestBriefing.id, window.location.hash);
-      }
-    };
-
-    const initialRequested = new URLSearchParams(window.location.search).get("briefing");
-    if (
-      (initialRequested && initialRequested !== latestBriefing.id && manifest.some((entry) => entry.id === initialRequested))
-      || window.location.hash === "#news"
-    ) {
-      syncFromUrl();
-    }
-
-    const isGitHubPages = typeof __GITHUB_PAGES__ !== "undefined" && __GITHUB_PAGES__;
-    if (isGitHubPages) {
-      return undefined;
-    }
-
-    window.addEventListener("popstate", syncFromUrl);
-    return () => window.removeEventListener("popstate", syncFromUrl);
-  }, [loadTargetBriefing]);
-
-  const getBriefingHref = useCallback((id: string) => {
-    const basePath = getPublicBasePath();
-    return id === latestBriefing.id
-      ? `${basePath}/`
-      : `${basePath}/?briefing=${encodeURIComponent(id)}`;
-  }, []);
-
-  const selectBriefing = (id: string) => {
-    const nextUrl = getBriefingHref(id);
-    const isGitHubPages = typeof __GITHUB_PAGES__ !== "undefined" && __GITHUB_PAGES__;
-    if (typeof window !== "undefined") {
-      if (isGitHubPages) {
-        window.location.assign(nextUrl);
-        return;
-      }
-      window.history.pushState({ briefingId: id }, "", nextUrl);
-    }
-    void loadTargetBriefing(id);
-  };
+  const {
+    selected,
+    loadingId,
+    loadError,
+    getBriefingHref,
+    selectBriefing,
+    retrySelectedBriefing,
+  } = useBriefingLoader({
+    latestBriefing,
+    manifest,
+    selectedId,
+    setSelectedId,
+    onResetFilters: resetFilters,
+  });
 
   const currentSourcePolicy = usesCurrentSourcePolicy(selected);
   const activeTechBlogSources = techSourcesFor(selected);
@@ -205,21 +124,17 @@ export default function Home() {
           </div>
 
           {loadingId && (
-            <div className="briefing-load-status loading" role="status" aria-live="polite">
-              브리핑({loadingId})을 불러오는 중입니다...
-            </div>
+            <LoadStatusBanner
+              variant="loading"
+              message={`브리핑(${loadingId})을 불러오는 중입니다...`}
+            />
           )}
           {loadError && (
-            <div className="briefing-load-status error" role="alert">
-              <span>{loadError}</span>
-              <button
-                type="button"
-                className="status-retry-btn"
-                onClick={() => void loadTargetBriefing(selectedId, typeof window !== "undefined" ? window.location.hash : undefined)}
-              >
-                다시 시도
-              </button>
-            </div>
+            <LoadStatusBanner
+              variant="error"
+              message={loadError}
+              onRetry={retrySelectedBriefing}
+            />
           )}
 
           <div className="briefing-layout">

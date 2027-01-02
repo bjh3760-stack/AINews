@@ -1,18 +1,18 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useDeferredValue, useMemo, useState } from "react";
 import { ArrowUpRight, FileSearch, Search } from "lucide-react";
+import { LoadStatusBanner } from "@/components/load-status-banner";
 import { Input } from "@/components/ui/input";
 import { SiteHeader } from "@/components/site-header";
 import { SiteLink } from "@/components/site-link";
 import searchBootstrapData from "@/data/generated/search-bootstrap.json";
-import { loadFullSearchIndex } from "@/lib/public-data-client";
+import { useSearchIndex } from "@/hooks/use-search-index";
 import {
   SEARCH_PAGE_SIZE,
   hydrateSearchRecords,
   searchArticles,
   type CompactSearchRecord,
-  type SearchRecord,
   type SearchSection,
 } from "@/lib/search-client";
 import { isPublicArticleUrl } from "@/lib/source-display";
@@ -30,47 +30,23 @@ const sectionFilters: Array<"전체" | SearchSection> = [
   "Tech Blog",
 ];
 
-type SearchIndexStatus = "loading" | "ready" | "error";
-
 export default function SearchPage() {
   const [query, setQuery] = useState("");
+  const deferredQuery = useDeferredValue(query);
   const [section, setSection] = useState<"전체" | SearchSection>("전체");
-  const [records, setRecords] = useState<SearchRecord[]>(initialHydrated);
-  const [indexStatus, setIndexStatus] = useState<SearchIndexStatus>("loading");
-  const [indexError, setIndexError] = useState<string | null>(null);
   const [visibleCount, setVisibleCount] = useState(SEARCH_PAGE_SIZE);
-  const requestSeqRef = useRef(0);
-  const mountedRef = useRef(true);
 
-  const fetchFullIndex = useCallback((force = false) => {
-    const seq = ++requestSeqRef.current;
-    setIndexStatus("loading");
-    setIndexError(null);
-
-    loadFullSearchIndex({ force })
-      .then((full) => {
-        if (!mountedRef.current || requestSeqRef.current !== seq) return;
-        setRecords(full);
-        setIndexStatus("ready");
-      })
-      .catch(() => {
-        if (!mountedRef.current || requestSeqRef.current !== seq) return;
-        setIndexStatus("error");
-        setIndexError("전체 검색 색인을 불러오지 못했습니다. 현재 최신 40건만 검색할 수 있습니다.");
-      });
-  }, []);
-
-  useEffect(() => {
-    mountedRef.current = true;
-    fetchFullIndex(false);
-    return () => {
-      mountedRef.current = false;
-    };
-  }, [fetchFullIndex]);
+  const {
+    records,
+    indexStatus,
+    indexError,
+    coldProgress,
+    retryIndex,
+  } = useSearchIndex(initialHydrated);
 
   const results = useMemo(
-    () => searchArticles(records, query, section),
-    [records, query, section],
+    () => searchArticles(records, deferredQuery, section),
+    [records, deferredQuery, section],
   );
 
   const visibleResults = useMemo(
@@ -79,13 +55,16 @@ export default function SearchPage() {
   );
 
   const indexLoaded = indexStatus === "ready";
-  const hasActiveFilter = query.trim().length > 0 || section !== "전체";
+  const isFetching = indexStatus === "loading" || indexStatus === "partial";
+  const hasActiveFilter = deferredQuery.trim().length > 0 || section !== "전체";
   const totalArchiveCount = indexLoaded ? records.length : searchBootstrap.totalCount;
   const displayedMatchCount =
-    !indexLoaded && !hasActiveFilter
+    !indexLoaded && !hasActiveFilter && indexStatus !== "error"
       ? searchBootstrap.totalCount
       : results.length;
+  const loadedRemainingCount = Math.max(0, results.length - visibleResults.length);
   const remainingCount = Math.max(0, displayedMatchCount - visibleResults.length);
+  const showLoadMore = indexStatus === "error" ? loadedRemainingCount > 0 : remainingCount > 0;
 
   const handleQueryChange = (nextQuery: string) => {
     setQuery(nextQuery);
@@ -96,6 +75,12 @@ export default function SearchPage() {
     setSection(nextSection);
     setVisibleCount(SEARCH_PAGE_SIZE);
   };
+
+  const loadingBannerMessage = indexStatus === "partial"
+    ? `최근 30일 포함 ${records.length}건 검색 가능 · 과거 아카이브(${coldProgress.loaded}/${coldProgress.total}개 월) 불러오는 중입니다. 완료 시 자동 갱신됩니다.`
+    : hasActiveFilter
+      ? `전체 아카이브(${totalArchiveCount}건) 검색 색인을 불러오는 중입니다. 현재 결과는 최신 ${initialHydrated.length}건 기준 임시 결과이며, 완료 시 자동 갱신됩니다.`
+      : `전체 아카이브(${totalArchiveCount}건) 검색 색인을 불러오는 중입니다. 완료 전에는 최신 ${initialHydrated.length}건만 먼저 표시됩니다.`;
 
   return (
     <main className="briefing-app search-app">
@@ -136,36 +121,21 @@ export default function SearchPage() {
           </div>
         </div>
 
-        {indexStatus === "loading" && (
-          <div
-            className="briefing-load-status loading"
-            role="status"
-            aria-live="polite"
-            data-search-index-status="loading"
-          >
-            <span>
-              {hasActiveFilter
-                ? `전체 아카이브(${totalArchiveCount}건) 검색 색인을 불러오는 중입니다. 현재 결과는 최신 ${initialHydrated.length}건 기준 임시 결과이며, 완료 시 자동 갱신됩니다.`
-                : `전체 아카이브(${totalArchiveCount}건) 검색 색인을 불러오는 중입니다. 완료 전에는 최신 ${initialHydrated.length}건만 먼저 표시됩니다.`}
-            </span>
-          </div>
+        {isFetching && (
+          <LoadStatusBanner
+            variant="loading"
+            dataStatus={indexStatus}
+            message={loadingBannerMessage}
+          />
         )}
 
         {indexStatus === "error" && indexError && (
-          <div
-            className="briefing-load-status error"
-            role="alert"
-            data-search-index-status="error"
-          >
-            <span>{indexError}</span>
-            <button
-              type="button"
-              className="status-retry-btn"
-              onClick={() => fetchFullIndex(true)}
-            >
-              다시 시도
-            </button>
-          </div>
+          <LoadStatusBanner
+            variant="error"
+            dataStatus="error"
+            message={indexError}
+            onRetry={retryIndex}
+          />
         )}
 
         <div
@@ -178,17 +148,21 @@ export default function SearchPage() {
             <span>
               {indexLoaded
                 ? "건 검색됨"
-                : hasActiveFilter
-                  ? `건 검색됨 (초기 ${initialHydrated.length}건 임시)`
-                  : "건 (전체 색인 로딩 중)"}
+                : indexStatus === "partial"
+                  ? `건 검색됨 (${records.length}건 로드됨 · 과거 로딩 중)`
+                  : indexStatus === "error"
+                    ? `건 검색됨 (부분 로드 ${records.length}건 기준 · 일부 누락)`
+                    : hasActiveFilter
+                      ? `건 검색됨 (초기 ${initialHydrated.length}건 임시)`
+                      : "건 (전체 색인 로딩 중)"}
             </span>
           </div>
           <p>
             {indexLoaded
               ? `전체 아카이브 ${totalArchiveCount}건`
-              : indexStatus === "loading"
+              : isFetching
                 ? `전체 아카이브 ${totalArchiveCount}건 색인 로딩 중...`
-                : `초기 ${initialHydrated.length}건만 검색됨 (전체 ${totalArchiveCount}건 미로드)`}
+                : `현재 ${records.length}건만 검색됨 (전체 ${totalArchiveCount}건 미완료)`}
           </p>
         </div>
 
@@ -228,36 +202,42 @@ export default function SearchPage() {
               ))}
             </div>
 
-            {remainingCount > 0 && indexStatus !== "error" && (
+            {showLoadMore && (
               <div className="search-load-more-wrap">
                 <button
                   type="button"
                   className="search-load-more"
-                  disabled={!indexLoaded}
+                  disabled={!indexLoaded && indexStatus !== "error" && loadedRemainingCount === 0}
                   onClick={() => setVisibleCount((prev) => prev + SEARCH_PAGE_SIZE)}
                 >
                   {indexLoaded
                     ? `${Math.min(SEARCH_PAGE_SIZE, remainingCount)}건 더 보기 (남은 ${remainingCount}건)`
-                    : "전체 색인 불러오는 중..."}
+                    : loadedRemainingCount > 0
+                      ? `${Math.min(SEARCH_PAGE_SIZE, loadedRemainingCount)}건 더 보기 (로드된 결과 중 남은 ${loadedRemainingCount}건)`
+                      : "전체 색인 불러오는 중..."}
                 </button>
               </div>
             )}
           </>
-        ) : indexStatus === "loading" ? (
+        ) : isFetching ? (
           <div className="search-empty-state loading" role="status" aria-live="polite">
             <FileSearch size={30} aria-hidden="true" />
             <strong>전체 아카이브({totalArchiveCount}건)에서 검색 중입니다...</strong>
-            <span>최신 {initialHydrated.length}건에는 일치 항목이 없으며, 전체 색인 로딩이 완료되면 결과가 자동으로 표시됩니다.</span>
+            <span>
+              {indexStatus === "partial"
+                ? `현재 로드된 ${records.length}건에는 일치 항목이 없으며, 과거 아카이브 로딩이 완료되면 결과가 자동으로 표시됩니다.`
+                : `최신 ${initialHydrated.length}건에는 일치 항목이 없으며, 전체 색인 로딩이 완료되면 결과가 자동으로 표시됩니다.`}
+            </span>
           </div>
         ) : indexStatus === "error" ? (
           <div className="search-empty-state error" role="alert">
             <FileSearch size={30} aria-hidden="true" />
             <strong>전체 검색 색인을 불러오지 못했습니다.</strong>
-            <span>현재 초기 {initialHydrated.length}건에서만 검색되어 과거 기사가 누락될 수 있습니다.</span>
+            <span>현재 {records.length}건에서만 검색되어 과거 기사가 누락될 수 있습니다.</span>
             <button
               type="button"
               className="status-retry-btn"
-              onClick={() => fetchFullIndex(true)}
+              onClick={retryIndex}
             >
               다시 시도
             </button>
